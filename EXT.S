@@ -26,6 +26,12 @@ STAGEW  PHA
         STA $C004
         RTS
 MSW     JSR STAGEGUARD
+        CMP #$C8
+        BCC MSNORMAL
+        CMP #$D0
+        BCS MSNORMAL
+        JMP CELLSTAGE
+MSNORMAL NOP
         SEC
         SBC #$2C
         STA $11
@@ -36,7 +42,12 @@ STAGER  LDA $11
         CMP #$C0
         BCS MSR
         JMP ASTAGE
-MSR     SEC
+MSR     CMP #$C8
+        BCC MRNORMAL
+        CMP #$D0
+        BCS MRNORMAL
+        JMP CELLREAD
+MRNORMAL SEC
         SBC #$2C
         STA $11
         LDA ($10),Y
@@ -113,8 +124,7 @@ LDO     LDA #$08
         CMP #$4C
         BNE LNOTEOF
         JMP LALL
-LNOTEOF NOP
-        SEC
+LNOTEOF SEC
         JMP SHUT
 LGOT    LDA GOTH
         CMP #$08
@@ -157,9 +167,7 @@ LPASS   STX LWIDTH
         INC LPART
         LDA LPART
         CMP #$0C
-        BNE LNOTLAST
-        JMP LALL
-LNOTLAST NOP
+        BEQ LALL
         LDA GOTH
         CMP #$08
         BNE LALL
@@ -408,7 +416,7 @@ IDENTITY JSR PEEK
         LDX #$90
         JSR WORD
         PHP
-        JSR ARITH
+        JSR BITOR
         LDA #$0C
         JSR PUT
         PLP
@@ -807,9 +815,7 @@ XMONE   JSR POP
         JSR $1006
         LDA $1015
         CMP #$06
-        BEQ JX21238
-        JMP XMERROR
-JX21238 NOP
+        BNE XMERROR
         INX
         JSR $100F
         DEX
@@ -967,8 +973,7 @@ XMDICT  LDA $1015
         CMP #$06
         BEQ JX21304
         JMP XMBAD
-JX21304 NOP
-        LDA $15
+JX21304 LDA $15
         STA XDST
         LDY #$FF
         LDA #$03
@@ -1282,8 +1287,7 @@ PARAMCOUNT LDA PARAMS
         CMP #$00
         BNE JX11167
         JMP WCSYNTAX
-JX11167 NOP
-        SEC
+JX11167 SEC
         SBC #$01
 PCOUNTRET RTS
 BINDSELF CMP #$01

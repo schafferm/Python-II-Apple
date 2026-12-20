@@ -3,7 +3,7 @@ from pathlib import Path
 import machine as a
 from testdisks import sector_map
 import difflib,subprocess,sys
-a.po[:]=sector_map(Path('out/Python-II-v4.8.dsk').read_bytes(),True)
+a.po[:]=sector_map(Path('out/Python-II-v5.0.dsk').read_bytes(),True)
 a.go('LOAD MANOR.PY\r')
 tail=a.m[a.labels['TAIL']]+256*a.m[a.labels['TAILH']]
 assert bytes(a.m.aux[8192:tail])==b''.join(s+b'\0' for s in Path('manor.py').read_bytes().splitlines() if s)

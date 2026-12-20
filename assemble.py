@@ -33,6 +33,6 @@ def assemble(src):
                 arg=arg.replace(key,f'${dest:04X}')
             data.extend(asm.assemble((op+' '+arg).strip(),pc))
         pc=base+len(data)
-assemble('\n'.join(Path(n+'.S').read_text() for n in ('VM','REPL','LOADER','COMPAT','LANG','EXT','ENGINE','DRIVE','SEQ')))
+assemble('\n'.join(Path(n+'.S').read_text() for n in ('VM','REPL','LOADER','COMPAT','LANG','EXT','ENGINE','DRIVE','SEQ','IMPORT','BUILTINS')))
 data=segments[0x7400]
 for k,d in segments.items():print(hex(k),len(d))

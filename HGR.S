@@ -1,4 +1,4 @@
-; Queue eight-byte records at $4000. SHOW borrows page 2 temporarily.
+; Queue eight-byte records at $B000. SHOW borrows page 2 temporarily.
 HGCLEAR LDA #$00
         STA HCOUNT
         LDA #$01
@@ -55,10 +55,6 @@ HQUEUE  STA HKIND
         LDA HCOUNT
         BMI HGBAD
         JSR HINDEX
-        LDA $1D
-        SEC
-        SBC #$60
-        STA $1D
         LDY #$07
 HSTORE  LDA HX,Y
         STA ($1C),Y
@@ -86,7 +82,7 @@ HINDEX  LDY #$00
         ROL $1D
         STA $1C
         LDA $1D
-        ORA #$A0
+        ORA #$B0
         STA $1D
         RTS
 HGSHOW  LDA BCENDHI
@@ -115,7 +111,7 @@ HNEXT   LDA HIROW
         BEQ HVIEW
         JSR HINDEX
         LDY #$07
-HLOAD   JSR AHEAP
+HLOAD   LDA ($1C),Y
         STA HX,Y
         DEY
         BPL HLOAD

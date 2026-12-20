@@ -121,8 +121,7 @@ MWRITE  PHA
         JSR PUT
         PLA
         JSR PUT
-MCONT   NOP
-        LDA MCOUNT
+MCONT LDA MCOUNT
         BNE MSTORE
         JMP FINISH
 MTOTAL  DFB $00

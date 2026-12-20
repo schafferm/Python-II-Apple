@@ -20,8 +20,8 @@ Use uppercase letters and digits for short names, with a leading letter. Maximum
 | Offset | Contents |
 | --- | --- |
 | 0 | $D2 magic |
-| 1 | Region number 0 through 4 |
-| 2 | Module ABI value 231 for v4.8 |
+| 1 | Region number 0 through 5 |
+| 2 | Module ABI value 233 for v5.0 |
 | 3 | Export count, up to 20 |
 | 4–15 | Uppercase file stem padded with zeros |
 | 16 onward | 11-byte export entries |
@@ -35,13 +35,14 @@ An export has an eight-byte uppercase name padded with zeros, a one-byte positio
 | 2 | $3C00 | 2048 | FILE, APPLE, STATISTICS, JSON, RANDOM, ITERTOOLS or COLLECTIONS |
 | 3 | $4400 | 2048 | MATH.LIB |
 | 4 | $4C00 | 1024 | STRING.LIB |
+| 5 | $AC00 | 2048 | HGR.LIB |
 
 Region 0 uses inline bytecode. The entry points to a nonzero one-byte length followed by that many bytecode bytes. The compiler appends those instructions after the arguments. Leave exactly one result. Do not insert HALT or RETURN. The entire sequence must fit in the page. For example, 01 03 00 06 pushes integer 3 and multiplies it by the argument.
 
-Regions 1–4 use NMOS 6502 code linked at the specified address. Region 3 is reserved for the math library with mandatory jump entries at $44C0, $44C3, $44C6 $44C9 and $44CC from 0.93 onward. Do not substitute arbitrary code there. All binary extensions must be rebuilt against the matching version.
+Regions 1–5 use NMOS 6502 code linked at the specified address. Region 3 is reserved for the math library with mandatory jump entries at $44C0, $44C3, $44C6, $44C9, $44CC and $44CF in 5.0. Do not substitute arbitrary code there. All binary extensions must be rebuilt against the matching version.
 
 ## Native example
 
 See KEYS.S and the module() function in build.py. assemble.py builds the runtime symbol table. The CPU jumps to the entry, with X holding the depth of the VM stack, and $06/$07 pointing at the following instruction. Pop arguments from right to left with JSR POP. Stack low and high bytes are at $2800,X and $2900,X. The tag at $2D00,X is 1 for integers or the page of a live object. Validate types and sizes. A routine returning an integer writes the low and high bytes at the new X and jumps to UP to tag and push the result. Never RTS from the top level of a native entry. A native extension has full machine access. Preserve interpreter pointers and clear decimal mode before returning. Test against a disposable disk first.
 
-HGR, SOUND, SERIAL, IEEE and SLOTS each occupy region 2. Unload any other region 2 module first. See README.md for hardware limitations.
+SOUND, SERIAL, IEEE and SLOTS each occupy region 2. Unload any other region 2 module first. See README.md for hardware limitations.

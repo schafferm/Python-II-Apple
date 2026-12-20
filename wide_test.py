@@ -5,7 +5,7 @@ def rows():
   p=1024+128*(i%8)+40*(i//8)
   yield ''.join(chr(b&127) for pair in zip(a.m.aux[p:p+40],a.m[p:p+40]) for b in pair).rstrip()
 a.go()
-assert list(rows())[:4]==['PYTHON ][ 4.8','','TYPE HELP FOR COMMANDS','>>>'],list(rows())
+assert list(rows())[:4]==['PYTHON ][ 5.0','','TYPE HELP FOR COMMANDS','>>>'],list(rows())
 s='0123456789'*9
 a.go(s)
 r=list(rows())

@@ -52,16 +52,13 @@ NOTROW  CMP #$22
         BNE OLDGO
         INC INTERVAL
         LDA #$07
-OLDGO   NOP
-        CMP #$1E
+OLDGO CMP #$1E
         BNE DIST27
         JMP MATHDIV
-DIST27 NOP
-        CMP #$1F
+DIST27 CMP #$1F
         BNE DIST28
         JMP MATHNUM
-DIST28 NOP
-        CMP #$20
+DIST28 CMP #$20
         BNE DIST29
         JMP MATHPOW
 DIST29 CMP #$36
@@ -211,13 +208,11 @@ PAIR    JSR RAWPAIR
         CMP #$01
         BEQ FAR1
         JMP TYPEERR
-FAR1  NOP
-        LDA $2CFF,X
+FAR1 LDA $2CFF,X
         CMP #$01
         BEQ FAR2
         JMP TYPEERR
-FAR2  NOP
-        RTS
+FAR2 RTS
 RAWPAIR JSR POP
         CPX #$00
         BEQ EMPTY
@@ -235,8 +230,7 @@ LOAD    JSR VISIBLE
         JSR ISCELL
         BCC OLDLOAD
         JMP EXPANDOBJ
-OLDLOAD NOP
-        LDA $2A00,Y
+OLDLOAD LDA $2A00,Y
         STA $2800,X
         LDA $2B00,Y
         STA $2900,X
@@ -264,12 +258,10 @@ ADD     JSR RAWPAIR
         CMP #$01
         BEQ FAR3
         JMP JOIN
-FAR3  NOP
-        CMP $2D00,X
+FAR3 CMP $2D00,X
         BEQ FAR4
         JMP TYPEERR
-FAR4  NOP
-        CLC
+FAR4 CLC
         LDA $27FF,X
         ADC $2800,X
         LDA $28FF,X
@@ -354,12 +346,9 @@ ZERO    JSR POP
         STA $15
         LDY #$00
         LDA ($14),Y
-        BNE FAR5
-        JMP JUMP
-FAR5  NOP
+        BEQ JUMP
         JMP NOTZERO
-INTTEST NOP
-        LDA $2800,X
+INTTEST LDA $2800,X
         ORA $2900,X
         BEQ JUMP
 NOTZERO JSR FETCH
@@ -380,8 +369,7 @@ TEXT    JSR FETCH
         CMP #$00
         BNE FAR6
         JMP LINE
-FAR6  NOP
-        JSR CHAR
+FAR6 JSR CHAR
         JMP TEXT
 NUMBER  JSR POP
         LDA $2D00,X
@@ -396,8 +384,7 @@ OBJSHOW CMP #$03
         JMP SHNONE
 SHOBJ   JMP SHOWOBJ
 FAR7  NOP
-FORMAT  NOP
-        LDA $2800,X
+FORMAT LDA $2800,X
         STA LOW
         LDA $2900,X
         STA HIGH
@@ -437,8 +424,7 @@ CONT    DEY
         LDA CAPTURE
         BPL FAR8
         JMP FORMATTED
-FAR8  NOP
-        BEQ FAR9
+FAR8 BEQ FAR9
         JMP $1003
 FAR9  NOP
 LINE    LDA INTERVAL
@@ -446,14 +432,12 @@ LINE    LDA INTERVAL
         LDA #$20
         BNE ENDOUT
 NEWLINE LDA #$0D
-ENDOUT  NOP
-        JSR CHAR
+ENDOUT JSR CHAR
         JMP NEXT
 CHAR    BIT CAPTURE
         BPL FAR10
         JMP APPCHAR
-FAR10  NOP
-        STX TMPX
+FAR10 STX TMPX
         STY TMPY
         ORA #$80
         LDY $21
@@ -464,8 +448,7 @@ FAR10  NOP
         PLA
         JMP WDONE
 WROM    JSR $FDED
-WDONE   NOP
-        LDX TMPX
+WDONE LDX TMPX
         LDY TMPY
         RTS
 FAIL    STA ERR
@@ -502,8 +485,7 @@ UNCAUGHT JSR UNDOALL
         BCC UCODE
         LDA #$09
         STA ERR
-UCODE   NOP
-        JSR EXPLAIN
+UCODE JSR EXPLAIN
         LDA #$3F
         JSR CHAR
         LDA ERR
@@ -651,8 +633,10 @@ FLIP    JSR RAWPAIR
 
 TYPEERR LDA #$09
         JMP FAIL
-ALLOC   JSR CLEAREX
-        LDY #$13
+ALLOC   JSR ROOTMARK
+        JMP CHOOSEPAGE
+ROOTMARK JSR CLEAREX
+        LDY #$1F
         LDA #$00
 UNMARK  STA $2E30,Y
         DEY
@@ -673,11 +657,12 @@ SSCAN   STY SCAN
         JMP SSCAN
 CHOOSE  LDY #$00
 MARKLOG CPY LOGTOP
-        BEQ CHOOSEPAGE
+        BEQ ROOTDONE
         LDA $2700,Y
         JSR MARKOBJ
         INY
         JMP MARKLOG
+ROOTDONE RTS
 CHOOSEPAGE LDY #$36
 TRYOBJ  LDA $2E00,Y
         ORA $2E80,Y
@@ -695,11 +680,10 @@ ALLOCOK STY $15
         RTS
 MARKOBJ CMP #$30
         BCC MARKEND
-        CMP #$44
+        CMP #$50
         BCC MARKLOW
         JMP MARKHIGH
-MARKLOW NOP
-        STY SAVY
+MARKLOW STY SAVY
         TAY
         STA $2E00,Y
         JSR CHILDREN
@@ -727,8 +711,7 @@ OBJARG  JSR POP
         CMP #$30
         BCS FAR11
         JMP TYPEERR
-FAR11  NOP
-        STA $15
+FAR11 STA $15
         LDY #$00
         LDA ($14),Y
         RTS
@@ -740,8 +723,7 @@ LENGTH  JSR OBJARG
         PLA
         BCC LENN
         LSR A
-LENN    NOP
-        STA $2800,X
+LENN STA $2800,X
         LDA #$00
         STA $2900,X
         JMP UP
@@ -751,15 +733,13 @@ SHOWOBJ STA $15
         BEQ FAR12
         LDA #$2F
         JMP OVER
-FAR12  NOP
-        INY
+FAR12 INY
         LDA ($14),Y
         STA STRLEN
 SHOWMORE CPY STRLEN
         BNE FAR13
         JMP LINE
-FAR13  NOP
-        INY
+FAR13 INY
         LDA ($14),Y
         JSR CHAR
         JMP SHOWMORE
@@ -779,8 +759,7 @@ TOSTR   JSR POP
         CMP #$01
         BEQ FAR18
         JMP TEXTATOM
-FAR18  NOP
-        JSR ALLOC
+FAR18 JSR ALLOC
         LDA #$80
         STA CAPTURE
         JMP FORMAT
@@ -804,20 +783,17 @@ TOINT   JSR POP
         CMP #$01
         BNE FAR19
         JMP UP
-FAR19  NOP
-        STA $15
+FAR19 STA $15
         LDY #$FF
         LDA ($14),Y
         BEQ FAR20
         JMP TYPEERR
-FAR20  NOP
-        INY
+FAR20 INY
         LDA ($14),Y
         CMP #$50
         BCC FAR21
         JMP TYPEERR
-FAR21  NOP
-        TAY
+FAR21 TAY
         LDA #$00
         STA $2000,Y
 COPYINT CPY #$00
@@ -841,8 +817,7 @@ SAVEFRAME LDY LEVEL
         CPY #$40
         BCC FAR22
         JMP TYPEERR
-FAR22  NOP
-        LDA ROW
+FAR22 LDA ROW
         STA $23C0,Y
         LDA ROWH
         STA $2F00,Y
@@ -875,8 +850,7 @@ FIRSTWRITE LDY LOGTOP
         CPY #$FF
         BCC FAR23
         JMP TYPEERR
-FAR23  NOP
-        INC LOGTOP
+FAR23 INC LOGTOP
         LDX SLOTID
         TXA
         STA $2400,Y
@@ -940,8 +914,7 @@ MATHPOW JSR REQUIRE
 REQUIRE LDA $2E83
         BNE DIST30
         JMP TYPEERR
-DIST30 NOP
-        RTS
+DIST30 RTS
 MATHCHECK CMP #$07
         BEQ SINGLEFP
         CMP #$14

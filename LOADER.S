@@ -22,8 +22,7 @@ FSAFE   LDY #$00
         INC $06
         BNE FOK
         INC $07
-FOK     NOP
-        ORA #$00
+FOK ORA #$00
         RTS
 AOUT PHP
         SEI
@@ -87,8 +86,7 @@ MCREAD  LDA $2000,X
         CPY #$0D
         BCC DIST34
         JMP SYNTAX
-DIST34 NOP
-        STA $1B00,Y
+DIST34 STA $1B00,Y
         INX
         CMP #$00
         BNE MCREAD
@@ -97,16 +95,15 @@ DIST34 NOP
         JSR FINDMOD
         BCS DIST35
         JMP SYNTAX
-DIST35 NOP
-        LDA #$00
+DIST35 LDA #$00
         JSR FLAGS
         JMP DISKOK
 NOTMOD  RTS
 MCNAME  DFB $4D,$4F,$44,$55,$4C,$45,$53,$00
 MUNAME  DFB $55,$4E,$4C,$4F,$41,$44,$20
 ; Header bytes magic, slot, version, export count, name (12), export records
-BASES   DFB $3A,$3B,$3C,$44,$4C
-PAGES   DFB $01,$01,$08,$08,$04
+BASES   DFB $3A,$3B,$3C,$44,$4C,$AC
+PAGES   DFB $01,$01,$08,$08,$04,$08
 LIBPTR  LDA #$00
         STA $1C
         LDA BASES,X
@@ -133,7 +130,7 @@ SHOWSIZE LDA #$20
         JSR CR
         LDX MODINDEX
 NOSHOW  INX
-        CPX #$05
+        CPX #$06
         BNE NEXTMOD
         JMP PROMPT
 FINDMOD LDX #$00
@@ -143,7 +140,7 @@ MODSCAN LDA $2E80,X
         JSR MATCHNAME
         BCS HIT
 SKIPMOD INX
-        CPX #$05
+        CPX #$06
         BNE MODSCAN
         CLC
 HIT     RTS
@@ -167,6 +164,8 @@ WRONG   LDX MODINDEX
         CLC
         RTS
 FLAGS   STA $2E80,X
+        CPX #$05
+        BEQ FLAGRET
         LDY BASES,X
         PHA
         LDA PAGES,X
@@ -176,18 +175,16 @@ FLAGONE STA $2E80,Y
         INY
         DEX
         BNE FLAGONE
-        RTS
+FLAGRET RTS
 LIBIMPORT STY MODLEN
         JSR FINDMOD
         BCC DIST36
         JMP ALREADY
-DIST36 NOP
-        LDA MODLEN
+DIST36 LDA MODLEN
         CMP #$0C
         BCC DIST37
         JMP FALLBACK
-DIST37 NOP
-        LDX #$00
+DIST37 LDX #$00
 EXTLOOP STX EXTNUM
         LDY MODLEN
         LDA #$2E
@@ -210,8 +207,7 @@ EXTLOOP STX EXTNUM
         CMP #$46
         BEQ DIST38
         JMP DISKERR
-DIST38 NOP
-        LDX EXTNUM
+DIST38 LDX EXTNUM
         INX
         CPX #$03
         BNE EXTLOOP
@@ -226,58 +222,51 @@ LOADELF LDA REFNO
         LDA $1000
         CMP #$D2
         BEQ DIST39
-        JMP SYNTAX
-DIST39 NOP
-        LDA $1002
-        CMP #$E7
+        JMP BADLIB
+DIST39 LDA $1002
+        CMP #$E9
         BEQ DIST40
-        JMP SYNTAX
-DIST40 NOP
-        LDX $1001
-        CPX #$05
+        JMP BADLIB
+DIST40 LDX $1001
+        CPX #$06
         BCC DIST41
-        JMP SYNTAX
-DIST41 NOP
-        LDA $2E80,X
+        JMP BADLIB
+DIST41 LDA $2E80,X
         BEQ DIST42
-        JMP SYNTAX
-DIST42 NOP
-        LDA GOTL
+        JMP BUSYLIB
+DIST42 LDA GOTL
         CMP #$00
         BEQ DIST43
-        JMP SYNTAX
-DIST43 NOP
-        LDA GOTH
+        JMP BADLIB
+DIST43 LDA GOTH
         CMP PAGES,X
         BEQ DIST44
-        JMP SYNTAX
-DIST44 NOP
-        LDA $1003
+        JMP BADLIB
+DIST44 LDA $1003
         CMP #$15
         BCC DIST45
-        JMP SYNTAX
-DIST45 NOP
-        LDA #$00
+        JMP BADLIB
+DIST45 LDA #$00
         STA $1C
         LDA #$10
         STA $1D
         JSR MATCHNAME
         BCS DIST46
-        JMP SYNTAX
-DIST46 NOP
-        JSR LIBPTR
+        JMP BADLIB
+DIST46 JSR LIBPTR
         LDA $1D
         STA $1F
         CLC
         ADC PAGES,X
         STA PAGELIMIT
+        JSR OBJGUARD
         LDY #$00
 OBJSCAN LDA $2C00,Y
         CMP $1F
         BCC OBJNEXT
         CMP PAGELIMIT
         BCS DIST47
-        JMP SYNTAX
+        JMP LIVEOBJ
 DIST47 NOP
 OBJNEXT INY
         BNE OBJSCAN
@@ -345,8 +334,7 @@ EXPARGS LDY #$08
         CMP PARAMS
         BEQ DIST48
         JMP ALTARGS
-DIST48 NOP
-        CPX #$00
+DIST48 CPX #$00
         BEQ INLINE
         LDA #$1D
         JSR PUT
@@ -380,13 +368,11 @@ NEXTLIB LDY CONTEXT
         CPY #$FF
         BEQ LONGER29
         JMP SYNTAX
-LONGER29 NOP
-        INX
-        CPX #$05
+LONGER29 INX
+        CPX #$06
         BEQ LONGER30
         JMP FINDLIB
-LONGER30 NOP
-        JMP SYNTAX
+LONGER30 JMP SYNTAX
 MODINDEX DFB $00
 MODLEN DFB $00
 EXTNUM DFB $00
@@ -455,17 +441,14 @@ PICONST PLA
         CMP #$50
         BEQ LONGER31
         JMP SYNTAX
-LONGER31 NOP
-        LDA $2101
+LONGER31 LDA $2101
         CMP #$49
         BEQ LONGER32
         JMP SYNTAX
-LONGER32 NOP
-        LDA $2102
+LONGER32 LDA $2102
         BEQ LONGER33
         JMP SYNTAX
-LONGER33 NOP
-        LDA #$00
+LONGER33 LDA #$00
         STA PIPOS
 PIBYTE  LDX PIPOS
         LDA PIDATA,X

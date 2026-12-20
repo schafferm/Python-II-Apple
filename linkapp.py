@@ -54,8 +54,8 @@ def link(source,name,modules=()):
  for site,target in [('OVNAME','APPREST'),('PROMPT','APPDONE')]:
   put(mem,labels[site],b'\x4c'+b.w(labels[target]))
  # Only code, linked module pages and tables are kept. Omit source, edit buffers and ROM.
- pages=[*range(0x74,0x88),*range(0x10,0x1b),*range(0x88,0x94),*range(8,12),0x2e,*range(0x30,0x36),*range(0x50,0x70),*range(0xb4,0xb8)]
- for slot,(start,size) in enumerate([(58,1),(59,1),(60,8),(68,8),(76,4)]):
+ pages=[*range(0x74,0x88),*range(0x10,0x1b),*range(0x88,0x94),*range(8,12),0x2e,*range(0x30,0x36),*range(0x50,0x70),*range(0xb4,0xb8),*range(0x9c,0xa4)]
+ for slot,(start,size) in enumerate([(58,1),(59,1),(60,8),(68,8),(76,4),(172,8)]):
   if mem[0x2e80+slot]:pages.extend(range(start,start+size))
  # Reserve the first eleven pages after offset $1400 in AUX for TYPES.
  idx=19

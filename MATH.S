@@ -3,6 +3,7 @@
         JMP FPOWER
         JMP FDISPATCH
         JMP FITEM
+        JMP FPFLOAT
 ; convert a stack entry at X into the Applesoft FAC
 FACGET  LDA #$00
         STA $A4

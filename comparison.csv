@@ -1,0 +1,501 @@
+File,4.8.1,5.0,Scalar close only,Expression,Expected,Observed
+B001.PY,PASS,PASS,False,"dict(atol=0, rtol=1e-06)","{'atol': 0, 'rtol': 1e-06}","{'atol': 0, 'rtol': 1e-06}"
+B002.PY,PASS,PASS,False,dict(name='dummy'),{'name': 'dummy'},{'name': 'dummy'}
+B003.PY,PASS,PASS,False,dict(widths=0.25),{'widths': 0.25},{'widths': 0.25}
+B004.PY,ERROR,PASS,False,list('aacde'),"['a', 'a', 'c', 'd', 'e']","['a', 'a', 'c', 'd', 'e']"
+B005.PY,PASS,PASS,False,'b' * 20,bbbbbbbbbbbbbbbbbbbb,bbbbbbbbbbbbbbbbbbbb
+B006.PY,PASS,PASS,False,-2 - 1,-3,-3
+B007.PY,PASS,PASS,False,dict(frames=1),{'frames': 1},{'frames': 1}
+B008.PY,PASS,PASS,False,"dict(alpha=1.9, beta=0.1, loc=0.0, scale=1.0)","{'alpha': 1.9, 'beta': 0.1, 'loc': 0.0, 'scale': 1.0}","{'alpha': 1.9, 'beta': 0.1, 'loc': 0.0, 'scale': 1.0}"
+B009.PY,PASS,PASS,False,1 + 2 * 0.7,2.4,2.4
+B010.PY,PASS,PASS,False,dict(alpha=0.5),{'alpha': 0.5},{'alpha': 0.5}
+B011.PY,PASS,PASS,False,[True] * 6,"[True, True, True, True, True, True]","[True, True, True, True, True, True]"
+B012.PY,PASS,PASS,False,"dict(atol=0, rtol=0)","{'atol': 0, 'rtol': 0}","{'atol': 0, 'rtol': 0}"
+B013.PY,PASS,PASS,False,[[]] * 5,"[[], [], [], [], []]","[[], [], [], [], []]"
+B014.PY,PASS,PASS,False,[[0] * 3] * 3,"[[0, 0, 0], [0, 0, 0], [0, 0, 0]]","[[0, 0, 0], [0, 0, 0], [0, 0, 0]]"
+B015.PY,PASS,PASS,False,"[(0.9, 4.0)] * 2","[(0.9, 4.0), (0.9, 4.0)]","[(0.9, 4.0), (0.9, 4.0)]"
+B016.PY,PASS,PASS,False,dict(a=1),{'a': 1},{'a': 1}
+B017.PY,PASS,PASS,False,int(1.2 - 2),0,0
+B018.PY,PASS,PASS,False,"dict(x=[], y=[])","{'x': [], 'y': []}","{'x': [], 'y': []}"
+B019.PY,DIFFERENT,DIFFERENT,True,1 + 1 / 9,1.1111111111111112,1.11111111
+B020.PY,DIFFERENT,DIFFERENT,True,35.0 / 6 + 9 * 0.5,10.333333333333332,10.3333333
+B021.PY,PASS,PASS,False,dict(rtol=-1),{'rtol': -1},{'rtol': -1}
+B022.PY,PASS,PASS,False,"dict(order=[1, 2])","{'order': [1, 2]}","{'order': [1, 2]}"
+B023.PY,PASS,PASS,False,[6] + [7] * 2 + [8] * 4,"[6, 7, 7, 8, 8, 8, 8]","[6, 7, 7, 8, 8, 8, 8]"
+B024.PY,PASS,PASS,False,[2] * 3 + [3] * 4 + [5] * 5,"[2, 2, 2, 3, 3, 3, 3, 5, 5, 5, 5, 5]","[2, 2, 2, 3, 3, 3, 3, 5, 5, 5, 5, 5]"
+B025.PY,PASS,PASS,False,0.5 / 0.2 / -5,-0.5,-0.5
+B026.PY,PASS,PASS,False,dict(xxx=33),{'xxx': 33},{'xxx': 33}
+B027.PY,PASS,PASS,False,"dict(facecolor='black', shrink=0.05)","{'facecolor': 'black', 'shrink': 0.05}","{'facecolor': 'black', 'shrink': 0.05}"
+B028.PY,PASS,PASS,False,"dict(k_offset=2, p1=1)","{'k_offset': 2, 'p1': 1}","{'k_offset': 2, 'p1': 1}"
+B029.PY,PASS,PASS,False,2 * (0.7 / 2),0.7,0.7
+B030.PY,PASS,PASS,False,"dict(minspan=10, useblit=True)","{'minspan': 10, 'useblit': True}","{'minspan': 10, 'useblit': True}"
+B031.PY,PASS,PASS,False,-2.0 + 0.0001,-1.9999,-1.9999
+B032.PY,PASS,PASS,False,"[[[3.0], [7.0]]] * 2","[[[3.0], [7.0]], [[3.0], [7.0]]]","[[[3.0], [7.0]], [[3.0], [7.0]]]"
+B033.PY,PASS,PASS,False,1.0 / (30 - 5),0.04,0.04
+B034.PY,PASS,PASS,False,dict(rtol='ekki'),{'rtol': 'ekki'},{'rtol': 'ekki'}
+B035.PY,PASS,PASS,False,0 + 0 + (1 + 1),2,2
+B036.PY,PASS,PASS,False,"dict(a=[-1, 2], b=10)","{'a': [-1, 2], 'b': 10}","{'a': [-1, 2], 'b': 10}"
+B037.PY,PASS,PASS,False,8 * (0.7 - 0.5) + 5,6.6,6.6
+B038.PY,DIFFERENT,DIFFERENT,True,(27 + 1) / 3,9.333333333333334,9.33333333
+B039.PY,ERROR,PASS,False,12 >> 2,3,3
+B040.PY,PASS,PASS,False,1.0 - 2.0 + 3.0 - 4.0 + 5.0,3.0,3.0
+B041.PY,PASS,PASS,False,"dict(ms=100, mew=20)","{'ms': 100, 'mew': 20}","{'ms': 100, 'mew': 20}"
+B042.PY,PASS,PASS,False,"dict(xrtol=4e-10, xatol=1e-05)","{'xrtol': 4e-10, 'xatol': 1e-05}","{'xrtol': 4e-10, 'xatol': 1e-05}"
+B043.PY,DIFFERENT,DIFFERENT,True,25.0 - 4.0 / 36.0,24.88888888888889,24.8888889
+B044.PY,DIFFERENT,DIFFERENT,True,12.0 / 8.0 / 9.0 * 4,0.6666666666666666,0.666666667
+B045.PY,PASS,PASS,False,"dict(bbox_inches='tight', pad_inches='layout')","{'bbox_inches': 'tight', 'pad_inches': 'layout'}","{'bbox_inches': 'tight', 'pad_inches': 'layout'}"
+B046.PY,PASS,PASS,False,2 * 3 * 5 - 1,29,29
+B047.PY,PASS,PASS,False,"[1] * 2 + [3, 4, 5]","[1, 1, 3, 4, 5]","[1, 1, 3, 4, 5]"
+B048.PY,PASS,PASS,False,8 - 4 - 3,1,1
+B049.PY,PASS,PASS,False,"2 * [(-2.0, 2.0)]","[(-2.0, 2.0), (-2.0, 2.0)]","[(-2.0, 2.0), (-2.0, 2.0)]"
+B050.PY,PASS,PASS,False,dict(edgecolor='r'),{'edgecolor': 'r'},{'edgecolor': 'r'}
+B051.PY,PASS,PASS,False,5 * 2 + 6 * 3 + 5 * 6 * 4,148,148
+B052.PY,ERROR,ERROR,False,int(1e+23) == 1e+23,True,"16-BIT INTEGER OUT OF RANGEOverflowError?6 LINE 1"
+B053.PY,PASS,PASS,False,dict(atol='ekki'),{'atol': 'ekki'},{'atol': 'ekki'}
+B054.PY,PASS,PASS,False,9 * 0.2 + 1,2.8,2.8
+B055.PY,PASS,PASS,False,"dict(positions=[1, 5, 6, 7])","{'positions': [1, 5, 6, 7]}","{'positions': [1, 5, 6, 7]}"
+B056.PY,PASS,PASS,False,dict(box_aspect=1),{'box_aspect': 1},{'box_aspect': 1}
+B057.PY,DIFFERENT,DIFFERENT,True,8 * (0.7 - 0.5),1.5999999999999996,1.6
+B058.PY,PASS,PASS,False,"dict(atol=1e-12, rtol=0)","{'atol': 1e-12, 'rtol': 0}","{'atol': 1e-12, 'rtol': 0}"
+B059.PY,PASS,PASS,False,"[[-100, -200, -300]] * 2","[[-100, -200, -300], [-100, -200, -300]]","[[-100, -200, -300], [-100, -200, -300]]"
+B060.PY,ERROR,PASS,False,"list(zip(list(range(2, 4)), list(range(3, 5)))) + list(zip(list(range(3, 5)), list(range(2, 4))))","[(2, 3), (3, 4), (3, 2), (4, 3)]","[(2, 3), (3, 4), (3, 2), (4, 3)]"
+B061.PY,DIFFERENT,DIFFERENT,True,-150 * (1 - 1e-12),-149.99999999985,-150.0
+B062.PY,PASS,PASS,False,"dict(color='b', alpha=0.2)","{'color': 'b', 'alpha': 0.2}","{'color': 'b', 'alpha': 0.2}"
+B063.PY,DIFFERENT,DIFFERENT,True,4.5 / (3.5 * 3.5 * 2.5),0.1469387755102041,0.146938775
+B064.PY,ERROR,PASS,False,[tuple()] * 4,"[(), (), (), ()]","[(), (), (), ()]"
+B065.PY,ERROR,PASS,False,list(range(5)[::-1]),"[4, 3, 2, 1, 0]","[4, 3, 2, 1, 0]"
+B066.PY,PASS,PASS,False,3 * 4 * 5 * 6,360,360
+B067.PY,PASS,PASS,False,"[(-10, 10)] * 4","[(-10, 10), (-10, 10), (-10, 10), (-10, 10)]","[(-10, 10), (-10, 10), (-10, 10), (-10, 10)]"
+B068.PY,ERROR,PASS,False,"list(zip(('magnitude', 'psd'), (8, 4)))","[('magnitude', 8), ('psd', 4)]","[('magnitude', 8), ('psd', 4)]"
+B069.PY,PASS,PASS,False,dict(return_rank=True),{'return_rank': True},{'return_rank': True}
+B070.PY,PASS,PASS,False,"[(0.1, 10)] * 4","[(0.1, 10), (0.1, 10), (0.1, 10), (0.1, 10)]","[(0.1, 10), (0.1, 10), (0.1, 10), (0.1, 10)]"
+B071.PY,PASS,PASS,False,-4.0 - 4.25,-8.25,-8.25
+B072.PY,PASS,PASS,False,"list(range(-1, 8)) + [4.5, '5']","[-1, 0, 1, 2, 3, 4, 5, 6, 7, 4.5, '5']","[-1, 0, 1, 2, 3, 4, 5, 6, 7, 4.5, '5']"
+B073.PY,PASS,PASS,False,"dict(a=1, b=2, c=3)","{'a': 1, 'b': 2, 'c': 3}","{'a': 1, 'b': 2, 'c': 3}"
+B074.PY,PASS,PASS,False,4 + 4 + 1,9,9
+B075.PY,PASS,PASS,False,"[0.0, -1.0] * 2 + [0.0] + [-4] * 5","[0.0, -1.0, 0.0, -1.0, 0.0, -4, -4, -4, -4, -4]","[0.0, -1.0, 0.0, -1.0, 0.0, -4, -4, -4, -4, -4]"
+B076.PY,PASS,PASS,False,dict(orientation='horizontal'),{'orientation': 'horizontal'},{'orientation': 'horizontal'}
+B077.PY,PASS,PASS,False,dict(key='control'),{'key': 'control'},{'key': 'control'}
+B078.PY,ERROR,PASS,False,"list(zip([3, 4, 2], [13, 7, 17]))","[(3, 13), (4, 7), (2, 17)]","[(3, 13), (4, 7), (2, 17)]"
+B079.PY,PASS,PASS,False,5 * 2 + 6 * 3,28,28
+B080.PY,PASS,PASS,False,12 * (27 + 1),336,336
+B081.PY,PASS,PASS,False,"(2,) * 5","(2, 2, 2, 2, 2)","(2, 2, 2, 2, 2)"
+B082.PY,PASS,PASS,False,"list(range(-10, 0))","[-10, -9, -8, -7, -6, -5, -4, -3, -2, -1]","[-10, -9, -8, -7, -6, -5, -4, -3, -2, -1]"
+B083.PY,PASS,PASS,False,"list(range(1, -2, -1))","[1, 0, -1]","[1, 0, -1]"
+B084.PY,PASS,PASS,False,int(-0.9),0,0
+B085.PY,PASS,PASS,False,"list(range(51, 101, 5))","[51, 56, 61, 66, 71, 76, 81, 86, 91, 96]","[51, 56, 61, 66, 71, 76, 81, 86, 91, 96]"
+B086.PY,DIFFERENT,DIFFERENT,True,(-2.0 + 0.0001) / (2.0 + 0.0001),-0.99990000499975,-0.999900005
+B087.PY,PASS,PASS,False,[None] * 6,"[None, None, None, None, None, None]","[None, None, None, None, None, None]"
+B088.PY,ERROR,PASS,False,"123 == int('234', 7)",True,True
+B089.PY,DIFFERENT,DIFFERENT,True,(2.0 - 0.0001) / (2.0 + 0.0001),0.99990000499975,0.999900005
+B090.PY,PASS,PASS,False,dict(fill=True),{'fill': True},{'fill': True}
+B091.PY,PASS,PASS,False,"dict(t=[1, -1], c=[1.0], k=0)","{'t': [1, -1], 'c': [1.0], 'k': 0}","{'t': [1, -1], 'c': [1.0], 'k': 0}"
+B092.PY,PASS,PASS,False,4 * 1 / 2,2.0,2.0
+B093.PY,DIFFERENT,DIFFERENT,True,2 * 3 * 0.2,1.2000000000000002,1.2
+B094.PY,PASS,PASS,False,dict(c='b'),{'c': 'b'},{'c': 'b'}
+B095.PY,ERROR,PASS,False,85 ^ -219,-144,-144
+B096.PY,PASS,PASS,False,1 + 0.5 * 5 - 2,1.5,1.5
+B097.PY,ERROR,PASS,False,"list(enumerate(['vertical', 'horizontal']))","[(0, 'vertical'), (1, 'horizontal')]","[(0, 'vertical'), (1, 'horizontal')]"
+B098.PY,PASS,PASS,False,4 * 6 * 6 * 3 * 4,1728,1728
+B099.PY,PASS,PASS,False,"list(range(1, 7 + 1))","[1, 2, 3, 4, 5, 6, 7]","[1, 2, 3, 4, 5, 6, 7]"
+B100.PY,PASS,PASS,False,4 * 3 * 2 + 1,25,25
+B101.PY,DIFFERENT,DIFFERENT,True,1 * 2 * 0.2 * 0.8,0.32000000000000006,0.32
+B102.PY,PASS,PASS,False,8 * 2 + 1,17,17
+B103.PY,PASS,PASS,False,"list(range(-1, 1))","[-1, 0]","[-1, 0]"
+B104.PY,PASS,PASS,False,dict(ext=2),{'ext': 2},{'ext': 2}
+B105.PY,PASS,PASS,False,dict(method='L-BFGS-B'),{'method': 'L-BFGS-B'},{'method': 'L-BFGS-B'}
+B106.PY,PASS,PASS,False,"dict(MPLBACKEND='TkAgg', MPL_TEST_ESCAPE_HATCH='1')","{'MPLBACKEND': 'TkAgg', 'MPL_TEST_ESCAPE_HATCH': '1'}","{'MPLBACKEND': 'TkAgg', 'MPL_TEST_ESCAPE_HATCH': '1'}"
+B107.PY,PASS,PASS,False,"list(range(-12, -5))","[-12, -11, -10, -9, -8, -7, -6]","[-12, -11, -10, -9, -8, -7, -6]"
+B108.PY,PASS,PASS,False,4.5 * 1.5 * 0.5,3.375,3.375
+B109.PY,PASS,PASS,False,dict(capwidths=[1]),{'capwidths': [1]},{'capwidths': [1]}
+B110.PY,PASS,PASS,False,"list(range(1, 12))","[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]","[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+B111.PY,PASS,PASS,False,"dict(useblit=True, button=1)","{'useblit': True, 'button': 1}","{'useblit': True, 'button': 1}"
+B112.PY,ERROR,DIFFERENT,False,[range(15)] * 3,"[range(0, 15), range(0, 15), range(0, 15)]","[[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]]"
+B113.PY,PASS,PASS,False,[2] * 3,"[2, 2, 2]","[2, 2, 2]"
+B114.PY,DIFFERENT,DIFFERENT,True,5.0 * 8.0 / 15.0,2.6666666666666665,2.66666667
+B115.PY,PASS,PASS,False,"[(0, 1)] * 2","[(0, 1), (0, 1)]","[(0, 1), (0, 1)]"
+B116.PY,PASS,PASS,False,"list(range(5, 0, -1))","[5, 4, 3, 2, 1]","[5, 4, 3, 2, 1]"
+B117.PY,PASS,PASS,False,[1.1] * 5 + [4],"[1.1, 1.1, 1.1, 1.1, 1.1, 4]","[1.1, 1.1, 1.1, 1.1, 1.1, 4]"
+B118.PY,PASS,PASS,False,1 * 2 * 3,6,6
+B119.PY,DIFFERENT,DIFFERENT,True,3 * 0.8 * 0.8 + 1 * 2 * 0.2 * 0.8 + 4 * 0.2 * 0.2,2.4000000000000004,2.4
+B120.PY,PASS,PASS,False,dict(color='r'),{'color': 'r'},{'color': 'r'}
+B121.PY,PASS,PASS,False,"[[1, 0, 0]] * 3","[[1, 0, 0], [1, 0, 0], [1, 0, 0]]","[[1, 0, 0], [1, 0, 0], [1, 0, 0]]"
+B122.PY,PASS,PASS,False,dict(eigvals_only=True),{'eigvals_only': True},{'eigvals_only': True}
+B123.PY,PASS,PASS,False,0.9 * 0.2 + 0.1,0.28,0.28
+B124.PY,DIFFERENT,DIFFERENT,True,-2.5 / 3.0,-0.8333333333333334,-0.833333333
+B125.PY,DIFFERENT,DIFFERENT,True,4 / 3.0,1.3333333333333333,1.33333333
+B126.PY,PASS,PASS,False,dict(axis=4),{'axis': 4},{'axis': 4}
+B127.PY,PASS,PASS,False,len('SKIP:'),5,5
+B128.PY,PASS,PASS,False,"dict(t=[0.0, 0, 1, 1, 2, 3], c=[1.0, 1, 1], k=2)","{'t': [0.0, 0, 1, 1, 2, 3], 'c': [1.0, 1, 1], 'k': 2}","{'t': [0.0, 0, 1, 1, 2, 3], 'c': [1.0, 1, 1], 'k': 2}"
+B129.PY,PASS,PASS,False,"[[[2, 1], [3, 4]]] * 2","[[[2, 1], [3, 4]], [[2, 1], [3, 4]]]","[[[2, 1], [3, 4]], [[2, 1], [3, 4]]]"
+B130.PY,PASS,PASS,False,"dict(x=[2, 2, 3, 4])","{'x': [2, 2, 3, 4]}","{'x': [2, 2, 3, 4]}"
+B131.PY,PASS,PASS,False,"dict(size=4, width=1.5)","{'size': 4, 'width': 1.5}","{'size': 4, 'width': 1.5}"
+B132.PY,PASS,PASS,False,dict(atol=-1),{'atol': -1},{'atol': -1}
+B133.PY,PASS,PASS,False,'1.' + '0' * 20 + '1',1.000000000000000000001,1.000000000000000000001
+B134.PY,PASS,PASS,False,"['r', 'g', 'b', 'c', 'm'] * 2","['r', 'g', 'b', 'c', 'm', 'r', 'g', 'b', 'c', 'm']","['r', 'g', 'b', 'c', 'm', 'r', 'g', 'b', 'c', 'm']"
+B135.PY,PASS,PASS,False,4.0 / 5.0,0.8,0.8
+B136.PY,ERROR,PASS,False,"list(zip([-10, -3, -15], [13, 7, 17]))","[(-10, 13), (-3, 7), (-15, 17)]","[(-10, 13), (-3, 7), (-15, 17)]"
+B137.PY,ERROR,PASS,False,"list(zip([3, 4, 2], [12.1, 35, 17]))","[(3, 12.1), (4, 35), (2, 17)]","[(3, 12.1), (4, 35), (2, 17)]"
+B138.PY,DIFFERENT,DIFFERENT,True,5.0 - 7.0 / 3,2.6666666666666665,2.66666667
+B139.PY,PASS,PASS,False,2 * (2.5 - 0.5 * 2),3.0,3.0
+B140.PY,ERROR,DIFFERENT,False,"list({1, 11, 2})","[1, 2, 11]","[1, 11, 2]"
+B141.PY,DIFFERENT,DIFFERENT,True,1 / 1.0 + 1 / 2.0 + 1 / 3.0 + 1 / 4.0,2.083333333333333,2.08333333
+B142.PY,DIFFERENT,DIFFERENT,True,2.0 / 3 + 0.0001,0.6667666666666666,0.666766667
+B143.PY,PASS,PASS,False,dict(xatol=-1),{'xatol': -1},{'xatol': -1}
+B144.PY,DIFFERENT,DIFFERENT,True,190.0 / 21 / 26,0.34798534798534797,0.347985348
+B145.PY,PASS,PASS,False,12 * [3],"[3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]","[3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]"
+B146.PY,ERROR,PASS,False,"list(zip((0.2, 0.5, 0.8), (0, 45, 90)))","[(0.2, 0), (0.5, 45), (0.8, 90)]","[(0.2, 0), (0.5, 45), (0.8, 90)]"
+B147.PY,ERROR,PASS,False,"list(enumerate([0, 90, 180, 270]))","[(0, 0), (1, 90), (2, 180), (3, 270)]","[(0, 0), (1, 90), (2, 180), (3, 270)]"
+B148.PY,PASS,PASS,False,dict(overwrite_b=True),{'overwrite_b': True},{'overwrite_b': True}
+B149.PY,DIFFERENT,DIFFERENT,True,(1 + 0.2) / (1 - 0.2),1.4999999999999998,1.5
+B150.PY,PASS,PASS,False,dict(foo=0),{'foo': 0},{'foo': 0}
+B151.PY,PASS,PASS,False,2 * (1 + 4.0) / (4.0 - 3),10.0,10.0
+B152.PY,PASS,PASS,False,2 + 1e-07,2.0000001,2.0000001
+B153.PY,PASS,PASS,False,[1] * 3 + [-1],"[1, 1, 1, -1]","[1, 1, 1, -1]"
+B154.PY,PASS,PASS,False,dict(showfliers=False),{'showfliers': False},{'showfliers': False}
+B155.PY,PASS,PASS,False,5 * 0.4 * 0.6,1.2,1.2
+B156.PY,ERROR,PASS,False,"list(zip((1, 1, 2), (3, 2, 4)))","[(1, 3), (1, 2), (2, 4)]","[(1, 3), (1, 2), (2, 4)]"
+B157.PY,PASS,PASS,False,"[(0,)] * 4","[(0,), (0,), (0,), (0,)]","[(0,), (0,), (0,), (0,)]"
+B158.PY,ERROR,ERROR,False,-1e-50,-1e-50," SYNTAX NEAR COL 11?S LINE 1"
+B159.PY,DIFFERENT,DIFFERENT,True,0.2 * 250 / 3 * 0.5,8.333333333333334,8.33333333
+B160.PY,PASS,PASS,False,"dict(t=[[1], [1]], c=[1.0], k=0)","{'t': [[1], [1]], 'c': [1.0], 'k': 0}","{'t': [[1], [1]], 'c': [1.0], 'k': 0}"
+B161.PY,ERROR,PASS,False,"list(zip('SUO', ['bytes8', 'str32', 'object']))","[('S', 'bytes8'), ('U', 'str32'), ('O', 'object')]","[('S', 'bytes8'), ('U', 'str32'), ('O', 'object')]"
+B162.PY,ERROR,PASS,False,ord('M'),77,77
+B163.PY,PASS,PASS,False,"dict(epsrel=1e-05, epsabs=1e-05)","{'epsrel': 1e-05, 'epsabs': 1e-05}","{'epsrel': 1e-05, 'epsabs': 1e-05}"
+B164.PY,PASS,PASS,False,2 * 9,18,18
+B165.PY,DIFFERENT,DIFFERENT,True,6.0 / (4.01 - 4.0),600.0000000000128,600.000013
+B166.PY,PASS,PASS,False,1 + 3 - 2,2,2
+B167.PY,ERROR,PASS,False,"list(zip([4, 3.5, 4.5], ['both', 'low', 'high']))","[(4, 'both'), (3.5, 'low'), (4.5, 'high')]","[(4, 'both'), (3.5, 'low'), (4.5, 'high')]"
+B168.PY,ERROR,PASS,False,float(0),0.0,0.0
+B169.PY,PASS,PASS,False,1.2 - 2,-0.8,-0.8
+B170.PY,PASS,PASS,False,12.0 * 10.0,120.0,120.0
+B171.PY,PASS,PASS,False,"dict(xdata=100, ydata=125)","{'xdata': 100, 'ydata': 125}","{'xdata': 100, 'ydata': 125}"
+B172.PY,ERROR,ERROR,False,float('-inf'),-inf,"Type/Index?9 LINE 1"
+B173.PY,PASS,PASS,False,1.0 - 2.0 + 3.0,2.0,2.0
+B174.PY,DIFFERENT,DIFFERENT,True,-1.0 / 15,-0.06666666666666667,-0.0666666667
+B175.PY,PASS,PASS,False,"[1, 2, 3] * 2","[1, 2, 3, 1, 2, 3]","[1, 2, 3, 1, 2, 3]"
+B176.PY,DIFFERENT,DIFFERENT,True,1.0 / 1 + 1.0 / 2 + 1.0 / 3,1.8333333333333333,1.83333333
+B177.PY,ERROR,PASS,False,"list(zip([-10, 2, 2, -15], [13, 7, 14, 17]))","[(-10, 13), (2, 7), (2, 14), (-15, 17)]","[(-10, 13), (2, 7), (2, 14), (-15, 17)]"
+B178.PY,DIFFERENT,DIFFERENT,True,2 * 8 / 3.0,5.333333333333333,5.33333334
+B179.PY,PASS,PASS,False,2 > 1,True,True
+B180.PY,PASS,PASS,False,dict(lmb=1.5),{'lmb': 1.5},{'lmb': 1.5}
+B181.PY,PASS,PASS,False,dict(arrowstyle='->'),{'arrowstyle': '->'},{'arrowstyle': '->'}
+B182.PY,ERROR,PASS,False,"list(enumerate(('scaled', 'tight', 'image')))","[(0, 'scaled'), (1, 'tight'), (2, 'image')]","[(0, 'scaled'), (1, 'tight'), (2, 'image')]"
+B183.PY,PASS,PASS,False,dict(distribution='normal'),{'distribution': 'normal'},{'distribution': 'normal'}
+B184.PY,PASS,PASS,False,"[0.0, -1.0] * 2 + [0.0]","[0.0, -1.0, 0.0, -1.0, 0.0]","[0.0, -1.0, 0.0, -1.0, 0.0]"
+B185.PY,PASS,PASS,False,1 + 1.1 / 80,1.01375,1.01375
+B186.PY,DIFFERENT,DIFFERENT,True,1.0 / 1 + 1.0 / 2 + 1.0 / 3 + 1.0 / 4,2.083333333333333,2.08333333
+B187.PY,ERROR,DIFFERENT,False,"(chr(0),) * 4","('\x00', '\x00', '\x00', '\x00')","(' ', ' ', ' ', ' ')"
+B188.PY,DIFFERENT,DIFFERENT,True,4.0 / 3 - 2 * 4,-6.666666666666667,-6.66666667
+B189.PY,PASS,PASS,False,"dict(order=2, maxiter=1, step_direction=1)","{'order': 2, 'maxiter': 1, 'step_direction': 1}","{'order': 2, 'maxiter': 1, 'step_direction': 1}"
+B190.PY,PASS,PASS,False,1 - 1 / 500,0.998,0.998
+B191.PY,ERROR,PASS,False,"list(enumerate([0, 2]))","[(0, 0), (1, 2)]","[(0, 0), (1, 2)]"
+B192.PY,ERROR,ERROR,False,1e-99 + 1,1.0," SYNTAX NEAR COL 10?S LINE 1"
+B193.PY,ERROR,PASS,False,"list(zip([-10, -5, 2, -15], [13, 7, 7, 17]))","[(-10, 13), (-5, 7), (2, 7), (-15, 17)]","[(-10, 13), (-5, 7), (2, 7), (-15, 17)]"
+B194.PY,PASS,PASS,False,(100 - 5) * (100 - 8),8740,8740
+B195.PY,PASS,PASS,False,int(0.9),0,0
+B196.PY,PASS,PASS,False,"[(78, 102), (33, 45)] + [(27, 45)] * 3","[(78, 102), (33, 45), (27, 45), (27, 45), (27, 45)]","[(78, 102), (33, 45), (27, 45), (27, 45), (27, 45)]"
+B197.PY,PASS,PASS,False,"[[100, 200]] * 2","[[100, 200], [100, 200]]","[[100, 200], [100, 200]]"
+B198.PY,PASS,PASS,False,"[0.0, -1.0] * 2","[0.0, -1.0, 0.0, -1.0]","[0.0, -1.0, 0.0, -1.0]"
+B199.PY,PASS,PASS,False,2.5 - 0.5 * 2,1.5,1.5
+B200.PY,PASS,PASS,False,[6] + [7] * 2,"[6, 7, 7]","[6, 7, 7]"
+B201.PY,PASS,PASS,False,100 - 5,95,95
+B202.PY,PASS,PASS,False,dict(capwidths=0.6),{'capwidths': 0.6},{'capwidths': 0.6}
+B203.PY,DIFFERENT,DIFFERENT,True,3 * 0.9 + 1.0 * 0.1,2.8000000000000003,2.8
+B204.PY,PASS,PASS,False,['reflect'] * 2,"['reflect', 'reflect']","['reflect', 'reflect']"
+B205.PY,PASS,PASS,False,dict(aspect='equal'),{'aspect': 'equal'},{'aspect': 'equal'}
+B206.PY,ERROR,PASS,False,tuple('BC'),"('B', 'C')","('B', 'C')"
+B207.PY,PASS,PASS,False,"[(0, None)] * 3","[(0, None), (0, None), (0, None)]","[(0, None), (0, None), (0, None)]"
+B208.PY,PASS,PASS,False,dict(n_resamples=999),{'n_resamples': 999},{'n_resamples': 999}
+B209.PY,ERROR,PASS,False,-85 & 219,139,139
+B210.PY,PASS,PASS,False,"dict(a=1, b=2)","{'a': 1, 'b': 2}","{'a': 1, 'b': 2}"
+B211.PY,DIFFERENT,DIFFERENT,True,1.0 + 1e-13,1.0000000000001,1.0
+B212.PY,PASS,PASS,False,-3 - 2 - 1,-6,-6
+B213.PY,PASS,PASS,False,list(range(9)),"[0, 1, 2, 3, 4, 5, 6, 7, 8]","[0, 1, 2, 3, 4, 5, 6, 7, 8]"
+B214.PY,PASS,PASS,False,'1.' + '9' * 20,1.99999999999999999999,1.99999999999999999999
+B215.PY,PASS,PASS,False,"['a', 'b', 'c', 'd'] + 6 * ['']","['a', 'b', 'c', 'd', '', '', '', '', '', '']","['a', 'b', 'c', 'd', '', '', '', '', '', '']"
+B216.PY,PASS,PASS,False,(4.0 - 2) / 4.0,0.5,0.5
+B217.PY,PASS,PASS,False,"dict(widths=[0.1, 0.25, 0.65, 0.85])","{'widths': [0.1, 0.25, 0.65, 0.85]}","{'widths': [0.1, 0.25, 0.65, 0.85]}"
+B218.PY,DIFFERENT,DIFFERENT,True,-80 / 7,-11.428571428571429,-11.4285714
+B219.PY,PASS,PASS,False,dict(enikibeniki=-101),{'enikibeniki': -101},{'enikibeniki': -101}
+B220.PY,PASS,PASS,False,dict(dpi=200),{'dpi': 200},{'dpi': 200}
+B221.PY,DIFFERENT,DIFFERENT,True,2 * 5.5 / 1.5,7.333333333333333,7.33333334
+B222.PY,ERROR,ERROR,False,"dict(atol=1e-18, rtol=1e-15)","{'atol': 1e-18, 'rtol': 1e-15}","16-BIT INTEGER OUT OF RANGEOverflowError?6 LINE 1"
+B223.PY,DIFFERENT,DIFFERENT,True,2 - 2.0 / 28,1.9285714285714286,1.92857143
+B224.PY,PASS,PASS,False,[10.4352] + 2 * [4.8599],"[10.4352, 4.8599, 4.8599]","[10.4352, 4.8599, 4.8599]"
+B225.PY,PASS,PASS,False,-1 * 1,-1,-1
+B226.PY,DIFFERENT,DIFFERENT,True,1 / 1.0 + 1 / 2.0 + 1 / 3.0,1.8333333333333333,1.83333333
+B227.PY,PASS,PASS,False,"dict(size=3, mode='constant', origin=0)","{'size': 3, 'mode': 'constant', 'origin': 0}","{'size': 3, 'mode': 'constant', 'origin': 0}"
+B228.PY,ERROR,ERROR,False,+float('inf'),inf,"Type/Index?9 LINE 1"
+B229.PY,PASS,PASS,False,"dict(edgecolors=['r', 'g'])","{'edgecolors': ['r', 'g']}","{'edgecolors': ['r', 'g']}"
+B230.PY,PASS,PASS,False,int(2),2,2
+B231.PY,PASS,PASS,False,1 - -0.5,1.5,1.5
+B232.PY,PASS,PASS,False,"dict(t=[0, 1, 2, 3, 4], c=[1.0, 1.0], k=2)","{'t': [0, 1, 2, 3, 4], 'c': [1.0, 1.0], 'k': 2}","{'t': [0, 1, 2, 3, 4], 'c': [1.0, 1.0], 'k': 2}"
+B233.PY,PASS,PASS,False,dict(origin=0),{'origin': 0},{'origin': 0}
+B234.PY,PASS,PASS,False,"list(range(-5, 7, 2))","[-5, -3, -1, 1, 3, 5]","[-5, -3, -1, 1, 3, 5]"
+B235.PY,PASS,PASS,False,"dict(xunits=None, yunits=None)","{'xunits': None, 'yunits': None}","{'xunits': None, 'yunits': None}"
+B236.PY,PASS,PASS,False,[-4] * 5,"[-4, -4, -4, -4, -4]","[-4, -4, -4, -4, -4]"
+B237.PY,ERROR,ERROR,False,-float('Inf'),-inf,"Type/Index?9 LINE 1"
+B238.PY,PASS,PASS,False,1.0 + 2.0 + 3.0,6.0,6.0
+B239.PY,PASS,PASS,False,3 * 0.8 * 0.8 + 1 * 2 * 0.2 * 0.8,2.24,2.24
+B240.PY,PASS,PASS,False,[0] + 5 * [9],"[0, 9, 9, 9, 9, 9]","[0, 9, 9, 9, 9, 9]"
+B241.PY,PASS,PASS,False,"dict(M=6, N=4)","{'M': 6, 'N': 4}","{'M': 6, 'N': 4}"
+B242.PY,PASS,PASS,False,0 + 0 + (1 + 1) + (2 + 2),6,6
+B243.PY,ERROR,ERROR,False,4.7 % 2,0.7000000000000002,"Type/Index?9 LINE 1"
+B244.PY,ERROR,PASS,False,"list(zip(['a', 'b', 'c'], [10, 20, 50]))","[('a', 10), ('b', 20), ('c', 50)]","[('a', 10), ('b', 20), ('c', 50)]"
+B245.PY,PASS,PASS,False,"6 * [(0, 1)]","[(0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1)]","[(0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1)]"
+B246.PY,PASS,PASS,False,dict(rank=3),{'rank': 3},{'rank': 3}
+B247.PY,PASS,PASS,False,[0] * 7 + [1],"[0, 0, 0, 0, 0, 0, 0, 1]","[0, 0, 0, 0, 0, 0, 0, 1]"
+B248.PY,PASS,PASS,False,[None] + list(range(12)),"[None, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]","[None, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+B249.PY,DIFFERENT,DIFFERENT,True,1 / (12 * 533),0.00015634771732332708,1.56347717E-04
+B250.PY,PASS,PASS,False,"dict(bp_in=(-1, 2), residual='all', squared=True)","{'bp_in': (-1, 2), 'residual': 'all', 'squared': True}","{'bp_in': (-1, 2), 'residual': 'all', 'squared': True}"
+B251.PY,PASS,PASS,False,2 * (1 + 0.0001),2.0002,2.0002
+B252.PY,PASS,PASS,False,dict(maxiter=100),{'maxiter': 100},{'maxiter': 100}
+B253.PY,PASS,PASS,False,5 * 2 + 6 * 3 - 5 * 6 * 4,-92,-92
+B254.PY,ERROR,PASS,False,"list(enumerate(['in', 'out', 'inout']))","[(0, 'in'), (1, 'out'), (2, 'inout')]","[(0, 'in'), (1, 'out'), (2, 'inout')]"
+B255.PY,ERROR,ERROR,False,"int('677', 8) == int('1BF', 16) == 447",True," SYNTAX NEAR COL 39?S LINE 1"
+B256.PY,PASS,PASS,False,"[0, 1, 2] + [5, 0, -5, -10]","[0, 1, 2, 5, 0, -5, -10]","[0, 1, 2, 5, 0, -5, -10]"
+B257.PY,PASS,PASS,False,"dict(capwidths=[0.0, 0.1, 0.5, 1.0])","{'capwidths': [0.0, 0.1, 0.5, 1.0]}","{'capwidths': [0.0, 0.1, 0.5, 1.0]}"
+B258.PY,DIFFERENT,DIFFERENT,True,1.0 + 1.0 / 2 + 1.0 / 3,1.8333333333333333,1.83333333
+B259.PY,ERROR,PASS,False,"list(zip([360.0, 377.0, 720 + 177.2], [0.0, 17.0, 177.2]))","[(360.0, 0.0), (377.0, 17.0), (897.2, 177.2)]","[(360.0, 0.0), (377.0, 17.0), (897.2, 177.2)]"
+B260.PY,PASS,PASS,False,0.7 / 2,0.35,0.35
+B261.PY,PASS,PASS,False,10 * [[]],"[[], [], [], [], [], [], [], [], [], []]","[[], [], [], [], [], [], [], [], [], []]"
+B262.PY,PASS,PASS,False,"[(0, 2.0)] * 4","[(0, 2.0), (0, 2.0), (0, 2.0), (0, 2.0)]","[(0, 2.0), (0, 2.0), (0, 2.0), (0, 2.0)]"
+B263.PY,ERROR,PASS,False,-85 | 219,-5,-5
+B264.PY,PASS,PASS,False,[[5.0] * 2] * 2,"[[5.0, 5.0], [5.0, 5.0]]","[[5.0, 5.0], [5.0, 5.0]]"
+B265.PY,ERROR,DIFFERENT,False,"[range(-2, 3)] * 3","[range(-2, 3), range(-2, 3), range(-2, 3)]","[[-2, -1, 0, 1, 2], [-2, -1, 0, 1, 2], [-2, -1, 0, 1, 2]]"
+B266.PY,PASS,PASS,False,"dict(boxstyle='square', facecolor='lightgrey')","{'boxstyle': 'square', 'facecolor': 'lightgrey'}","{'boxstyle': 'square', 'facecolor': 'lightgrey'}"
+B267.PY,DIFFERENT,DIFFERENT,True,1 / (12 * (27 + 1)),0.002976190476190476,2.97619048E-03
+B268.PY,DIFFERENT,DIFFERENT,True,2.01 - 2.0,0.009999999999999787,9.99999978E-03
+B269.PY,PASS,PASS,False,"[[True, False, None]] * 2","[[True, False, None], [True, False, None]]","[[True, False, None], [True, False, None]]"
+B270.PY,PASS,PASS,False,"dict(edgecolor='r', edgecolors='g')","{'edgecolor': 'r', 'edgecolors': 'g'}","{'edgecolor': 'r', 'edgecolors': 'g'}"
+B271.PY,PASS,PASS,False,"dict(maxprec=200, maxterms=200)","{'maxprec': 200, 'maxterms': 200}","{'maxprec': 200, 'maxterms': 200}"
+B272.PY,PASS,PASS,False,int(-3 - 2 - 1),-6,-6
+B273.PY,PASS,PASS,False,+0.7922,0.7922,0.7922
+B274.PY,PASS,PASS,False,dict(aspect=1),{'aspect': 1},{'aspect': 1}
+B275.PY,PASS,PASS,False,1.5 - 2 * 4,-6.5,-6.5
+B276.PY,PASS,PASS,False,"""Trend type must be 'linear' "" + ""or 'constant'""",Trend type must be 'linear' or 'constant',Trend type must be 'linear' or 'constant'
+B277.PY,PASS,PASS,False,[2] * 3 + [3] * 4 + [5] * 5 + [6] * 4,"[2, 2, 2, 3, 3, 3, 3, 5, 5, 5, 5, 5, 6, 6, 6, 6]","[2, 2, 2, 3, 3, 3, 3, 5, 5, 5, 5, 5, 6, 6, 6, 6]"
+B278.PY,PASS,PASS,False,6 * [''],"['', '', '', '', '', '']","['', '', '', '', '', '']"
+B279.PY,DIFFERENT,DIFFERENT,True,5 * 6.0 / 7,4.285714285714286,4.28571429
+B280.PY,ERROR,PASS,False,"list(zip(list(range(3, 5)), list(range(2, 4))))","[(3, 2), (4, 3)]","[(3, 2), (4, 3)]"
+B281.PY,ERROR,PASS,False,-85 ^ 219,-144,-144
+B282.PY,PASS,PASS,False,"[-459, 37, 43, 45, 45, 48, 54, 55, 58] + [59] * 3","[-459, 37, 43, 45, 45, 48, 54, 55, 58, 59, 59, 59]","[-459, 37, 43, 45, 45, 48, 54, 55, 58, 59, 59, 59]"
+B283.PY,DIFFERENT,DIFFERENT,True,2 / 21,0.09523809523809523,0.0952380953
+B284.PY,ERROR,PASS,False,85 & -219,5,5
+B285.PY,PASS,PASS,False,1 - -3,4,4
+B286.PY,PASS,PASS,False,"list(range(1, 8, 2))","[1, 3, 5, 7]","[1, 3, 5, 7]"
+B287.PY,ERROR,PASS,False,tuple(range(5)),"(0, 1, 2, 3, 4)","(0, 1, 2, 3, 4)"
+B288.PY,DIFFERENT,DIFFERENT,True,2.0 / 3.0 * 0.01,0.006666666666666666,6.66666667E-03
+B289.PY,PASS,PASS,False,dict(alternative='less'),{'alternative': 'less'},{'alternative': 'less'}
+B290.PY,ERROR,PASS,False,-12 >> 2,-3,-3
+B291.PY,PASS,PASS,False,dict(showcaps=False),{'showcaps': False},{'showcaps': False}
+B292.PY,PASS,PASS,False,"dict(linestyle='--', color='g', lw=3)","{'linestyle': '--', 'color': 'g', 'lw': 3}","{'linestyle': '--', 'color': 'g', 'lw': 3}"
+B293.PY,PASS,PASS,False,dict(patch_artist=True),{'patch_artist': True},{'patch_artist': True}
+B294.PY,PASS,PASS,False,list(range(3 + 1)),"[0, 1, 2, 3]","[0, 1, 2, 3]"
+B295.PY,DIFFERENT,DIFFERENT,True,12.0 / 8.0 / 9.0,0.16666666666666666,0.166666667
+B296.PY,PASS,PASS,False,'< <= > >= == <> !='.split(),"['<', '<=', '>', '>=', '==', '<>', '!=']","['<', '<=', '>', '>=', '==', '<>', '!=']"
+B297.PY,PASS,PASS,False,"dict(arrowstyle='->', connectionstyle='arc3')","{'arrowstyle': '->', 'connectionstyle': 'arc3'}","{'arrowstyle': '->', 'connectionstyle': 'arc3'}"
+B298.PY,ERROR,ERROR,False,"dict(t=[1, 1j], c=[1.0], k=0)","{'t': [1, 1j], 'c': [1.0], 'k': 0}"," SYNTAX NEAR COL 19?S LINE 1"
+B299.PY,PASS,PASS,False,"list(range(1, 5)) + [10, 20]","[1, 2, 3, 4, 10, 20]","[1, 2, 3, 4, 10, 20]"
+B300.PY,DIFFERENT,DIFFERENT,False,dict(atol=0.001),{'atol': 0.001},{'atol': 1e-03}
+B301.PY,PASS,PASS,False,dict(facecolor='red'),{'facecolor': 'red'},{'facecolor': 'red'}
+B302.PY,DIFFERENT,DIFFERENT,True,3.0 / (1.0 / 1 + 1.0 / 2 + 1.0 / 3),1.6363636363636365,1.63636364
+B303.PY,PASS,PASS,False,int(1.2 + 2),3,3
+B304.PY,PASS,PASS,False,"[[1, 0, 0, 0.5]] * 3","[[1, 0, 0, 0.5], [1, 0, 0, 0.5], [1, 0, 0, 0.5]]","[[1, 0, 0, 0.5], [1, 0, 0, 0.5], [1, 0, 0, 0.5]]"
+B305.PY,PASS,PASS,False,"dict(positions=[2, 3])","{'positions': [2, 3]}","{'positions': [2, 3]}"
+B306.PY,PASS,PASS,False,[6] + [7] * 2 + [8] * 4 + [9] * 9,"[6, 7, 7, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9, 9, 9, 9]","[6, 7, 7, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9, 9, 9, 9]"
+B307.PY,ERROR,ERROR,False,dict(klass=dict),{'klass': <class 'dict'>},"NameError?5 LINE 1"
+B308.PY,PASS,PASS,False,int(-9),-9,-9
+B309.PY,PASS,PASS,False,[0.45] * 3,"[0.45, 0.45, 0.45]","[0.45, 0.45, 0.45]"
+B310.PY,PASS,PASS,False,['r'] * 5 + ['g'] * 5,"['r', 'r', 'r', 'r', 'r', 'g', 'g', 'g', 'g', 'g']","['r', 'r', 'r', 'r', 'r', 'g', 'g', 'g', 'g', 'g']"
+B311.PY,ERROR,PASS,False,"list(enumerate(['edgecolor', 'edgecolors'], start=6))","[(6, 'edgecolor'), (7, 'edgecolors')]","[(6, 'edgecolor'), (7, 'edgecolors')]"
+B312.PY,PASS,PASS,False,1.0 - 2.0 + 3.0 - 4.0,-2.0,-2.0
+B313.PY,PASS,PASS,False,dict(edgecolors='none'),{'edgecolors': 'none'},{'edgecolors': 'none'}
+B314.PY,ERROR,PASS,False,"sorted(['0.5', 'std::sqrt(x)'])","['0.5', 'std::sqrt(x)']","['0.5', 'std::sqrt(x)']"
+B315.PY,PASS,PASS,False,"dict(showmeans=True, meanline=False)","{'showmeans': True, 'meanline': False}","{'showmeans': True, 'meanline': False}"
+B316.PY,ERROR,PASS,False,bool(0.0),False,False
+B317.PY,PASS,PASS,False,64 + 8,72,72
+B318.PY,PASS,PASS,False,180 // 3,60,60
+B319.PY,PASS,PASS,False,dict(stepsize=0.05),{'stepsize': 0.05},{'stepsize': 0.05}
+B320.PY,PASS,PASS,False,"dict(linestyle='none', marker='d', mfc='green')","{'linestyle': 'none', 'marker': 'd', 'mfc': 'green'}","{'linestyle': 'none', 'marker': 'd', 'mfc': 'green'}"
+B321.PY,ERROR,PASS,False,"list(enumerate((None, 'auto', 0.1)))","[(0, None), (1, 'auto'), (2, 0.1)]","[(0, None), (1, 'auto'), (2, 0.1)]"
+B322.PY,PASS,PASS,False,dict(rtol=1e-06),{'rtol': 1e-06},{'rtol': 1e-06}
+B323.PY,PASS,PASS,False,"list(range(170, 20, -29))","[170, 141, 112, 83, 54, 25]","[170, 141, 112, 83, 54, 25]"
+B324.PY,PASS,PASS,False,"dict(whis=[0, 100])","{'whis': [0, 100]}","{'whis': [0, 100]}"
+B325.PY,PASS,PASS,False,"dict(origin=(-1, 0, 1))","{'origin': (-1, 0, 1)}","{'origin': (-1, 0, 1)}"
+B326.PY,PASS,PASS,False,'Add Mul Pow sin cos exp And Derivative Integral Sum'.upper(),ADD MUL POW SIN COS EXP AND DERIVATIVE INTEGRAL SUM,ADD MUL POW SIN COS EXP AND DERIVATIVE INTEGRAL SUM
+B327.PY,PASS,PASS,False,dict(eliminate=True),{'eliminate': True},{'eliminate': True}
+B328.PY,PASS,PASS,False,-4 * 0.3 * 0.7,-0.84,-0.84
+B329.PY,ERROR,PASS,False,"sorted([4, 8, 9, 12])","[4, 8, 9, 12]","[4, 8, 9, 12]"
+B330.PY,DIFFERENT,DIFFERENT,True,4.0 / (1 / 1.0 + 1 / 2.0 + 1 / 3.0 + 1 / 4.0),1.9200000000000004,1.92
+B331.PY,PASS,PASS,False,[-0.3] * 3 + [-1],"[-0.3, -0.3, -0.3, -1]","[-0.3, -0.3, -0.3, -1]"
+B332.PY,PASS,PASS,False,0.4 * 1,0.4,0.4
+B333.PY,PASS,PASS,False,"dict(name='dummy', shapes='m(fti)')","{'name': 'dummy', 'shapes': 'm(fti)'}","{'name': 'dummy', 'shapes': 'm(fti)'}"
+B334.PY,PASS,PASS,False,dict(boxstyle='sawtooth'),{'boxstyle': 'sawtooth'},{'boxstyle': 'sawtooth'}
+B335.PY,PASS,PASS,False,dict(percentile=30),{'percentile': 30},{'percentile': 30}
+B336.PY,PASS,PASS,False,dict(projection='polar'),{'projection': 'polar'},{'projection': 'polar'}
+B337.PY,PASS,PASS,False,"dict(facecolor='b', alpha=0.2)","{'facecolor': 'b', 'alpha': 0.2}","{'facecolor': 'b', 'alpha': 0.2}"
+B338.PY,PASS,PASS,False,dict(button=1),{'button': 1},{'button': 1}
+B339.PY,PASS,PASS,False,dict(widths=[1]),{'widths': [1]},{'widths': [1]}
+B340.PY,DIFFERENT,DIFFERENT,True,2 / 3 * 0.5,0.3333333333333333,0.333333333
+B341.PY,PASS,PASS,False,0.5 + 0.5 * 3,2.0,2.0
+B342.PY,PASS,PASS,False,"4 * [(-2, 3)]","[(-2, 3), (-2, 3), (-2, 3), (-2, 3)]","[(-2, 3), (-2, 3), (-2, 3), (-2, 3)]"
+B343.PY,ERROR,PASS,False,"list(zip([0, -0.5, 0.5], ['both', 'low', 'high']))","[(0, 'both'), (-0.5, 'low'), (0.5, 'high')]","[(0, 'both'), (-0.5, 'low'), (0.5, 'high')]"
+B344.PY,PASS,PASS,False,2.285 + 7.95 - 0.001,10.234,10.234
+B345.PY,PASS,PASS,False,"dict(color='r', edgecolor='g')","{'color': 'r', 'edgecolor': 'g'}","{'color': 'r', 'edgecolor': 'g'}"
+B346.PY,PASS,PASS,False,0 + 2 * 3,6,6
+B347.PY,PASS,PASS,False,dict(maxfun=20),{'maxfun': 20},{'maxfun': 20}
+B348.PY,PASS,PASS,False,3 - 2 + 1,2,2
+B349.PY,PASS,PASS,False,"dict(emptybarb=0.25, spacing=0.2, height=0.3)","{'emptybarb': 0.25, 'spacing': 0.2, 'height': 0.3}","{'emptybarb': 0.25, 'spacing': 0.2, 'height': 0.3}"
+B350.PY,ERROR,PASS,False,"list(enumerate(['bottom', 'top', 'left', 'right']))","[(0, 'bottom'), (1, 'top'), (2, 'left'), (3, 'right')]","[(0, 'bottom'), (1, 'top'), (2, 'left'), (3, 'right')]"
+B351.PY,PASS,PASS,False,1000 * 9.5,9500.0,9500.0
+B352.PY,PASS,PASS,False,"[(0.0, 5.0, 10.0)] * 2","[(0.0, 5.0, 10.0), (0.0, 5.0, 10.0)]","[(0.0, 5.0, 10.0), (0.0, 5.0, 10.0)]"
+B353.PY,PASS,PASS,False,[[1]] * 10,"[[1], [1], [1], [1], [1], [1], [1], [1], [1], [1]]","[[1], [1], [1], [1], [1], [1], [1], [1], [1], [1]]"
+B354.PY,DIFFERENT,DIFFERENT,True,1 / 2.0 + 1 / 3.0,0.8333333333333333,0.833333333
+B355.PY,PASS,PASS,False,dict(shownotches=True),{'shownotches': True},{'shownotches': True}
+B356.PY,DIFFERENT,DIFFERENT,True,-90 / 6859.0,-0.013121446274967197,-0.0131214463
+B357.PY,PASS,PASS,False,"dict(pad=0, edgecolor='k', facecolor='none')","{'pad': 0, 'edgecolor': 'k', 'facecolor': 'none'}","{'pad': 0, 'edgecolor': 'k', 'facecolor': 'none'}"
+B358.PY,ERROR,PASS,False,"list(enumerate(('neither', 'min', 'max', 'both')))","[(0, 'neither'), (1, 'min'), (2, 'max'), (3, 'both')]","[(0, 'neither'), (1, 'min'), (2, 'max'), (3, 'both')]"
+B359.PY,PASS,PASS,False,1 == True,True,True
+B360.PY,DIFFERENT,DIFFERENT,True,4.0 / (1.0 / 1 + 1.0 / 2 + 1.0 / 3 + 1.0 / 4),1.9200000000000004,1.92
+B361.PY,PASS,PASS,False,"[(-0.55, 0.55)] * 2","[(-0.55, 0.55), (-0.55, 0.55)]","[(-0.55, 0.55), (-0.55, 0.55)]"
+B362.PY,PASS,PASS,False,"list(range(-2, 3)) * 3","[-2, -1, 0, 1, 2, -2, -1, 0, 1, 2, -2, -1, 0, 1, 2]","[-2, -1, 0, 1, 2, -2, -1, 0, 1, 2, -2, -1, 0, 1, 2]"
+B363.PY,ERROR,PASS,False,float(-1),-1.0,-1.0
+B364.PY,PASS,PASS,False,2 * [4.8599],"[4.8599, 4.8599]","[4.8599, 4.8599]"
+B365.PY,PASS,PASS,False,-4 * 0.3,-1.2,-1.2
+B366.PY,PASS,PASS,False,"dict(useblit=False, props=dict(color='red'))","{'useblit': False, 'props': {'color': 'red'}}","{'useblit': False, 'props': {'color': 'red'}}"
+B367.PY,PASS,PASS,False,[0.45] * 3 + [0.9],"[0.45, 0.45, 0.45, 0.9]","[0.45, 0.45, 0.45, 0.9]"
+B368.PY,PASS,PASS,False,2.0 / (1 / 1.0 + 1 / 4.0),1.6,1.6
+B369.PY,PASS,PASS,False,dict(showbox=False),{'showbox': False},{'showbox': False}
+B370.PY,PASS,PASS,False,0 + 2 * 3 + 1,7,7
+B371.PY,PASS,PASS,False,"dict(t=[0, 1, 2], c=[1], k=0)","{'t': [0, 1, 2], 'c': [1], 'k': 0}","{'t': [0, 1, 2], 'c': [1], 'k': 0}"
+B372.PY,DIFFERENT,DIFFERENT,True,81 / 64 * (9 / 7),1.627232142857143,1.62723214
+B373.PY,ERROR,PASS,False,tuple(),(),()
+B374.PY,ERROR,PASS,False,"list(zip([1, 2, 3, 4], [1, 2, 3, 4]))","[(1, 1), (2, 2), (3, 3), (4, 4)]","[(1, 1), (2, 2), (3, 3), (4, 4)]"
+B375.PY,ERROR,PASS,False,85 | -219,-139,-139
+B376.PY,PASS,PASS,False,"dict(overwrite_a=True, overwrite_b=True)","{'overwrite_a': True, 'overwrite_b': True}","{'overwrite_a': True, 'overwrite_b': True}"
+B377.PY,PASS,PASS,False,1 + 1 == 2,True,True
+B378.PY,PASS,PASS,False,"dict(xatol=0, xrtol=0, fatol=0, frtol=0)","{'xatol': 0, 'xrtol': 0, 'fatol': 0, 'frtol': 0}","{'xatol': 0, 'xrtol': 0, 'fatol': 0, 'frtol': 0}"
+B379.PY,PASS,PASS,False,4 * 8 * 7 + 1.0,225.0,225.0
+B380.PY,ERROR,PASS,False,"list(zip('rgbk', [0, 0, 2, 7]))","[('r', 0), ('g', 0), ('b', 2), ('k', 7)]","[('r', 0), ('g', 0), ('b', 2), ('k', 7)]"
+B381.PY,ERROR,PASS,False,"list(zip([-6, -5], [6, 5]))","[(-6, 6), (-5, 5)]","[(-6, 6), (-5, 5)]"
+B382.PY,PASS,PASS,False,dict(interactive=True),{'interactive': True},{'interactive': True}
+B383.PY,ERROR,PASS,False,"list(enumerate([-30, 60]))","[(0, -30), (1, 60)]","[(0, -30), (1, 60)]"
+B384.PY,ERROR,PASS,False,"int('234', 7)",123,123
+B385.PY,PASS,PASS,False,round(1.9),2,2
+B386.PY,PASS,PASS,False,1 + 0.5 * 5,3.5,3.5
+B387.PY,PASS,PASS,False,"[['a', 'b']] * 2","[['a', 'b'], ['a', 'b']]","[['a', 'b'], ['a', 'b']]"
+B388.PY,PASS,PASS,False,1 - 0.005,0.995,0.995
+B389.PY,PASS,PASS,False,1 / 2 != 0,True,True
+B390.PY,PASS,PASS,False,list(range(11)),"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]"
+B391.PY,PASS,PASS,False,dict(overwrite_a=True),{'overwrite_a': True},{'overwrite_a': True}
+B392.PY,PASS,PASS,False,"list(range(3, 5))","[3, 4]","[3, 4]"
+B393.PY,PASS,PASS,False,"[(0, 0, 0, 0)] * 2","[(0, 0, 0, 0), (0, 0, 0, 0)]","[(0, 0, 0, 0), (0, 0, 0, 0)]"
+B394.PY,PASS,PASS,False,"dict(c='b', edgecolor='r', edgecolors='g')","{'c': 'b', 'edgecolor': 'r', 'edgecolors': 'g'}","{'c': 'b', 'edgecolor': 'r', 'edgecolors': 'g'}"
+B395.PY,PASS,PASS,False,"dict(name='dummy', shapes=42)","{'name': 'dummy', 'shapes': 42}","{'name': 'dummy', 'shapes': 42}"
+B396.PY,PASS,PASS,False,1.0 / 1 + 1.0 / 2,1.5,1.5
+B397.PY,PASS,PASS,False,[5] * 5 + [6] * 11,"[5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]","[5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]"
+B398.PY,PASS,PASS,False,15 * 5 + 60 * 3 * 2,435,435
+B399.PY,PASS,PASS,False,dict(fatol='ekki'),{'fatol': 'ekki'},{'fatol': 'ekki'}
+B400.PY,PASS,PASS,False,[1 / 4.0] * 3,"[0.25, 0.25, 0.25]","[0.25, 0.25, 0.25]"
+B401.PY,PASS,PASS,False,[-2.0] * 4,"[-2.0, -2.0, -2.0, -2.0]","[-2.0, -2.0, -2.0, -2.0]"
+B402.PY,DIFFERENT,DIFFERENT,True,0.2 * 250 / 3,16.666666666666668,16.6666667
+B403.PY,PASS,PASS,False,dict(props=dict(fill=True)),{'props': {'fill': True}},{'props': {'fill': True}}
+B404.PY,PASS,PASS,False,1.0 + 1.0 / 2,1.5,1.5
+B405.PY,PASS,PASS,False,"[1.1] * 4 + [4, 4]","[1.1, 1.1, 1.1, 1.1, 4, 4]","[1.1, 1.1, 1.1, 1.1, 4, 4]"
+B406.PY,PASS,PASS,False,+0.49,0.49,0.49
+B407.PY,ERROR,PASS,False,list('abcde'),"['a', 'b', 'c', 'd', 'e']","['a', 'b', 'c', 'd', 'e']"
+B408.PY,PASS,PASS,False,-0.5 + 0.0001,-0.4999,-0.4999
+B409.PY,PASS,PASS,False,"list(range(1, 6 + 1))","[1, 2, 3, 4, 5, 6]","[1, 2, 3, 4, 5, 6]"
+B410.PY,PASS,PASS,False,"4 * [(-10, 10)]","[(-10, 10), (-10, 10), (-10, 10), (-10, 10)]","[(-10, 10), (-10, 10), (-10, 10), (-10, 10)]"
+B411.PY,PASS,PASS,False,dict(key='escape'),{'key': 'escape'},{'key': 'escape'}
+B412.PY,PASS,PASS,False,dict(dpi=100),{'dpi': 100},{'dpi': 100}
+B413.PY,PASS,PASS,False,'00 11 10'.split(),"['00', '11', '10']","['00', '11', '10']"
+B414.PY,PASS,PASS,False,"[(0.0, 0.5, 1.0)] * 2","[(0.0, 0.5, 1.0), (0.0, 0.5, 1.0)]","[(0.0, 0.5, 1.0), (0.0, 0.5, 1.0)]"
+B415.PY,PASS,PASS,False,1 - -2.5,3.5,3.5
+B416.PY,PASS,PASS,False,"[(-5.12, 5.12)] * 2","[(-5.12, 5.12), (-5.12, 5.12)]","[(-5.12, 5.12), (-5.12, 5.12)]"
+B417.PY,PASS,PASS,False,16 * 3 + 1,49,49
+B418.PY,PASS,PASS,False,-5 * 0.4 * 0.6,-1.2,-1.2
+B419.PY,PASS,PASS,False,4 * 4 * 7 + 1.0,113.0,113.0
+B420.PY,DIFFERENT,DIFFERENT,True,0.45 - 0.4,0.04999999999999999,0.0499999999
+B421.PY,ERROR,PASS,False,"list(zip(list(range(2, 7)), list(range(16, 21))))","[(2, 16), (3, 17), (4, 18), (5, 19), (6, 20)]","[(2, 16), (3, 17), (4, 18), (5, 19), (6, 20)]"
+B422.PY,PASS,PASS,False,[1 / 4.0] * 5,"[0.25, 0.25, 0.25, 0.25, 0.25]","[0.25, 0.25, 0.25, 0.25, 0.25]"
+B423.PY,PASS,PASS,False,dict(projection='aitoff'),{'projection': 'aitoff'},{'projection': 'aitoff'}
+B424.PY,PASS,PASS,False,dict(alternative='greater'),{'alternative': 'greater'},{'alternative': 'greater'}
+B425.PY,PASS,PASS,False,dict(maxfun=100),{'maxfun': 100},{'maxfun': 100}
+B426.PY,PASS,PASS,False,[3] * 10 + [4] * 2,"[3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4]","[3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4]"
+B427.PY,PASS,PASS,False,3.14 * 4.2,13.188,13.188
+B428.PY,PASS,PASS,False,2 * 3 * 4 * 5 * 6,720,720
+B429.PY,DIFFERENT,DIFFERENT,True,-1.0 / 3,-0.3333333333333333,-0.333333333
+B430.PY,PASS,PASS,False,1 + 0.5 * 3 - 2,0.5,0.5
+B431.PY,PASS,PASS,False,(17 - 1) * (19 - 1),288,288
+B432.PY,PASS,PASS,False,"list(range(1, 9))","[1, 2, 3, 4, 5, 6, 7, 8]","[1, 2, 3, 4, 5, 6, 7, 8]"
+B433.PY,PASS,PASS,False,'=' * 20,====================,====================
+B434.PY,PASS,PASS,False,1.5 + 12,13.5,13.5
+B435.PY,DIFFERENT,DIFFERENT,True,25.0 - 4.0 / 9.0,24.555555555555557,24.5555556
+B436.PY,PASS,PASS,False,1 + 5 - 2,4,4
+B437.PY,ERROR,PASS,False,"list(zip([3, 4, 2], [12, 6, 17]))","[(3, 12), (4, 6), (2, 17)]","[(3, 12), (4, 6), (2, 17)]"
+B438.PY,PASS,PASS,False,"list(range(-9, 9, 3))","[-9, -6, -3, 0, 3, 6]","[-9, -6, -3, 0, 3, 6]"
+B439.PY,PASS,PASS,False,"[[1, 2, 3]] * 3","[[1, 2, 3], [1, 2, 3], [1, 2, 3]]","[[1, 2, 3], [1, 2, 3], [1, 2, 3]]"
+B440.PY,DIFFERENT,DIFFERENT,True,10.0 * 8.0 / 15.0,5.333333333333333,5.33333334
+B441.PY,PASS,PASS,False,"dict(linestyle='none', marker='d', mfc='g')","{'linestyle': 'none', 'marker': 'd', 'mfc': 'g'}","{'linestyle': 'none', 'marker': 'd', 'mfc': 'g'}"
+B442.PY,PASS,PASS,False,"list(range(4, 15, 3))","[4, 7, 10, 13]","[4, 7, 10, 13]"
+B443.PY,PASS,PASS,False,2 * (1 + 4.0),10.0,10.0
+B444.PY,PASS,PASS,False,"list(range(0, -7, -1))","[0, -1, -2, -3, -4, -5, -6]","[0, -1, -2, -3, -4, -5, -6]"
+B445.PY,PASS,PASS,False,9 * 0.8 + 1,8.2,8.2
+B446.PY,PASS,PASS,False,1 - 1.0 / 16,0.9375,0.9375
+B447.PY,PASS,PASS,False,5 * 4 * 3 * 2,120,120
+B448.PY,PASS,PASS,False,"dict(whis=[5, 95])","{'whis': [5, 95]}","{'whis': [5, 95]}"
+B449.PY,DIFFERENT,DIFFERENT,True,5 * (0.7 - 0.5),0.9999999999999998,1.0
+B450.PY,PASS,PASS,False,[0] * 11 + [1],"[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]","[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]"
+B451.PY,PASS,PASS,False,-295.0,-295.0,-295.0
+B452.PY,PASS,PASS,False,'9.' + '9' * 20,9.99999999999999999999,9.99999999999999999999
+B453.PY,PASS,PASS,False,12 / 8,1.5,1.5
+B454.PY,PASS,PASS,False,2.5 - 1,1.5,1.5
+B455.PY,PASS,PASS,False,dict(name='Lorentz Peak'),{'name': 'Lorentz Peak'},{'name': 'Lorentz Peak'}
+B456.PY,PASS,PASS,False,123 + 11 + 321,455,455
+B457.PY,PASS,PASS,False,list(range(6)),"[0, 1, 2, 3, 4, 5]","[0, 1, 2, 3, 4, 5]"
+B458.PY,PASS,PASS,False,"[(0, 1.0)] * 4","[(0, 1.0), (0, 1.0), (0, 1.0), (0, 1.0)]","[(0, 1.0), (0, 1.0), (0, 1.0), (0, 1.0)]"
+B459.PY,PASS,PASS,False,"list(range(3, 7))","[3, 4, 5, 6]","[3, 4, 5, 6]"
+B460.PY,PASS,PASS,False,"dict(showmeans=True, meanline=True)","{'showmeans': True, 'meanline': True}","{'showmeans': True, 'meanline': True}"
+B461.PY,ERROR,PASS,False,"list(zip([-10, -3, 1, -15], [13, 7, 7, 17]))","[(-10, 13), (-3, 7), (1, 7), (-15, 17)]","[(-10, 13), (-3, 7), (1, 7), (-15, 17)]"
+B462.PY,PASS,PASS,False,"dict(linestyle='--', color='b', lw=3)","{'linestyle': '--', 'color': 'b', 'lw': 3}","{'linestyle': '--', 'color': 'b', 'lw': 3}"
+B463.PY,PASS,PASS,False,dict(method='cs'),{'method': 'cs'},{'method': 'cs'}
+B464.PY,PASS,PASS,False,20 * 21 / 4,105.0,105.0
+B465.PY,PASS,PASS,False,dict(atol=0.1),{'atol': 0.1},{'atol': 0.1}
+B466.PY,PASS,PASS,False,[-1] * 4,"[-1, -1, -1, -1]","[-1, -1, -1, -1]"
+B467.PY,DIFFERENT,DIFFERENT,True,3.5 / (2.5 * 2.5 * 1.5),0.37333333333333335,0.373333333
+B468.PY,DIFFERENT,DIFFERENT,True,88 - 1e-09,87.999999999,88.0
+B469.PY,PASS,PASS,False,dict(color='red'),{'color': 'red'},{'color': 'red'}
+B470.PY,PASS,PASS,False,2 - 1,1,1
+B471.PY,PASS,PASS,False,0.5 + 0.5 * 5,3.0,3.0
+B472.PY,PASS,PASS,False,4 * 0.3 * 0.7,0.84,0.84
+B473.PY,PASS,PASS,False,1.0 + 6.0,7.0,7.0
+B474.PY,DIFFERENT,DIFFERENT,True,-6 * (1 - 0.4),-3.5999999999999996,-3.6
+B475.PY,PASS,PASS,False,['a'] * 5 + ['b'] * 5,"['a', 'a', 'a', 'a', 'a', 'b', 'b', 'b', 'b', 'b']","['a', 'a', 'a', 'a', 'a', 'b', 'b', 'b', 'b', 'b']"
+B476.PY,PASS,PASS,False,[-0.3] * 3,"[-0.3, -0.3, -0.3]","[-0.3, -0.3, -0.3]"
+B477.PY,PASS,PASS,False,"[(-2, 5)] * 3","[(-2, 5), (-2, 5), (-2, 5)]","[(-2, 5), (-2, 5), (-2, 5)]"
+B478.PY,ERROR,PASS,False,"list(enumerate([']-[', ']-', '-[', '|-|']))","[(0, ']-['), (1, ']-'), (2, '-['), (3, '|-|')]","[(0, ']-['), (1, ']-'), (2, '-['), (3, '|-|')]"
+B479.PY,PASS,PASS,False,2 * 4 * 0.7,5.6,5.6
+B480.PY,PASS,PASS,False,5 * 0.2,1.0,1.0
+B481.PY,PASS,PASS,False,[0.0] * 5,"[0.0, 0.0, 0.0, 0.0, 0.0]","[0.0, 0.0, 0.0, 0.0, 0.0]"
+B482.PY,PASS,PASS,False,[None] * 4,"[None, None, None, None]","[None, None, None, None]"
+B483.PY,PASS,PASS,False,"list(range(-1, 8))","[-1, 0, 1, 2, 3, 4, 5, 6, 7]","[-1, 0, 1, 2, 3, 4, 5, 6, 7]"
+B484.PY,PASS,PASS,False,1 + 0.5 * 3,2.5,2.5
+B485.PY,DIFFERENT,DIFFERENT,True,1.0 / 9 / 8,0.013888888888888888,0.0138888889
+B486.PY,PASS,PASS,False,-5 * 0.4,-2.0,-2.0
+B487.PY,PASS,PASS,False,"[(10,)] * 4","[(10,), (10,), (10,), (10,)]","[(10,), (10,), (10,), (10,)]"
+B488.PY,PASS,PASS,False,"'NOLA condition failed, ' + 'STFT may not be invertible'","NOLA condition failed, STFT may not be invertible","NOLA condition failed, STFT may not be invertible"
+B489.PY,DIFFERENT,DIFFERENT,True,-200.0 / 3.0,-66.66666666666667,-66.6666667
+B490.PY,PASS,PASS,False,"dict(xdata=125, ydata=125)","{'xdata': 125, 'ydata': 125}","{'xdata': 125, 'ydata': 125}"
+B491.PY,PASS,PASS,False,[[]] * 4,"[[], [], [], []]","[[], [], [], []]"
+B492.PY,DIFFERENT,DIFFERENT,True,2 + 1e-10,2.0000000001,2.0
+B493.PY,PASS,PASS,False,1 + 2 * 0.5,2.0,2.0
+B494.PY,PASS,PASS,False,len('sympy'),5,5
+B495.PY,PASS,PASS,False,"[(0.0, 1.0)] * 4","[(0.0, 1.0), (0.0, 1.0), (0.0, 1.0), (0.0, 1.0)]","[(0.0, 1.0), (0.0, 1.0), (0.0, 1.0), (0.0, 1.0)]"
+B496.PY,PASS,PASS,False,6 * 5 + 15 * 3 * 2,120,120
+B497.PY,PASS,PASS,False,"dict(order=4, maxiter=1, step_direction=0)","{'order': 4, 'maxiter': 1, 'step_direction': 0}","{'order': 4, 'maxiter': 1, 'step_direction': 0}"
+B498.PY,ERROR,ERROR,False,-float('inf'),-inf,"Type/Index?9 LINE 1"
+B499.PY,PASS,PASS,False,2 * [1],"[1, 1]","[1, 1]"
+B500.PY,PASS,PASS,False,dict(percentile=60),{'percentile': 60},{'percentile': 60}

@@ -1,20 +1,53 @@
-# Python ][ 4.8 for the 128 KB Apple II
- 
-[Boot disk](releases/v4.8/Python-II-v4.8.dsk) · [Blank D2](releases/v4.8/Python-II-Data.dsk) · [Guide](releases/v4.8/Python-II-v4.8-guide.md) · [Checksums](releases/v4.8/SHA256SUMS)
+# Python ][ 5.0 for the 128 KB Apple II
+
+[Boot disk](releases/v5.0/Python-II-v5.0.dsk) · [Blank D2](releases/v5.0/Python-II-Data.dsk) · [Guide](releases/v5.0/Python-II-v5.0-guide.md) · [Source](releases/v5.0/Python-II-v5.0-source.zip) · [Tests](releases/v5.0/Python-II-v5.0-tests.zip) · [Apps](releases/v5.0/Python-II-v5.0-apps.zip) · [Checksums](releases/v5.0/SHA256SUMS)
 
 This repository starts at the 4.8 release. The original archives are under releases/v4.8. The working tree renames aux.py to aux_test.py for Windows compatibility. Use a case-sensitive filesystem to build. Apple firmware and the standalone base.po build input are excluded. Review redistribution rights for Apple software on disk images before public distribution. No project license has been selected.
+
+## Compatibility in 5.0
+
+Use a fresh copy of the boot disk and the bundled libraries. Back up /RAM first. See Start here for details.
+
+Try these commands at the prompt.
+
+    print(list(zip("AB",[1,2])))
+    print(list(enumerate("abc",start=1)))
+    print(sorted([3,1,2]))
+    print(int("FF",16))
+    print(chr(65),ord("A"))
+    print((3 << 4) | 2)
+
+The results should be [('A', 1), ('B', 2)], [(1, 'a'), (2, 'b'), (3, 'c')], [1, 2, 3], 255, A 65 and 50.
+
+- list and tuple accept small sequences. zip takes two inputs and stops at the shorter one. zip and enumerate used as values build lists immediately, so keep inputs small.
+- sorted returns a copy for homogeneous small integers or strings. No key or reverse keyword. bool tests truth. float converts numbers. int accepts digit strings with a positional base from 2 through 36.
+- ord and chr target ASCII. Integer &, |, ^, << and >> use a limited 16-bit representation. Desktop integers can grow beyond it.
+- Unsupported or limited areas include complex numbers, infinities, arbitrary precision, chained comparisons and float formatting. Check the detailed comparison before relying on numerical equivalence.
+
+## HGR import
+
+Boot the complete 5.0 disk. Native libraries from 4.8 have different entry addresses. Use only the 5.0 libraries with this interpreter. Keep your existing D2 data disk.
+
+    IMPORT HGR
+    MODULES
+    HGR.CLEAR()
+    HGR.RECT(10,10,269,181)
+    HGR.SHOW()
+
+Expect OK and HGR 2048. Press a key to return from graphics. HGR occupies its own 2 KB region at $AC00–$B3FF while loaded, reducing the available object pool by eight pages. If live data blocks import, save your program before NEW. Very large edits that need this region for staging unload HGR. Import it again before use. NEW alone does not unload other libraries.
+
 
  
 This 80-column build selects wide text automatically. No PR#3 is needed. SCREEN displays up to 72 source characters beside the line numbers. Press > to see the remainder and < to return. Low-resolution graphics use 40-column mixed mode. APPLE.TEXT() restores wide text. The startup and editor tests read interleaved main and auxiliary text memory in emulation. Physical hardware has not been tested.
 
-Run python wide_test.py to check screen memory and graphics transitions. The build script retains the internal output filename Python-II-v4.8.dsk. Use the matching libraries from the new disk.
+Run python wide_test.py to check screen memory and graphics transitions. The build script retains the internal output filename Python-II-v5.0.dsk. Use the matching libraries from the new disk.
 
 
-4.8 is the project release number. This is a 6502 implementation of a subset of Python 3. It runs on the Apple without a desktop compiler. The separate interpreter from 3.1 has been removed. The same compiler and bytecode VM run MANOR.PY, TOUR.PY and the compatibility programs.
+5.0 is the project release number. This is a 6502 implementation of a subset of Python 3. It runs on the Apple without a desktop compiler. The separate interpreter from 3.1 has been removed. The same compiler and bytecode VM run MANOR.PY, TOUR.PY and the compatibility programs.
 
 ## Start here
 
-Back up RAM disk files before restarting. Use a 128 KB IIe or IIc with 80-column support and an empty standard ProDOS /RAM volume. Startup takes that volume offline for direct access to auxiliary RAM. If the check fails, startup stops. Boot a writable copy of Python-II-v4.8.dsk in drive 1. Keep it mounted because the runtime reads code and libraries from disk.
+Back up RAM disk files before restarting. Use a 128 KB IIe or IIc with 80-column support and an empty standard ProDOS /RAM volume. Startup takes that volume offline for direct access to auxiliary RAM. If the check fails, startup stops. Boot a writable copy of Python-II-v5.0.dsk in drive 1. Keep it mounted because the runtime reads code and libraries from disk.
 
     LOAD TOUR.PY
     RUN
@@ -90,9 +123,8 @@ SHOW() needs compiled bytecode shorter than 8192 bytes. It uses auxiliary $A000�
 
 ## 4.7 · Speaker and Mockingboard
 
-After the graphics demo, type the following commands. HGR and SOUND share the same memory region.
+After the graphics demo, try the following commands. HGR and SOUND can now be loaded together.
 
-    UNLOAD HGR
     LOAD CHIME.PY
     RUN
 
@@ -177,9 +209,11 @@ From the source directory with the build prerequisites below, run
 
 Use a name of 1–8 letters or digits beginning with a letter. Supply any additional source modules after the name. Use trusted ASCII input, spaces for indentation and at most 127 characters per line. The desktop linker runs the 6502 compiler in emulation and packages bytecode, VM and required libraries in out/MYTOUR.SYSTEM and out/MYTOUR.dsk. It generates VM bytecode, not native instructions for each statement. External data files must be supplied separately. Source and imports must fit the staging disk and the linked image must fit the loader. Large programs may need shortening.
 
-## Verification of 4.8
+## Verification of 5.0
 
-The simulated Apple II passed all 150 project regression programs. Of 500 externally sourced expression probes, 367 matched desktop Python output exactly, 71 returned errors and 62 gave different output. Version 4.3 matched 180 of these probes. Precision and formatting account for many differences. These probes are short print expressions adapted from SciPy, SymPy, Matplotlib and mpmath tests. They informed development and do not represent 500 complete programs or a percentage of the Python language. See external.csv and bench/ for results, sources and licenses.
+The simulated Apple II passed all 250 project regression programs. Of 500 externally sourced expression probes, 422 matched desktop Python output exactly, 12 returned errors and 66 gave different output. The 4.8.1 baseline matched 367, with 71 errors and 62 differences. Precision and formatting account for many differences. These probes are short print expressions adapted from SciPy, SymPy, Matplotlib and mpmath tests. They informed development and do not represent 500 complete programs or a percentage of the Python language. See external.csv and bench/ for results, sources and licenses.
+
+All 367 previously exact expressions stayed exact. Of the 66 different results, 61 scalar values were close using math.isclose with relative tolerance 1e-7 and absolute tolerance 1e-12. These still count as different. The other five involve range display, set ordering, control-character escaping and decimal formatting in a dictionary. See comparison.csv. The 90% exact target remains open. The editable source limit remains 24 KB. No 25% speedup is claimed.
 
 Tests also checked the interleaved text banks, all 91 library help entries, large files on D2, keyboard editing, gameplay and the three linked applications. The graphics test compared the 280 by 192 bitmap with an independent reference and checked restoration of 8192 bytes. The speaker test measured the time between simulated toggles for A4. The Mockingboard test inspected register writes. These are software tests. Real floppy drives, audio, expansion cards and display hardware still need validation.
 
@@ -204,11 +238,12 @@ Try LIBRARIES, DIR(MATH), HELP(MATH.SQRT) and MODULES. The first three read disk
 | --- | --- |
 | 0 | TWICE or another inline bytecode module |
 | 1 | OS, TIME, SYS or KEYS |
-| 2 | SOUND, HGR, SERIAL, IEEE, SLOTS, FILE, STATISTICS, APPLE, JSON, RANDOM, ITERTOOLS or COLLECTIONS |
+| 2 | SOUND, SERIAL, IEEE, SLOTS, FILE, STATISTICS, APPLE, JSON, RANDOM, ITERTOOLS or COLLECTIONS |
 | 3 | MATH |
 | 4 | STRING |
+| 5 | HGR |
 
-The native module ABI is 231. Rebuild older custom binaries before use. Only load trusted programs and libraries. See Extensions.md for details. These libraries implement selected operations.
+The native module ABI is 233. Rebuild older custom binaries before use. Only load trusted programs and libraries. See Extensions.md for details. These libraries implement selected operations.
 
 - os.getcwd() returns the ProDOS prefix. os.mkdir(path) creates a new directory. os.listdir(path) handles small subdirectories up to four blocks, subject to free object pages. Directory entries are returned in disk order.
 - random.seed(n), random.randint(a,b) and random.choice(seq) support games. Use nonnegative byte endpoints and an inclusive width up to 255. The sequence differs from desktop Python.
@@ -251,7 +286,7 @@ Expected output is 24. Imported definitions share the main namespace, so use uni
 
 ## Limits worth knowing
 
-- 24,576 bytes of packed source, 127 characters per stored line, 16,383 usable bytecode bytes and 112 compact cells for short strings and wide integers. MEM reports capacity. Loading native modules can reserve object pages. The 38 pages include temporaries. Editing or loading more than 18 KB through the staging buffer may clear variable bindings. Save source before large changes.
+- 24,576 bytes of packed source, 127 characters per stored line, 16,383 usable bytecode bytes and 112 compact cells for short strings and wide integers. MEM reports capacity. Loading native modules can reserve object pages. Up to 44 pages are shared between live objects, temporaries and native libraries. The last 12 pages are borrowed from unloaded MATH and STRING. Import libraries before creating large collections. Editing or loading more than 18 KB through the staging buffer may clear variable bindings. Save source before large changes.
 - Names are case insensitive, limited to 16 characters and drawn from 128 slots. Lists of small integers hold at most 126 items. Mixed collections use up to 63 entries, with two entries per dictionary pair. String payloads are at most 254 bytes. Slice steps are nonzero signed bytes. Raw line continuation is for stored programs. Keep comprehension generators on one line.
 - Limited formatting includes ordinary expressions and sequential fields. No general format specifications, conversions or named format arguments. Strings use Apple text conventions. Arithmetic has fixed widths and division may need MATH.
 - Use one active try handler and one except clause. Nested handlers, finally, custom exceptions and exception payloads are outside this version. Explicit raise accepts TypeError, ValueError, KeyError or IndexError. Unhandled type, value, key and index failures share the legacy ?9 diagnostic.
@@ -260,7 +295,7 @@ Expected output is 24. Imported definitions share the main namespace, so use uni
 
 ## Test disks and rebuilding
 
-The test ZIP contains 25 bootable disks with six cases each. Disk 1 holds P001.PY through P006.PY. Disk 25 holds P145.PY through P150.PY. These disks omit the two new demo files to make room for tests. Use the CSV to find each case. Boot the matching disk, then enter LOAD P001.PY and RUN with the desired filename. File tests need fresh writable copies.
+The test ZIP contains 42 bootable disks with six cases each except the last. Disk 1 holds P001.PY through P006.PY. Disk 42 holds P247.PY through P250.PY. These disks omit the two new demo files to make room for tests. Use the CSV to find each case. Boot the matching disk, then enter LOAD P001.PY and RUN with the desired filename. File tests need fresh writable copies.
 
 The source archive includes the assembler, assembly, test runner and input programs. Supply the ProDOS image and ROMs described in Reference.md. Use Python 3.12 with py65 1.2.0 in a clean extracted folder.
 

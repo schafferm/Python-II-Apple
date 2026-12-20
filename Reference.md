@@ -1,10 +1,10 @@
-# Python ][ • v4.8
+# Python ][ • v5.0
 
-See README.md for 4.8 features, memory limits and startup precautions. Read it before booting.
+See README.md for 5.0 features, memory limits and startup precautions. Read it before booting.
 
 ## First boot
 
-Use Python-II-v4.8.dsk in drive 1 of a 128 KB Apple IIe or IIc. 80-column text starts automatically. Each 140 KB image has a ProDOS filesystem in DOS sector order. Make a writable working copy and keep the original. Ensure your emulator or floppy emulator persists writes to the copy.
+Use Python-II-v5.0.dsk in drive 1 of a 128 KB Apple IIe or IIc. 80-column text starts automatically. Each 140 KB image has a ProDOS filesystem in DOS sector order. Make a writable working copy and keep the original. Ensure your emulator or floppy emulator persists writes to the copy.
 
 Type these commands at the prompt, pressing Return after each.
 

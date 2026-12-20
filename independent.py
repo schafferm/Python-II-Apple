@@ -3,7 +3,7 @@ from pathlib import Path
 import machine as a
 import csv,json,copy,collections,sys
 from testdisks import sector_map
-a.po[:]=sector_map(Path('out/Python-II-v4.8.dsk').read_bytes(),True)
+a.po[:]=sector_map(Path('out/Python-II-v5.0.dsk').read_bytes(),True)
 a.go()
 mem,aux,bank,cpu,attrs=a.m[:],bytes(a.m.aux),bytes(a.m.bank),vars(a.c).copy(),vars(a.m).copy()
 assert a.output.endswith(b'>>> ')

@@ -3,7 +3,7 @@ import machine as a, importlib, subprocess, sys
 from pathlib import Path
 from testdisks import sector_map
 def reset():
-    a.po[:]=sector_map(Path('out/Python-II-v4.8.dsk').read_bytes(),True)
+    a.po[:]=sector_map(Path('out/Python-II-v5.0.dsk').read_bytes(),True)
     importlib.reload(a)
     a.go()
 def run(keys,expect):

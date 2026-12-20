@@ -3,7 +3,7 @@ import testdisks,importlib,sys,subprocess,tempfile,io,contextlib,csv
 from pathlib import Path
 testdisks.make()
 names=Path('cases.txt').read_text().splitlines()
-assert len(names)==150
+assert len(names)==250
 with open('compatibility.csv','w',newline='') as f:
  w=csv.writer(f)
  w.writerow(['Disk','File','Feature','Result','Desktop Python','Python II'])
@@ -30,4 +30,4 @@ with open('compatibility.csv','w',newline='') as f:
   f.flush()
 rows=list(csv.DictReader(open('compatibility.csv')))
 print('Passed',sum(r['Result']=='PASS' for r in rows),'of',len(rows))
-assert len(rows)==150 and all(r['Result']=='PASS' for r in rows)
+assert len(rows)==250 and all(r['Result']=='PASS' for r in rows)

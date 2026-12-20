@@ -9,7 +9,10 @@ TTAG    DFB $00
 TLEN    DFB $00
 TPOS    DFB $00
         JMP SQWIDE
-TDISPATCH CMP #$60
+TDISPATCH CMP #$68
+        BCC TOLD
+        JMP BUILTINVM
+TOLD    CMP #$60
         JEQ CONTAINS
         CMP #$40
         BCC TORD

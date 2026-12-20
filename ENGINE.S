@@ -25,12 +25,23 @@ CLEARLP STA EXTRA,Y
         DEY
         BPL CLEARLP
         RTS
-MOREPAGES LDY #$9C
-MPLOOP  LDA EXBASE,Y
+MOREPAGES LDY #$A2
+MPLOOP  CPY #$AC
+        BNE MPNORMAL
+        LDA $2E85
+        BNE MPFULL
+MPNORMAL LDA EXBASE,Y
         BEQ MPFOUND
         INY
         CPY #$B4
         BNE MPLOOP
+MPFULL  LDY #$44
+MPRES   LDA $2E00,Y
+        ORA $2E80,Y
+        BEQ MPFOUND
+        INY
+        CPY #$50
+        BNE MPRES
         JMP TYPEERR
 MPFOUND JMP ALLOCOK
 MARKHIGH CMP #$9C
@@ -95,7 +106,7 @@ ISKIP   INC $17
         LDA $17
         CMP #$44
         BNE ITOP
-        LDA #$9C
+        LDA #$A2
         STA $17
 ITOP    CMP #$B4
         BNE IMORE
@@ -104,7 +115,8 @@ IMEND    PLA
         PLA
         STA $17
         RTS
-EXTRA   DFB $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+EXTRA   DFB $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+EXTRA16 DFB $00,$00,$00,$00,$00,$00,$00,$00
 ; Physical lines stay packed. A parser request at the end of an open
 ; expression fetches the next source line without unwinding block state.
 SCANBR  LDA ACTIVE
@@ -226,8 +238,7 @@ FSSTORE JSR PUT
 FSDOUBLE CMP $2001,X
         BEQ JX7317
         JMP SBERR
-JX7317 NOP
-        INC CUR
+JX7317 INC CUR
         JMP FSSTORE
 FSNEXT  CMP $2001,X
         BEQ FSDOUBLE
@@ -241,8 +252,7 @@ FSFIELD2 INC CUR
         CMP #$7D
         BEQ JX7348
         JMP SBERR
-JX7348 NOP
-        PLA
+JX7348 PLA
         STA FSQUOTE
         LDA #$14
         JSR PUT
@@ -272,8 +282,7 @@ CHECKIN JSR PEEK
         PLP
         BCC CIEND
         JMP SYNTAX
-INCOMPILE NOP
-        JSR ARITH
+INCOMPILE JSR BITOR
         LDA #$60
         JSR PUT
         PLP
@@ -299,20 +308,17 @@ NOTSLICE CMP #$64
 NOTFMT  CMP #$61
         BNE JX11168
         JMP GLOBALSET
-JX11168 NOP
-        CMP #$62
+JX11168 CMP #$62
         BNE JX11201
         JMP RAISEVM
-JX11201 NOP
-        JMP OVER
+JX11201 JMP OVER
 CONTAINS JSR OBJARG
         JSR $1006
         DEX
         LDA $1015
         BNE JX25160
         JMP SUBSTR
-JX25160 NOP
-        JSR $100F
+JX25160 JSR $100F
 INRESULT LDA #$00
         ROL A
         STA $2800,X
@@ -352,16 +358,14 @@ ELIFTEST LDA PREV
         CMP #$01
         BEQ JX11234
         JMP CIEND
-JX11234 NOP
-        LDX CUR
+JX11234 LDX CUR
         LDY #$00
 ELNEXT  LDA $2000,X
         JSR UPPER
         CMP ELWORD,Y
         BEQ JX11267
         JMP CIEND
-JX11267 NOP
-        INX
+JX11267 INX
         INY
         CPY #$04
         BNE ELNEXT
@@ -578,7 +582,13 @@ EXDONE2 RTS
 KEYTABLE DFB $47,$4C,$4F,$42,$41,$4C,$00,$52,$41,$49,$53,$45,$00,$54,$59,$50,$45,$45,$52,$52,$4F,$52,$00,$56,$41,$4C,$55,$45,$45,$52,$52,$4F,$52,$00,$4B,$45,$59,$45,$52,$52,$4F,$52,$00,$49,$4E,$44,$45,$58,$45,$52,$52,$4F,$52,$00
 ; If an unusually large edit needs live object storage for staging,
 ; discard variable bindings before the first page can be overwritten.
-STAGEGUARD CMP #$C8
+STAGEGUARD CMP #$D8
+        BNE STGTEST
+        PHA
+        LDA #$00
+        STA $2E85
+        PLA
+STGTEST CMP #$C8
         BNE STGOK
         PHA
         LDA $10
@@ -1169,8 +1179,7 @@ SUBSTR  LDA $2D00,X
         SBC INLEN
         BCS JX25193
         JMP INRESULT
-JX25193 NOP
-        STA INLAST
+JX25193 STA INLAST
         STY INAT
 INSUBMORE  LDY #$00
 INLOOP  CPY INLEN
@@ -1226,3 +1235,19 @@ TXTEND  TYA
         JMP OBJUP
 TXTREG DFB $00
 TXTTAB DFB $54,$72,$75,$65,$00,$46,$61,$6C,$73,$65,$00,$4E,$6F,$6E,$65,$00
+
+STRGUARD TXA
+        PHA
+        LDX #$00
+        STX LOGTOP
+        JSR ROOTMARK
+        PLA
+        TAX
+        LDY BASES,X
+STRROOT LDA $2E00,Y
+        BNE STRBUSY
+        INY
+        CPY PAGELIMIT
+        BNE STRROOT
+        RTS
+STRBUSY JMP LIVEOBJ

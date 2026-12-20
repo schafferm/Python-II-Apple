@@ -251,50 +251,7 @@ SHSM    LDA TXTTAB,Y
         INY
         BNE SHSM
 SHEND   JMP $1003
-NEWCTOR LDY #$00
-        JSR MATCHCTOR
-        BCS MAKEKW
-        LDY #$05
-        JSR MATCHCTOR
-        BCC NOTCTOR
-        JSR PEEK
-        LDX #$21
-        JSR WORD
-        BCC JX25322
-        JMP MAKEVEC
-JX25322 NOP
-        JSR PEEK
-        CMP #$29
-        BEQ JX25323
-        JMP NOLIST
-JX25323 NOP
-        PLA
-        PLA
-        INC CUR
-        LDA #$18
-        JSR PUT
-        LDA #$00
-        JMP PUT
 NOLIST  JMP SYNTAX
-NOTCTOR JMP PEEK
-MATCHCTOR LDX CUR
-        LDA #$05
-        STA MTLEFT
-MCLOOP  LDA $2000,X
-        JSR UPPER
-        CMP CTWORDS,Y
-        BNE MCMISS
-        INX
-        INY
-        DEC MTLEFT
-        BNE MCLOOP
-        STX CUR
-        SEC
-        RTS
-MCMISS  CLC
-        RTS
-MTLEFT  DFB $00
-CTWORDS DFB $44,$49,$43,$54,$28,$4C,$49,$53,$54,$28
 MAKEKW  PLA
         PLA
         LDA #$00
@@ -322,8 +279,7 @@ KWEQ    LDA #$00
         CMP #$3D
         BEQ JX25324
         JMP NOLIST
-JX25324 NOP
-        INC CUR
+JX25324 INC CUR
         JSR EXPR
         PLA
         CLC
@@ -335,22 +291,18 @@ JX25324 NOP
         CMP #$2C
         BEQ JX25325
         JMP NOLIST
-JX25325 NOP
-        INC CUR
+JX25325 INC CUR
         JMP KWNEXT
 KWDONE  INC CUR
         LDA #$2D
         JSR PUT
         PLA
         JMP PUT
-MAKEVEC PLA
-        PLA
-        JSR PEEK
+MAKEVEC JSR PEEK
         CMP #$28
         BEQ JX25326
         JMP NOLIST
-JX25326 NOP
-        INC CUR
+JX25326 INC CUR
         JSR EXPR
         JSR PEEK
         CMP #$2C
@@ -373,7 +325,6 @@ VECDEFAULT LDA #$01
         LDA #$00
         JSR PUT
 VECDONE JSR RIGHT
-        JSR RIGHT
         LDA #$67
         JMP PUT
 RANGEVECTOR JSR ALLOC

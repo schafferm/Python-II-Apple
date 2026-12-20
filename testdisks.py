@@ -12,10 +12,10 @@ def sector_map(data,decode=False):
 def make():
  original=bytes(b.po)
  start=b.cursor
- for k in range(25):
+ for k in range(42):
   b.po[:]=b.tests_base
   b.cursor=b.tests_cursor
-  for j in range(6):
+  for j in range(min(6,250-k*6)):
    name=f'P{6*k+j+1:03}.PY'
    b.fileadd(42+j,name,Path('programs',name).read_text())
   dest=Path('out',f'Python-II-Tests-{k+1}.dsk')

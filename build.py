@@ -15,18 +15,23 @@ po[1061:1063]=w(2)
 po[1067:1106]=system
 assert get(system,17)==7 and get(system,19)==34
 version=Path('version').read_text().strip()
-v=231
+v=233
 assemble(Path("RAM.S").read_text())
 boot=bytearray.fromhex('d8 a2 00')
 payload=bytearray()
-for addr,part in list(segments.items()):
- assert len(part)<={0x5000:7936,0x1000:1024,0x3000:1536,0x7400:8192,0x800:1024,0xb500:768,0xb400:256}[addr]
+# Copy the high extension first, before the VM overwrites its source.
+for addr,part in sorted(segments.items(),key=lambda item:item[0]==0x9c00):
+ assert len(part)<={0x5000:7936,0x1000:1024,0x3000:1536,0x7400:8192,0x800:1024,0xb500:768,0xb400:256,0x6f00:256,0x9c00:1536}[addr]
  for j in range(0,len(part),256):
   boot.extend([0xbd,0,0x24+len(payload)//256,0x9d,0,(addr+j)//256])
   payload.extend(part[j:j+256].ljust(256,b'\0'))
+high_size=(len(segments[0x9c00])+255)//256
+split=len(boot)-6*high_size
+assert len(payload)-high_size*256<=0x5000
+boot=boot[:3]+boot[split:]+boot[3:split]
 boot.extend([0xe8,0xf0,3,0x4c,3,0x20,0xa2,0xff,0x9a,0x4c])
 boot+=w(labels["CACHEBOOT"])
-assert len(boot)<=1024 and len(payload)<=0x5000
+assert len(boot)<=1024 and len(payload)<=0x5c00
 blob=boot.ljust(1024,bytes(1))+payload
 name=b'PYTHON.SYSTEM'
 k=(len(blob)+511)//512
@@ -66,8 +71,8 @@ if version>='0.9':
  fileadd(2,'BIG.PY','X=0\n'+'X=X+1\n'*300+'PRINT(X)\n')
 exports=[]
 def module(i,name,num,funcs,code='',offset=128):
- start=[0x3a00,0x3b00,0x3c00,0x4400,0x4c00][num]
- capacity=[256,256,2048,2048,1024][num]
+ start=[0x3a00,0x3b00,0x3c00,0x4400,0x4c00,0xac00][num]
+ capacity=[256,256,2048,2048,1024,2048][num]
  head=bytes([0xd2,num,v,len(funcs)])+name.split('.')[0].encode().ljust(12,b'\0')
  if code:
   assemble('        ORG $%04X\n'%(start+offset)+(Path('APPLE.S').read_text()+'\n' if code=='PORTS.S' else '')+Path(code).read_text())
@@ -97,7 +102,7 @@ exec(Path("more.build").read_text())
 module(35,'SERIAL.LIB',2,[('INIT',1,'APSERINIT'),('CONFIG',2,'SCCFG'),('STATUS',1,'SCSTATUS'),('SEND',2,'APTX'),('RECV',1,'APRX'),('WRITESTR',2,'SCRWRITE')],'PORTS.S',240)
 module(36,'IEEE.LIB',2,[('BUS',1,'APIEEE'),('STATE',1,'IESTATE'),('ADDRESS',2,'IEADDR'),('AUX',2,'IEAUX'),('POLL',1,'IEPOLL'),('GETBYTE',1,'IEIN'),('PUTBYTE',2,'IEOUT')],'PORTS.S',240)
 module(37,'SLOTS.LIB',2,[('ROM',2,'SLROM'),('INBYTE',2,'APSLOTIN'),('OUTBYTE',3,'APSLOTOUT')],'PORTS.S',240)
-module(40,"HGR.LIB",2,[(n,a,"HG"+n) for n,a in [("CLEAR",0),("PEN",1),("PLOTXY",2),("DRAW",4),("RECT",4),("SHOW",0)]],"HGR.S")
+module(40,"HGR.LIB",5,[(n,a,"HG"+n) for n,a in [("CLEAR",0),("PEN",1),("PLOTXY",2),("DRAW",4),("RECT",4),("SHOW",0)]],"HGR.S")
 module(41,"SOUND.LIB",2,[(n,a,"SN"+n) for n,a in [("NOTE",2),("REST",1),("EFFECT",3),("MBINIT",1),("MBPLAY",2),("MUTE",0)]],"SOUND.S")
 exec(Path("book.build").read_text())
 fileadd(18,"FIB.PY",Path("fib.py").read_text())

@@ -5,12 +5,12 @@ def page(keys,body):
  assert len(prefix)<=64 and len(content)<448 and max(map(len,body.splitlines()))<=79,(keys,len(content))
  manual.extend(prefix.ljust(64,b'\xff')+content.ljust(448,b'\0'))
 page('|ALL|HELP','''
-PYTHON ][ 4.8  HELP SAVE   HELP ?text searches
+PYTHON ][ 5.0  HELP SAVE   HELP ?text searches
 1 EDIT       EDIT END LIST SCREEN CHANGE INSERT DELETE UNDO NEW
 2 FILES      LOAD SAVE CATALOG XRUN OPEN D1 D2
 3 RUN        RUN BREAK MEM  CTRL-C
 4 PYTHON     PRINT INPUT IF FOR WHILE DEF TRY CLASS WITH
-5 TYPES      STR INT LEN SUM DICT LIST RANGE
+5 TYPES      STR INT LEN SUM DICT LIST RANGE TUPLE SORTED BOOL
 6 LIBRARIES  IMPORT FROM LIBRARIES MODULES UNLOAD DIR HELP
 7 HARDWARE   HGR SOUND APPLE SERIAL IEEE SLOTS
 8 ERRORS     Error codes''')
@@ -62,16 +62,17 @@ while False:
     pass
 Use break to exit a loop or continue to skip to the next iteration.
 HELP TRY and HELP CLASS show more examples.''')
-page('5|TYPES|LEN|STR|INT|SUM|DICT|RANGE|STRING|DATA|FLOAT','''
-print(len("abc"))       Number of characters
-print(int("23")+1)      Decimal conversion
-print(str(42))          Integer to text
-print(sum([1,2,3]))     Total integers
-print(list(range(1,7,2)))    Start, exclusive stop, step
-d=dict(score=2)         Dictionary with a string key
-print(d["score"])       Look up the value
-DIR(STR) and DIR(LIST) show methods. Use HELP LIST for the LIST command.''')
-page('6|LIBRARIES|IMPORT|FROM|MODULES|UNLOAD|DIR','''
+page('5|TYPES|LEN|STR|INT|SUM|DICT|RANGE|FLOAT|TUPLE|SORTED|BOOL|CHR','''
+print(len("abc"),str(42),sum([1,2,3]))
+print(int("FF",16),float(3),bool([]))
+print(list(range(1,7,2)),tuple("ABC"))
+print(sorted([3,1,2]),ord("A"),chr(65))
+print(list(zip("AB",[1,2])))
+print(list(enumerate("AB",start=1)))
+d=dict(score=2)
+print(d["score"])
+DIR(STR) and DIR(LIST) show methods. Try HELP OPERATORS.''')
+page('6|LIBRARIES|IMPORT|FROM|MODULES|UNLOAD|DIR|STRING','''
 LIBRARIES        List available binary modules. MODULES lists loaded modules.
 DIR(MATH)        Show functions. HELP(MATH.SQRT) shows syntax and example.
 IMPORT MATH      Load the library. Try PRINT(MATH.SQRT(81)).
@@ -82,8 +83,8 @@ page('7|HARDWARE|APPLE|SERIAL|IEEE|SLOTS|SOUND|HGR','''
 Use DIR(HGR), DIR(SOUND), DIR(APPLE), DIR(SERIAL), DIR(IEEE) or DIR(SLOTS).
 IMPORT HGR       Queue graphics with HGR.DRAW(0,0,279,191).
 HGR.SHOW()       Display until a key is pressed. Use HGR.CLEAR() to reset.
-IMPORT SOUND     Try SOUND.NOTE(69,10) after UNLOAD HGR.
-These libraries share a slot. Unload one before loading another.
+IMPORT SOUND     Try SOUND.NOTE(69,10) alongside HGR.
+HGR has its own region. SOUND and APPLE share one. Use MODULES.
 Only access known card registers. HELP(SOUND.MBPLAY) shows the card call.''')
 page('8|ERRORS|ERROR','''
 ?S   Syntax, indentation, input length or compiler limit. Check previous line.
@@ -93,7 +94,7 @@ page('8|ERRORS|ERROR','''
 ?D   ProDOS hex code. 28 no drive, 2B write protected,
      46 file missing, 47 name already exists. SAVE needs a new filename.
 Use LIST then CHANGE 3 to edit line 3.''')
-page('OPEN|WITH|FILE|CLOSE|READ|WRITE','''
+page('OPEN|WITH|FILE|CLOSE|READ|WRITE|DATA','''
 Use EDIT, enter the following lines, then END and RUN.
 with open("D2:NOTE.TXT","w") as f:
     f.write("Hello")
@@ -113,7 +114,7 @@ class Box:
 b=Box(7)
 print(b.x)
 A class can have one base. Multiple inheritance is unsupported.''')
-page('OPERATORS|ZIP|ENUMERATE|AND|OR|NOT|IS|NONE|TRUE|FALSE','''
+page('OPERATORS|ZIP|ENUMERATE|AND|OR|NOT|IS|NONE|TRUE|FALSE|ORD|BITS','''
 Use + - * / // % ** with numbers. Examples: print(7//3) and print(1/2).
 Use + or * for sequences: print([1,2]*3) or print("Hi"+"!").
 Comparisons include == != < > <= >=. Use and, or, not in conditions.
@@ -122,5 +123,5 @@ for i,x in enumerate([4,5]):
     print(i,x)
 for a,b in zip([1,2],[3,4]):
     print(a+b)
-Try HELP TYPES, HELP PYTHON or HELP ?loop.''')
+16-bit: & | ^ << >>. Try print(ord("A") & 15).''')
 fileadd(39,'MANUAL.TXT',bytes(manual))

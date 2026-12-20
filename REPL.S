@@ -19,8 +19,7 @@ PROMPT  JSR XCLOSE
         CMP #$50
         BEQ READY80
         JSR TEXT80
-READY80 NOP
-        JSR UNDOALL
+READY80 JSR UNDOALL
         JSR INIT
         TSX
         STX TOP
@@ -60,9 +59,7 @@ KEY     STX CUR
         JSR CR
         LDY #$00
 REDRAW  CPY LINELEN
-        BNE FAR28
-        JMP KEY
-FAR28  NOP
+        BEQ KEY
         LDA $2000,Y
         JSR CHAR
         INY
@@ -70,12 +67,10 @@ FAR28  NOP
 NOCLIP  CMP #$1B
         BNE FAR29
         JMP CANCEL
-FAR29  NOP
-        CMP #$15
+FAR29 CMP #$15
         BNE FAR30
         JMP FORWARD
-FAR30  NOP
-        CMP #$0D
+FAR30 CMP #$0D
         BEQ ENTER
         CMP #$08
         BEQ BACK
@@ -93,8 +88,7 @@ BACK    LDA EDITOP
         CMP #$01
         BNE FAR31
         JMP MOVELEFT
-FAR31  NOP
-        CPX #$00
+FAR31 CPX #$00
         BEQ KEY
         DEX
         LDA #$08
@@ -155,10 +149,8 @@ MHELP   LDA $2000,X
         BEQ HELPNOW
         CMP #$20
         BNE NHELP
-HELPNOW NOP
-        JMP GENTRYPT
-NHELP   NOP
-        LDX #$00
+HELPNOW JMP GENTRYPT
+NHELP LDX #$00
 MNEW   LDA $2000,X
         JSR UPPER
         CMP KNEW,X
@@ -167,8 +159,7 @@ MNEW   LDA $2000,X
         CMP #$00
         BNE MNEW
         JMP CNEW
-NNEW   NOP
-        LDX #$00
+NNEW LDX #$00
 MEDIT   LDA $2000,X
         JSR UPPER
         CMP KEDIT,X
@@ -177,8 +168,7 @@ MEDIT   LDA $2000,X
         CMP #$00
         BNE MEDIT
         JMP CEDIT
-NEDIT   NOP
-        LDX #$00
+NEDIT LDX #$00
 MEND   LDA $2000,X
         JSR UPPER
         CMP KEND,X
@@ -187,8 +177,7 @@ MEND   LDA $2000,X
         CMP #$00
         BNE MEND
         JMP CEND
-NEND   NOP
-        LDX #$00
+NEND LDX #$00
 MLIST   LDA $2000,X
         JSR UPPER
         CMP KLIST,X
@@ -197,8 +186,7 @@ MLIST   LDA $2000,X
         CMP #$00
         BNE MLIST
         JMP CLIST
-NLIST   NOP
-        LDX #$00
+NLIST LDX #$00
 MRUN   LDA $2000,X
         JSR UPPER
         CMP KRUN,X
@@ -234,8 +222,7 @@ MCHANGE LDA $2000,X
         CMP KCHANGE,X
         BEQ LONGER23
         JMP NCHANGE
-LONGER23 NOP
-        INX
+LONGER23 INX
         CPX #$07
         BNE MCHANGE
         LDA #$01
@@ -282,15 +269,13 @@ NEXTDIG INX
         CMP #$04
         BNE LONGER24
         JMP SETBREAK
-LONGER24 NOP
-        JMP LINEOP
+LONGER24 JMP LINEOP
 BADLINE JMP SYNTAX
 KCHANGE DFB $43,$48,$41,$4E,$47,$45,$20
 WHICH   DFB $00
 OTHER   DFB $00
 REPLACE DFB $00
-NCHANGE NOP
-        LDA RECORD
+NCHANGE LDA RECORD
         BEQ COMPILE
         LDA TAIL
         STA $08
@@ -377,8 +362,7 @@ PARSE   JSR SCANBR
         CMP #$23
         BNE LONGER25
         JMP FINCOMMENT
-LONGER25 NOP
-        JSR BLOCK
+LONGER25 JSR BLOCK
         JSR PEEK
         LDX #$00
         JSR WORD
@@ -405,8 +389,7 @@ PRINTARG JSR EXPR
         INC CUR
         JMP PRINTARG
 PRINTFINAL LDA #$07
-PRINTLAST NOP
-        JSR PUT
+PRINTLAST JSR PUT
 CLOSE   JSR RIGHT
         JMP FINISH
 ASSIGN  JSR PEEK
@@ -422,8 +405,7 @@ ORIGASSIGN JSR PEEK
 FAR33  CMP #$2C
         BNE NOTMULTI
         JMP MULTI
-NOTMULTI NOP
-        CMP #$3D
+NOTMULTI CMP #$3D
         BNE BARE
         INC CUR
         JSR EXPR
@@ -440,8 +422,7 @@ BARE    LDA INDENT
         LDA #$21
         BNE EMITBARE
 SHOWBARE LDA #$07
-EMITBARE NOP
-        JSR PUT
+EMITBARE JSR PUT
 FINISH  JSR PEEK
         CMP #$23
         BEQ FINCOMMENT
@@ -524,8 +505,7 @@ PEEK    LDX CUR
         LDA $2000,X
         BNE PEEKOK
         JMP CONTROW
-PEEKOK  NOP
-        CMP #$20
+PEEKOK CMP #$20
         BNE UPPER
         INC CUR
         JMP PEEK
@@ -542,7 +522,7 @@ KEND  DFB $45,$4e,$44,$00
 KLIST  DFB $4c,$49,$53,$54,$00
 KRUN  DFB $52,$55,$4e,$00
 WORDS   DFB $50,$52,$49,$4E,$54,$00,$49,$46,$00,$45,$4C,$53,$45,$00,$49,$4E,$50,$55,$54,$00,$57,$48,$49,$4C,$45,$00,$46,$4F,$52,$00,$49,$4E,$00,$52,$41,$4E,$47,$45,$00,$4C,$45,$4E,$00,$53,$54,$52,$00,$44,$45,$46,$00,$52,$45,$54,$55,$52,$4E,$00,$53,$55,$4D,$00,$49,$4D,$50,$4F,$52,$54,$00,$46,$52,$4F,$4D,$00,$54,$52,$59,$00,$45,$58,$43,$45,$50,$54,$00,$5A,$45,$52,$4F,$44,$49,$56,$49,$53,$49,$4F,$4E,$45,$52,$52,$4F,$52,$00,$4E,$41,$4D,$45,$45,$52,$52,$4F,$52,$00,$4F,$56,$45,$52,$46,$4C,$4F,$57,$45,$52,$52,$4F,$52,$00,$45,$58,$43,$45,$50,$54,$49,$4F,$4E,$00,$4F,$52,$00,$41,$4E,$44,$00,$4E,$4F,$54,$00,$54,$52,$55,$45,$00,$46,$41,$4C,$53,$45,$00,$4E,$4F,$4E,$45,$00,$49,$53,$00,$42,$52,$45,$41,$4B,$00,$43,$4F,$4E,$54,$49,$4E,$55,$45,$00,$45,$4E,$55,$4D,$45,$52,$41,$54,$45,$00,$5A,$49,$50,$00,$57,$49,$54,$48,$00,$41,$53,$00,$50,$41,$53,$53,$00,$43,$4C,$41,$53,$53,$00
-BANNER  DFB $50,$59,$54,$48,$4F,$4E,$20,$5D,$5B,$20,$34,$2E,$38,$0D,$0D,$54,$59,$50,$45,$20,$48,$45,$4C,$50,$20,$46,$4F,$52,$20,$43,$4F,$4D,$4D,$41,$4E,$44,$53,$0D,$00
+BANNER  DFB $50,$59,$54,$48,$4F,$4E,$20,$5D,$5B,$20,$35,$2E,$30,$0D,$0D,$54,$59,$50,$45,$20,$48,$45,$4C,$50,$20,$46,$4F,$52,$20,$43,$4F,$4D,$4D,$41,$4E,$44,$53,$0D,$00
 TOP    DFB $00
 ACTIVE    DFB $00
 COUNT    DFB $00
@@ -585,8 +565,7 @@ PROD    JSR PEEK
         LDA #$1E
         PHA
         JMP RFACTOR
-FAR34  NOP
-        LDA #$0E
+FAR34 LDA #$0E
         BNE MULOP
 REM     LDA #$0F
         BNE MULOP
@@ -611,8 +590,7 @@ FACTOR  TSX
         CPX #$30
         BCS DIST31
         JMP SYNTAX
-DIST31 NOP
-        JSR PEEK
+DIST31 JSR PEEK
         CMP #$2D
         BEQ PRIMARY
         CMP #$2B
@@ -635,9 +613,7 @@ DIST31 NOP
 NOPOWER RTS
 PRIMARY TSX
         CPX #$30
-        BCS FAR35
-        JMP INVALID
-FAR35  NOP
+        BCC INVALID
         JSR PEEK
         CMP #$28
         BNE UNARY
@@ -664,16 +640,13 @@ LETTER  CMP #$7B
 BRK     CMP #$5B
         BNE FAR36
         JMP LISTEXPR
-FAR36  NOP
-        CMP #$22
+FAR36 CMP #$22
         BNE FAR37
         JMP QUOTED
-FAR37  NOP
-        CMP #$27
+FAR37 CMP #$27
         BNE FAR38
         JMP QUOTED
-FAR38  NOP
-        JSR LETTERQ
+FAR38 JSR LETTERQ
         BCS FAR39
         JMP NUMERIC
 FAR39  JSR NEWCTOR
@@ -686,16 +659,14 @@ FAR39  JSR NEWCTOR
         CMP #$28
         BEQ FAR40
         JMP INVALID
-FAR40  NOP
-        INC CUR
+FAR40 INC CUR
         JSR PEEK
         CMP #$29
         BEQ NOARG
         LDA #$24
         PHA
         JMP ARGEX
-NOARG   NOP
-        JSR RIGHT
+NOARG JSR RIGHT
         LDA #$10
         JMP PUT
 B19 LDX #$27
@@ -733,8 +704,7 @@ FAR41  LDA CONTEXT
         CMP #$03
         BNE LONGER26
         JMP PICONST
-LONGER26 NOP
-        LDA #$02
+LONGER26 LDA #$02
         JSR PUT
         PLA
         JSR PUT
@@ -746,8 +716,7 @@ NOINDEX RTS
 NUMERIC CMP #$30
         BCS FAR42
         JMP INVALID
-FAR42  NOP
-        CMP #$3A
+FAR42 CMP #$3A
         BCC FAR43
         JMP INVALID
 FAR43  JSR CHECKDEC
@@ -769,8 +738,7 @@ DECIMAL LDX CUR
         LDA INPUTTING
         BNE BIG
         JMP WIDENUM
-DIGBOUND NOP
-        LDA LOW
+DIGBOUND LDA LOW
         CMP #$CC
         BCC SCALE
         LDA INPUTTING
@@ -879,8 +847,7 @@ RECEIVE JSR PEEK
         CMP #$00
         BEQ RECVOK
         JMP SYNTAX
-RECVOK  NOP
-        STA INPUTTING
+RECVOK STA INPUTTING
         BIT SIGN
         BPL RECEIVED
         JSR NEG
@@ -897,16 +864,14 @@ BLOCK   JSR UNWIND
         CMP #$06
         BNE NORMALBLOCK
         JMP CEXCEPT
-NORMALBLOCK NOP
-        LDX #$09
+NORMALBLOCK LDX #$09
         JSR WORD
         BCC NOELSE
         LDA PREV
         CMP #$01
         BEQ FAR44
         JMP BERR
-FAR44  NOP
-        LDA #$09
+FAR44 LDA #$09
         JSR PUT
         JSR SAVEP
         JSR PATCH
@@ -919,8 +884,7 @@ NOELSE  JSR ELIFTEST
         JSR WORD
         BCC NOTTRY
         JMP CTRY
-NOTTRY  NOP
-        LDX #$06
+NOTTRY LDX #$06
         JSR WORD
         BCC NOIF
         LDA #$01
@@ -940,8 +904,7 @@ NOIF    NOP
         STA $22A0,X
         BCS WHSAVED
         DEC $22C0,X
-WHSAVED NOP
-        LDA #$03
+WHSAVED LDA #$03
         JMP TEST
 NOWHILE LDX #$1A
         JSR WORD
@@ -951,18 +914,15 @@ PLAIN   LDX #$45
         JSR WORD
         BCC LONGER27
         JMP FROMSTMT
-LONGER27 NOP
-        LDX #$3E
+LONGER27 LDX #$3E
         JSR WORD
         BCC FAR45
         JMP IMPORTFILE
-FAR45  NOP
-        LDX #$2F
+FAR45 LDX #$2F
         JSR WORD
         BCC FAR46
         JMP DEFINE
-FAR46  NOP
-        LDX #$33
+FAR46 LDX #$33
         JSR WORD
         BCC FAR47
         JMP RETSTMT
@@ -972,7 +932,7 @@ FAR47  NOP
 TEST    STA KIND
         JSR EXPR
         JMP CONDITION
-COMPARE JSR ARITH
+COMPARE JSR BITOR
         JSR CHECKIN
         JSR PEEK
         LDX #$A4
@@ -1004,7 +964,7 @@ OPEND   LDA OPER
         PHA
         LDA EQFLAG
         PHA
-        JSR ARITH
+        JSR BITOR
         PLA
         STA EQFLAG
         PLA
@@ -1017,8 +977,7 @@ OPEND   LDA OPER
         LDA EQFLAG
         BNE FAR49
         JMP BERR
-FAR49  NOP
-        LDA #$0C
+FAR49 LDA #$0C
         JSR PUT
         LDA OPER
         CMP #$21
@@ -1046,8 +1005,7 @@ OPEN    LDX DEPTH
         CPX #$20
         BCC FAR50
         JMP SYNTAX
-FAR50  NOP
-        STA $2240,X
+FAR50 STA $2240,X
         LDA #$00
         JSR CLEARFRAME
         LDA INDENT
@@ -1149,8 +1107,7 @@ NOLOOP  JSR FIXCHAIN
         CMP $2200,X
         BEQ FAR51
         JMP UNWIND
-FAR51  NOP
-        LDA LASTK
+FAR51 LDA LASTK
         STA PREV
         RTS
 SWAP    LDA #$11
@@ -1192,8 +1149,7 @@ NORMALIN LDA #$00
         JSR WORD
         BCS RANGEITER
         JMP EACH
-RANGEITER NOP
-        JSR PEEK
+RANGEITER JSR PEEK
         CMP #$28
         BNE FORERR
         INC CUR
@@ -1210,8 +1166,7 @@ TWOARGS INC CUR
 ARGEND  JSR RIGHT
         LDA #$00
         STA EACHFLAG
-RANGEBOTH NOP
-        LDA #$03
+RANGEBOTH LDA #$03
         JSR PUT
         JSR LIMIT
         JSR SETIDX
@@ -1289,8 +1244,7 @@ CK0     LDA $2000,X
         PLA
         JMP GETNUM
 CMD0    DFB $49,$4E,$53,$45,$52,$54,$20,$00
-CKCHARFIN0  NOP
-        LDX #$00
+CKCHARFIN0 LDX #$00
 CK1     LDA $2000,X
         JSR UPPER
         CMP CMD1,X
@@ -1304,8 +1258,7 @@ CK1     LDA $2000,X
         PLA
         JMP GETNUM
 CMD1    DFB $44,$45,$4C,$45,$54,$45,$20,$00
-CKCHARFIN1  NOP
-        LDX #$00
+CKCHARFIN1 LDX #$00
 CK2     LDA $2000,X
         JSR UPPER
         CMP CMD2,X
@@ -1317,8 +1270,7 @@ CK2     LDA $2000,X
         STA EDITOP
         JMP DISKCMD
 CMD2    DFB $53,$41,$56,$45,$20,$00
-CKCHARFIN2  NOP
-        LDX #$00
+CKCHARFIN2 LDX #$00
 CK3     LDA $2000,X
         JSR UPPER
         CMP CMD3,X
@@ -1330,8 +1282,7 @@ CK3     LDA $2000,X
         STA EDITOP
         JMP DISKCMD
 CMD3    DFB $4C,$4F,$41,$44,$20,$00
-CKCHARFIN3  NOP
-        LDX #$00
+CKCHARFIN3 LDX #$00
 CK4     LDA $2000,X
         JSR UPPER
         CMP CMD4,X
@@ -1373,8 +1324,7 @@ EDITPOS LDA EDITOP
         LDA #$00
         STA $2000
         JMP SPLICE
-EDITOK  NOP
-        LDA #$01
+EDITOK LDA #$01
         STA REPLACE
         LDA #$3A
         JSR CHAR
@@ -1385,8 +1335,7 @@ EDITOK  NOP
         CMP #$01
         BEQ FAR56
         JMP KEY
-FAR56  NOP
-        LDY #$00
+FAR56 LDY #$00
 PREFILL JSR ASRC
         BEQ FILLED
         STA $2000,Y
@@ -1402,8 +1351,7 @@ CANCEL  JSR CR
 MOVELEFT CPX #$00
         BNE FAR57
         JMP KEY
-FAR57  NOP
-        DEX
+FAR57 DEX
         LDA #$08
         JSR CHAR
         JMP KEY
@@ -1411,12 +1359,10 @@ FORWARD LDA EDITOP
         CMP #$01
         BEQ FAR58
         JMP KEY
-FAR58  NOP
-        CPX LINELEN
+FAR58 CPX LINELEN
         BCC FAR59
         JMP KEY
-FAR59  NOP
-        LDA $2000,X
+FAR59 LDA $2000,X
         JSR CHAR
         INX
         JMP KEY
@@ -1599,8 +1545,7 @@ SINGLEARG PHA
         CMP #$28
         BEQ FAR60
         JMP SYNTAX
-FAR60  NOP
-        INC CUR
+FAR60 INC CUR
 ARGEX   JSR EXPR
         JSR RIGHT
         PLA
@@ -1613,8 +1558,7 @@ STRLOOP INC CUR
         LDA $2000,X
         BNE FAR61
         JMP SYNTAX
-FAR61  NOP
-        CMP QUOTE
+FAR61 CMP QUOTE
         BEQ STRDONE
         CMP #$5C
         BNE RAWCHAR
@@ -1642,8 +1586,7 @@ DISKCMD PLA
         CMP #$06
         BNE FAR62
         JMP CATALOG
-FAR62  NOP
-        LDY #$00
+FAR62 LDY #$00
 GETFILE LDA $2000,X
         BEQ ENDFILE
         JSR UPPER
@@ -1651,19 +1594,16 @@ GETFILE LDA $2000,X
         CPY #$40
         BCC FAR63
         JMP SYNTAX
-FAR63  NOP
-        CMP #$FF
+FAR63 CMP #$FF
         BNE FAR64
         JMP SYNTAX
-FAR64  NOP
-        STA $1B00,Y
+FAR64 STA $1B00,Y
         INX
         JMP GETFILE
 ENDFILE CPY #$00
         BNE FAR65
         JMP SYNTAX
-FAR65  NOP
-        STY $1B00
+FAR65 STY $1B00
         JSR DPATH
         LDA EDITOP
         CMP #$05
@@ -1678,9 +1618,7 @@ OPENIT  JSR $BF00
         DFB $C8
         DA OPENP
         BIT $C082
-        BCC FAR69
-        JMP DISKERR
-FAR69  NOP
+        BCS DISKERR
         LDA REFNO
         STA IOREF
         STA CLOSEREF
@@ -1691,14 +1629,10 @@ SHUT    PHP
         DFB $CC
         DA CLOSEP
         BIT $C082
-        BCC FAR70
-        JMP DISKERR
-FAR70  NOP
+        BCS DISKERR
         PLA
         PLP
-        BCC FAR71
-        JMP DISKERR
-FAR71  NOP
+        BCS DISKERR
         RTS
 DISKERR LDX TOP
         TXS
@@ -1761,8 +1695,7 @@ FAR77  LDA #$00
         JSR LETTERQ
         BCS FAR78
         JMP SYNTAX
-FAR78  NOP
-        JSR NAME
+FAR78 JSR NAME
         JSR INITNAME
         STA FUNC
         TAX
@@ -1772,8 +1705,7 @@ FAR78  NOP
         CMP #$28
         BEQ FAR79
         JMP SYNTAX
-FAR79  NOP
-        INC CUR
+FAR79 INC CUR
         LDA #$00
         STA PARAMS
         JSR PEEK
@@ -1783,14 +1715,12 @@ DEFPAR  JSR PEEK
         JSR LETTERQ
         BCS FAR80
         JMP SYNTAX
-FAR80  NOP
-        JSR NAME
+FAR80 JSR NAME
         LDX PARAMS
         CPX #$08
         BCC FAR81
         JMP SYNTAX
-FAR81  NOP
-        STA $2110,X
+FAR81 STA $2110,X
         INC PARAMS
         JSR PEEK
         CMP #$3D
@@ -1828,13 +1758,11 @@ BODY    LDA #$05
 RETSTMT LDA DEPTH
         BNE FAR82
         JMP SYNTAX
-FAR82  NOP
-        LDA $2240
+FAR82 LDA $2240
         CMP #$05
         BEQ FAR83
         JMP SYNTAX
-FAR83  NOP
-        JSR EXPR
+FAR83 JSR EXPR
         LDA #$17
         JSR PUT
         PLA
@@ -1881,17 +1809,14 @@ LONGER28 LDA CLASSIDS,X
         LDA $1D00,X
         BNE REGULARFN
         JMP EMPTYCTOR
-REGULARFN NOP
-        LDA $1D00,X
+REGULARFN LDA $1D00,X
         BNE FAR84
         JMP EXTCALL
-FAR84  NOP
-        LDA $1E00,X
+FAR84 LDA $1E00,X
         CMP PARAMS
         BEQ FAR85
         JSR USEDEFAULT
-FAR85  NOP
-        LDA #$16
+FAR85 LDA #$16
         JSR PUT
         LDA $1C00,X
         JSR PUT
@@ -1931,8 +1856,7 @@ RIGHTBR JSR PEEK
         CMP #$5D
         BEQ FAR86
         JMP SYNTAX
-FAR86  NOP
-        INC CUR
+FAR86 INC CUR
         RTS
 MAYSET  LDA $0A
         STA OLDPC
@@ -1961,13 +1885,11 @@ SETVAL  JSR UNPUT
         JMP FINISH
 ; Include one file at a time, in the program's namespace.
 IMPORTFILE NOP
-FAR87  NOP
-        LDA INDENT
+FAR87 LDA INDENT
         ORA IMPORTING
         BEQ FAR88
         JMP SYNTAX
-FAR88  NOP
-        JSR PEEK
+FAR88 JSR PEEK
         LDX CUR
         LDY #$00
 MODULEKEY LDA $2000,X
@@ -1975,14 +1897,12 @@ MODULEKEY LDA $2000,X
         JSR UPPER
         JSR ALNUM
         BCS FAR89
-        JMP SYNTAX
-FAR89  NOP
-        INY
+        JMP TRAILIMP
+FAR89 INY
         CPY #$0D
         BCC FAR90
         JMP SYNTAX
-FAR90  NOP
-        STA $1B00,Y
+FAR90 STA $1B00,Y
         LDA $2000,X
         STA NMBASE,Y
         INX
@@ -1998,15 +1918,13 @@ FAR91  LDA #$00
         PLA
         LDA ACTIVE
         BNE DIST32
-        JMP PROMPT
-DIST32 NOP
-        JMP ANOTHER
+        JMP DISKOK
+DIST32 JMP ANOTHER
 SOURCEPY JSR REMEMBERMOD
         LDA ACTIVE
         BNE DIST33
-        JMP SYNTAX
-DIST33 NOP
-        LDY MODLEN
+        JMP MISSLIB
+DIST33 LDY MODLEN
         LDA #$2E
         STA $1B01,Y
         LDA #$50
@@ -2025,8 +1943,7 @@ DIST33 NOP
         CMP #$0B
         BCC FAR92
         JMP SYNTAX
-FAR92  NOP
-        CLC
+FAR92 CLC
         ADC #$10
         STA GOTH
         INC IMPORTING
@@ -2048,8 +1965,7 @@ MODCHAR LDA $1B
         CPX #$00
         BNE FAR93
         JMP ANOTHER
-FAR93  NOP
-        JMP MODPARSE
+FAR93 JMP MODPARSE
 MODREAD LDY #$00
         LDA ($1A),Y
         INC $1A
@@ -2063,12 +1979,10 @@ MODNEXT AND #$7F
         CMP #$20
         BCS FAR94
         JMP SYNTAX
-FAR94  NOP
-        CPX #$4F
+FAR94 CPX #$4F
         BCC FAR95
         JMP SYNTAX
-FAR95  NOP
-        STA $2000,X
+FAR95 STA $2000,X
         INX
         JMP MODCHAR
 MODEOL  CPX #$00
@@ -2093,8 +2007,7 @@ WHERE   LDA ACTIVE
         CMP #$01
         BEQ LONG9
         JMP CR
-LONG9 NOP
-        LDX #$00
+LONG9 LDX #$00
 ATMSG   LDA LINEMSG,X
         BEQ ATLINE
         JSR CHAR
@@ -2207,8 +2120,7 @@ DEFMODE DFB $00
 DIRECT  DFB $00
 
 ; One top-level exception handler, typed or bare.
-CTRY    NOP
-        LDA #$32
+CTRY LDA #$32
         JSR PUT
         JSR SAVEP
         LDA #$00
