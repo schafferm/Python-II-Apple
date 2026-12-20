@@ -1,0 +1,2 @@
+module(10,'FILE.LIB',2,[(n,k,'FI'+n) for n,k in [('OPEN',2),('READ',1),('READLINE',1),('WRITE',2),('WRITELN',2),('CLOSE',1),('RENAME',2),('DELETE',1)]],'FILE.S',128)
+fileadd(11,'LOGDEMO.PY','IMPORT FILE\nH=OPEN("LOG.TXT","W")\nN=WRITELN(H,"APPLE II")\nN=CLOSE(H)\nH=OPEN("LOG.TXT","R")\nPRINT(READLINE(H))\nN=CLOSE(H)\n')

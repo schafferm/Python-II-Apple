@@ -1,0 +1,2502 @@
+[
+ [
+  "dict(atol=0, rtol=1e-06)",
+  "site-packages/scipy/sparse/linalg/_isolve/tests/test_iterative.py:500",
+  "{'atol': 0, 'rtol': 1e-06}"
+ ],
+ [
+  "dict(name='dummy')",
+  "site-packages/scipy/stats/tests/test_distributions.py:9254",
+  "{'name': 'dummy'}"
+ ],
+ [
+  "dict(widths=0.25)",
+  "site-packages/matplotlib/tests/test_axes.py:3526",
+  "{'widths': 0.25}"
+ ],
+ [
+  "list('aacde')",
+  "site-packages/sympy/tensor/array/tests/test_arrayop.py:316",
+  "['a', 'a', 'c', 'd', 'e']"
+ ],
+ [
+  "'b' * 20",
+  "site-packages/matplotlib/tests/test_tightlayout.py:316",
+  "bbbbbbbbbbbbbbbbbbbb"
+ ],
+ [
+  "-2 - 1",
+  "site-packages/sympy/strategies/tests/test_tree.py:90",
+  "-3"
+ ],
+ [
+  "dict(frames=1)",
+  "site-packages/matplotlib/tests/test_animation.py:298",
+  "{'frames': 1}"
+ ],
+ [
+  "dict(alpha=1.9, beta=0.1, loc=0.0, scale=1.0)",
+  "site-packages/scipy/stats/tests/test_distributions.py:6365",
+  "{'alpha': 1.9, 'beta': 0.1, 'loc': 0.0, 'scale': 1.0}"
+ ],
+ [
+  "1 + 2 * 0.7",
+  "site-packages/scipy/stats/tests/test_fast_gen_inversion.py:223",
+  "2.4"
+ ],
+ [
+  "dict(alpha=0.5)",
+  "site-packages/matplotlib/tests/test_widgets.py:160",
+  "{'alpha': 0.5}"
+ ],
+ [
+  "[True] * 6",
+  "site-packages/scipy/stats/tests/test_continuous_fit_censored.py:180",
+  "[True, True, True, True, True, True]"
+ ],
+ [
+  "dict(atol=0, rtol=0)",
+  "site-packages/scipy/differentiate/tests/test_differentiate.py:156",
+  "{'atol': 0, 'rtol': 0}"
+ ],
+ [
+  "[[]] * 5",
+  "site-packages/sympy/polys/matrices/tests/test_ddm.py:201",
+  "[[], [], [], [], []]"
+ ],
+ [
+  "[[0] * 3] * 3",
+  "site-packages/sympy/core/tests/test_args.py:5008",
+  "[[0, 0, 0], [0, 0, 0], [0, 0, 0]]"
+ ],
+ [
+  "[(0.9, 4.0)] * 2",
+  "site-packages/scipy/optimize/tests/test__shgo.py:1182",
+  "[(0.9, 4.0), (0.9, 4.0)]"
+ ],
+ [
+  "dict(a=1)",
+  "site-packages/scipy/stats/tests/test_distributions.py:9101",
+  "{'a': 1}"
+ ],
+ [
+  "int(1.2 - 2)",
+  "site-packages/sympy/core/tests/test_arit.py:2223",
+  "0"
+ ],
+ [
+  "dict(x=[], y=[])",
+  "site-packages/scipy/integrate/tests/test_quadrature.py:604",
+  "{'x': [], 'y': []}"
+ ],
+ [
+  "1 + 1 / 9",
+  "site-packages/sympy/core/tests/test_evalf.py:300",
+  "1.1111111111111112"
+ ],
+ [
+  "35.0 / 6 + 9 * 0.5",
+  "site-packages/scipy/integrate/tests/test_quadpack.py:322",
+  "10.333333333333332"
+ ],
+ [
+  "dict(rtol=-1)",
+  "site-packages/scipy/differentiate/tests/test_differentiate.py:460",
+  "{'rtol': -1}"
+ ],
+ [
+  "dict(order=[1, 2])",
+  "site-packages/scipy/stats/tests/test_axis_nan_policy.py:111",
+  "{'order': [1, 2]}"
+ ],
+ [
+  "[6] + [7] * 2 + [8] * 4",
+  "site-packages/scipy/stats/tests/test_mstats_basic.py:871",
+  "[6, 7, 7, 8, 8, 8, 8]"
+ ],
+ [
+  "[2] * 3 + [3] * 4 + [5] * 5",
+  "site-packages/scipy/stats/tests/test_stats.py:4814",
+  "[2, 2, 2, 3, 3, 3, 3, 5, 5, 5, 5, 5]"
+ ],
+ [
+  "0.5 / 0.2 / -5",
+  "site-packages/scipy/special/tests/test_basic.py:3352",
+  "-0.5"
+ ],
+ [
+  "dict(xxx=33)",
+  "site-packages/scipy/stats/tests/test_distributions.py:9172",
+  "{'xxx': 33}"
+ ],
+ [
+  "dict(facecolor='black', shrink=0.05)",
+  "site-packages/matplotlib/tests/test_polar.py:36",
+  "{'facecolor': 'black', 'shrink': 0.05}"
+ ],
+ [
+  "dict(k_offset=2, p1=1)",
+  "site-packages/scipy/signal/tests/test_short_time_fft.py:739",
+  "{'k_offset': 2, 'p1': 1}"
+ ],
+ [
+  "2 * (0.7 / 2)",
+  "site-packages/scipy/interpolate/tests/test_interpolate.py:1826",
+  "0.7"
+ ],
+ [
+  "dict(minspan=10, useblit=True)",
+  "site-packages/matplotlib/tests/test_widgets.py:620",
+  "{'minspan': 10, 'useblit': True}"
+ ],
+ [
+  "-2.0 + 0.0001",
+  "site-packages/scipy/optimize/tests/test_zeros.py:646",
+  "-1.9999"
+ ],
+ [
+  "[[[3.0], [7.0]]] * 2",
+  "site-packages/scipy/linalg/tests/test_basic.py:2202",
+  "[[[3.0], [7.0]], [[3.0], [7.0]]]"
+ ],
+ [
+  "1.0 / (30 - 5)",
+  "site-packages/scipy/stats/tests/test_distributions.py:378",
+  "0.04"
+ ],
+ [
+  "dict(rtol='ekki')",
+  "site-packages/scipy/differentiate/tests/test_differentiate.py:349",
+  "{'rtol': 'ekki'}"
+ ],
+ [
+  "0 + 0 + (1 + 1)",
+  "site-packages/sympy/matrices/expressions/tests/test_trace.py:44",
+  "2"
+ ],
+ [
+  "dict(a=[-1, 2], b=10)",
+  "site-packages/scipy/stats/tests/test_continuous.py:966",
+  "{'a': [-1, 2], 'b': 10}"
+ ],
+ [
+  "8 * (0.7 - 0.5) + 5",
+  "site-packages/scipy/interpolate/tests/test_interpolate.py:1281",
+  "6.6"
+ ],
+ [
+  "(27 + 1) / 3",
+  "site-packages/scipy/stats/tests/test_hypotests.py:109",
+  "9.333333333333334"
+ ],
+ [
+  "12 >> 2",
+  "site-packages/sympy/core/tests/test_numbers.py:1326",
+  "3"
+ ],
+ [
+  "1.0 - 2.0 + 3.0 - 4.0 + 5.0",
+  "site-packages/sympy/external/tests/test_autowrap.py:160",
+  "3.0"
+ ],
+ [
+  "dict(ms=100, mew=20)",
+  "site-packages/matplotlib/tests/test_axes.py:4897",
+  "{'ms': 100, 'mew': 20}"
+ ],
+ [
+  "dict(xrtol=4e-10, xatol=1e-05)",
+  "site-packages/scipy/optimize/tests/test_chandrupatla.py:804",
+  "{'xrtol': 4e-10, 'xatol': 1e-05}"
+ ],
+ [
+  "25.0 - 4.0 / 36.0",
+  "site-packages/scipy/optimize/tests/test_cobyqa.py:154",
+  "24.88888888888889"
+ ],
+ [
+  "12.0 / 8.0 / 9.0 * 4",
+  "site-packages/scipy/stats/tests/test_stats.py:7922",
+  "0.6666666666666666"
+ ],
+ [
+  "dict(bbox_inches='tight', pad_inches='layout')",
+  "site-packages/matplotlib/tests/test_bbox_tight.py:76",
+  "{'bbox_inches': 'tight', 'pad_inches': 'layout'}"
+ ],
+ [
+  "2 * 3 * 5 - 1",
+  "site-packages/sympy/ntheory/tests/test_modular.py:15",
+  "29"
+ ],
+ [
+  "[1] * 2 + [3, 4, 5]",
+  "site-packages/scipy/stats/tests/test_axis_nan_policy.py:1449",
+  "[1, 1, 3, 4, 5]"
+ ],
+ [
+  "8 - 4 - 3",
+  "site-packages/scipy/special/tests/test_basic.py:3355",
+  "1"
+ ],
+ [
+  "2 * [(-2.0, 2.0)]",
+  "site-packages/scipy/optimize/tests/test_direct.py:162",
+  "[(-2.0, 2.0), (-2.0, 2.0)]"
+ ],
+ [
+  "dict(edgecolor='r')",
+  "site-packages/matplotlib/tests/test_axes.py:3051",
+  "{'edgecolor': 'r'}"
+ ],
+ [
+  "5 * 2 + 6 * 3 + 5 * 6 * 4",
+  "site-packages/sympy/utilities/tests/test_lambdify.py:1572",
+  "148"
+ ],
+ [
+  "int(1e+23) == 1e+23",
+  "site-packages/sympy/ntheory/primetest.py:628",
+  "True"
+ ],
+ [
+  "dict(atol='ekki')",
+  "site-packages/scipy/integrate/tests/test_tanhsinh.py:811",
+  "{'atol': 'ekki'}"
+ ],
+ [
+  "9 * 0.2 + 1",
+  "site-packages/scipy/interpolate/tests/test_rgi.py:1120",
+  "2.8"
+ ],
+ [
+  "dict(positions=[1, 5, 6, 7])",
+  "site-packages/matplotlib/tests/test_axes.py:3542",
+  "{'positions': [1, 5, 6, 7]}"
+ ],
+ [
+  "dict(box_aspect=1)",
+  "site-packages/matplotlib/tests/test_axes.py:8399",
+  "{'box_aspect': 1}"
+ ],
+ [
+  "8 * (0.7 - 0.5)",
+  "site-packages/scipy/interpolate/tests/test_interpolate.py:1281",
+  "1.5999999999999996"
+ ],
+ [
+  "dict(atol=1e-12, rtol=0)",
+  "site-packages/scipy/stats/tests/test_tukeylambda_stats.py:46",
+  "{'atol': 1e-12, 'rtol': 0}"
+ ],
+ [
+  "[[-100, -200, -300]] * 2",
+  "site-packages/scipy/interpolate/tests/test_interpolate.py:569",
+  "[[-100, -200, -300], [-100, -200, -300]]"
+ ],
+ [
+  "list(zip(list(range(2, 4)), list(range(3, 5)))) + list(zip(list(range(3, 5)), list(range(2, 4))))",
+  "site-packages/scipy/cluster/tests/test_hierarchy.py:693",
+  "[(2, 3), (3, 4), (3, 2), (4, 3)]"
+ ],
+ [
+  "-150 * (1 - 1e-12)",
+  "site-packages/scipy/signal/tests/test_filter_design.py:1270",
+  "-149.99999999985"
+ ],
+ [
+  "dict(color='b', alpha=0.2)",
+  "site-packages/matplotlib/tests/test_widgets.py:1002",
+  "{'color': 'b', 'alpha': 0.2}"
+ ],
+ [
+  "4.5 / (3.5 * 3.5 * 2.5)",
+  "site-packages/scipy/stats/tests/test_distributions.py:2608",
+  "0.1469387755102041"
+ ],
+ [
+  "[tuple()] * 4",
+  "site-packages/scipy/special/tests/test_support_alternative_backends.py:108",
+  "[(), (), (), ()]"
+ ],
+ [
+  "list(range(5)[::-1])",
+  "site-packages/matplotlib/tests/test_usetex.py:135",
+  "[4, 3, 2, 1, 0]"
+ ],
+ [
+  "3 * 4 * 5 * 6",
+  "site-packages/sympy/tensor/array/expressions/tests/test_convert_array_to_indexed.py:56",
+  "360"
+ ],
+ [
+  "[(-10, 10)] * 4",
+  "site-packages/scipy/optimize/tests/test_tnc.py:177",
+  "[(-10, 10), (-10, 10), (-10, 10), (-10, 10)]"
+ ],
+ [
+  "list(zip(('magnitude', 'psd'), (8, 4)))",
+  "site-packages/scipy/signal/tests/test_short_time_fft.py:490",
+  "[('magnitude', 8), ('psd', 4)]"
+ ],
+ [
+  "dict(return_rank=True)",
+  "site-packages/scipy/linalg/tests/test_batch.py:161",
+  "{'return_rank': True}"
+ ],
+ [
+  "[(0.1, 10)] * 4",
+  "site-packages/scipy/stats/tests/test_fit.py:644",
+  "[(0.1, 10), (0.1, 10), (0.1, 10), (0.1, 10)]"
+ ],
+ [
+  "-4.0 - 4.25",
+  "site-packages/sympy/core/tests/test_numbers.py:209",
+  "-8.25"
+ ],
+ [
+  "list(range(-1, 8)) + [4.5, '5']",
+  "site-packages/scipy/sparse/linalg/_eigen/tests/test_svds.py:829",
+  "[-1, 0, 1, 2, 3, 4, 5, 6, 7, 4.5, '5']"
+ ],
+ [
+  "dict(a=1, b=2, c=3)",
+  "site-packages/scipy/stats/tests/test_distributions.py:9105",
+  "{'a': 1, 'b': 2, 'c': 3}"
+ ],
+ [
+  "4 + 4 + 1",
+  "site-packages/scipy/sparse/tests/test_sparsetools.py:77",
+  "9"
+ ],
+ [
+  "[0.0, -1.0] * 2 + [0.0] + [-4] * 5",
+  "site-packages/scipy/linalg/tests/test_lapack.py:1810",
+  "[0.0, -1.0, 0.0, -1.0, 0.0, -4, -4, -4, -4, -4]"
+ ],
+ [
+  "dict(orientation='horizontal')",
+  "site-packages/matplotlib/tests/test_axes.py:3367",
+  "{'orientation': 'horizontal'}"
+ ],
+ [
+  "dict(key='control')",
+  "site-packages/matplotlib/tests/test_widgets.py:1412",
+  "{'key': 'control'}"
+ ],
+ [
+  "list(zip([3, 4, 2], [13, 7, 17]))",
+  "site-packages/sympy/ntheory/tests/test_modular.py:23",
+  "[(3, 13), (4, 7), (2, 17)]"
+ ],
+ [
+  "5 * 2 + 6 * 3",
+  "site-packages/sympy/utilities/tests/test_lambdify.py:1572",
+  "28"
+ ],
+ [
+  "12 * (27 + 1)",
+  "site-packages/scipy/stats/tests/test_hypotests.py:109",
+  "336"
+ ],
+ [
+  "(2,) * 5",
+  "site-packages/sympy/matrices/tests/test_sparsetools.py:114",
+  "(2, 2, 2, 2, 2)"
+ ],
+ [
+  "list(range(-10, 0))",
+  "site-packages/mpmath/tests/test_functions.py:383",
+  "[-10, -9, -8, -7, -6, -5, -4, -3, -2, -1]"
+ ],
+ [
+  "list(range(1, -2, -1))",
+  "site-packages/sympy/physics/tests/test_clebsch_gordan.py:220",
+  "[1, 0, -1]"
+ ],
+ [
+  "int(-0.9)",
+  "site-packages/sympy/core/tests/test_expr.py:2112",
+  "0"
+ ],
+ [
+  "list(range(51, 101, 5))",
+  "site-packages/scipy/special/tests/test_basic.py:4863",
+  "[51, 56, 61, 66, 71, 76, 81, 86, 91, 96]"
+ ],
+ [
+  "(-2.0 + 0.0001) / (2.0 + 0.0001)",
+  "site-packages/scipy/optimize/tests/test_zeros.py:646",
+  "-0.99990000499975"
+ ],
+ [
+  "[None] * 6",
+  "site-packages/scipy/linalg/tests/test_lapack.py:2688",
+  "[None, None, None, None, None, None]"
+ ],
+ [
+  "123 == int('234', 7)",
+  "site-packages/sympy/utilities/tests/test_wester.py:168",
+  "True"
+ ],
+ [
+  "(2.0 - 0.0001) / (2.0 + 0.0001)",
+  "site-packages/scipy/optimize/tests/test_zeros.py:639",
+  "0.99990000499975"
+ ],
+ [
+  "dict(fill=True)",
+  "site-packages/matplotlib/tests/test_widgets.py:68",
+  "{'fill': True}"
+ ],
+ [
+  "dict(t=[1, -1], c=[1.0], k=0)",
+  "site-packages/scipy/interpolate/tests/test_bsplines.py:59",
+  "{'t': [1, -1], 'c': [1.0], 'k': 0}"
+ ],
+ [
+  "4 * 1 / 2",
+  "site-packages/scipy/signal/tests/test_short_time_fft.py:575",
+  "2.0"
+ ],
+ [
+  "2 * 3 * 0.2",
+  "site-packages/scipy/special/tests/test_basic.py:3353",
+  "1.2000000000000002"
+ ],
+ [
+  "dict(c='b')",
+  "site-packages/matplotlib/tests/test_axes.py:3048",
+  "{'c': 'b'}"
+ ],
+ [
+  "85 ^ -219",
+  "site-packages/sympy/core/tests/test_numbers.py:1373",
+  "-144"
+ ],
+ [
+  "1 + 0.5 * 5 - 2",
+  "site-packages/scipy/special/tests/test_basic.py:3362",
+  "1.5"
+ ],
+ [
+  "list(enumerate(['vertical', 'horizontal']))",
+  "site-packages/matplotlib/tests/test_colorbar.py:908",
+  "[(0, 'vertical'), (1, 'horizontal')]"
+ ],
+ [
+  "4 * 6 * 6 * 3 * 4",
+  "site-packages/scipy/sparse/tests/test_coo.py:1283",
+  "1728"
+ ],
+ [
+  "list(range(1, 7 + 1))",
+  "site-packages/sympy/solvers/tests/test_solvers.py:449",
+  "[1, 2, 3, 4, 5, 6, 7]"
+ ],
+ [
+  "4 * 3 * 2 + 1",
+  "site-packages/scipy/linalg/tests/test_basic.py:990",
+  "25"
+ ],
+ [
+  "1 * 2 * 0.2 * 0.8",
+  "site-packages/scipy/interpolate/tests/test_interpolate.py:1790",
+  "0.32000000000000006"
+ ],
+ [
+  "8 * 2 + 1",
+  "site-packages/scipy/sparse/tests/test_sparsetools.py:280",
+  "17"
+ ],
+ [
+  "list(range(-1, 1))",
+  "site-packages/matplotlib/tests/test_mathtext.py:524",
+  "[-1, 0]"
+ ],
+ [
+  "dict(ext=2)",
+  "site-packages/scipy/interpolate/tests/test_fitpack2.py:171",
+  "{'ext': 2}"
+ ],
+ [
+  "dict(method='L-BFGS-B')",
+  "site-packages/scipy/optimize/tests/test__dual_annealing.py:403",
+  "{'method': 'L-BFGS-B'}"
+ ],
+ [
+  "dict(MPLBACKEND='TkAgg', MPL_TEST_ESCAPE_HATCH='1')",
+  "site-packages/matplotlib/tests/test_backend_tk.py:53",
+  "{'MPLBACKEND': 'TkAgg', 'MPL_TEST_ESCAPE_HATCH': '1'}"
+ ],
+ [
+  "list(range(-12, -5))",
+  "site-packages/mpmath/tests/test_functions2.py:1374",
+  "[-12, -11, -10, -9, -8, -7, -6]"
+ ],
+ [
+  "4.5 * 1.5 * 0.5",
+  "site-packages/scipy/stats/tests/test_distributions.py:2610",
+  "3.375"
+ ],
+ [
+  "dict(capwidths=[1])",
+  "site-packages/matplotlib/tests/test_axes.py:3571",
+  "{'capwidths': [1]}"
+ ],
+ [
+  "list(range(1, 12))",
+  "site-packages/scipy/special/tests/test_basic.py:2967",
+  "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+ ],
+ [
+  "dict(useblit=True, button=1)",
+  "site-packages/matplotlib/tests/test_widgets.py:66",
+  "{'useblit': True, 'button': 1}"
+ ],
+ [
+  "[range(15)] * 3",
+  "site-packages/matplotlib/tests/test_axes.py:6646",
+  "[range(0, 15), range(0, 15), range(0, 15)]"
+ ],
+ [
+  "[2] * 3",
+  "site-packages/scipy/stats/tests/test_stats.py:4814",
+  "[2, 2, 2]"
+ ],
+ [
+  "5.0 * 8.0 / 15.0",
+  "site-packages/scipy/stats/tests/test_multivariate.py:3985",
+  "2.6666666666666665"
+ ],
+ [
+  "[(0, 1)] * 2",
+  "site-packages/scipy/optimize/tests/test__linprog_clean_inputs.py:246",
+  "[(0, 1), (0, 1)]"
+ ],
+ [
+  "list(range(5, 0, -1))",
+  "site-packages/sympy/sets/tests/test_fancysets.py:211",
+  "[5, 4, 3, 2, 1]"
+ ],
+ [
+  "[1.1] * 5 + [4]",
+  "site-packages/scipy/interpolate/tests/test_bsplines.py:3219",
+  "[1.1, 1.1, 1.1, 1.1, 1.1, 4]"
+ ],
+ [
+  "1 * 2 * 3",
+  "site-packages/scipy/interpolate/tests/test_interpolate.py:1422",
+  "6"
+ ],
+ [
+  "3 * 0.8 * 0.8 + 1 * 2 * 0.2 * 0.8 + 4 * 0.2 * 0.2",
+  "site-packages/scipy/interpolate/tests/test_interpolate.py:1790",
+  "2.4000000000000004"
+ ],
+ [
+  "dict(color='r')",
+  "site-packages/matplotlib/tests/test_axes.py:3056",
+  "{'color': 'r'}"
+ ],
+ [
+  "[[1, 0, 0]] * 3",
+  "site-packages/matplotlib/tests/test_axes.py:2918",
+  "[[1, 0, 0], [1, 0, 0], [1, 0, 0]]"
+ ],
+ [
+  "dict(eigvals_only=True)",
+  "site-packages/scipy/linalg/tests/test_batch.py:306",
+  "{'eigvals_only': True}"
+ ],
+ [
+  "0.9 * 0.2 + 0.1",
+  "site-packages/scipy/interpolate/tests/test_rgi.py:1119",
+  "0.28"
+ ],
+ [
+  "-2.5 / 3.0",
+  "site-packages/scipy/optimize/tests/test_minpack.py:990",
+  "-0.8333333333333334"
+ ],
+ [
+  "4 / 3.0",
+  "site-packages/scipy/optimize/tests/test_minpack.py:990",
+  "1.3333333333333333"
+ ],
+ [
+  "dict(axis=4)",
+  "site-packages/scipy/integrate/tests/test_quadrature.py:605",
+  "{'axis': 4}"
+ ],
+ [
+  "len('SKIP:')",
+  "site-packages/matplotlib/tests/test_ticker.py:1759",
+  "5"
+ ],
+ [
+  "dict(t=[0.0, 0, 1, 1, 2, 3], c=[1.0, 1, 1], k=2)",
+  "site-packages/scipy/interpolate/tests/test_bsplines.py:75",
+  "{'t': [0.0, 0, 1, 1, 2, 3], 'c': [1.0, 1, 1], 'k': 2}"
+ ],
+ [
+  "[[[2, 1], [3, 4]]] * 2",
+  "site-packages/scipy/linalg/tests/test_basic.py:2193",
+  "[[[2, 1], [3, 4]], [[2, 1], [3, 4]]]"
+ ],
+ [
+  "dict(x=[2, 2, 3, 4])",
+  "site-packages/scipy/integrate/tests/test_quadrature.py:601",
+  "{'x': [2, 2, 3, 4]}"
+ ],
+ [
+  "dict(size=4, width=1.5)",
+  "site-packages/matplotlib/tests/test_axes.py:5796",
+  "{'size': 4, 'width': 1.5}"
+ ],
+ [
+  "dict(atol=-1)",
+  "site-packages/scipy/differentiate/tests/test_differentiate.py:347",
+  "{'atol': -1}"
+ ],
+ [
+  "'1.' + '0' * 20 + '1'",
+  "site-packages/sympy/utilities/tests/test_misc.py:143",
+  "1.000000000000000000001"
+ ],
+ [
+  "['r', 'g', 'b', 'c', 'm'] * 2",
+  "site-packages/matplotlib/tests/test_legend.py:871",
+  "['r', 'g', 'b', 'c', 'm', 'r', 'g', 'b', 'c', 'm']"
+ ],
+ [
+  "4.0 / 5.0",
+  "site-packages/scipy/linalg/tests/test_lapack.py:719",
+  "0.8"
+ ],
+ [
+  "list(zip([-10, -3, -15], [13, 7, 17]))",
+  "site-packages/sympy/ntheory/tests/test_modular.py:24",
+  "[(-10, 13), (-3, 7), (-15, 17)]"
+ ],
+ [
+  "list(zip([3, 4, 2], [12.1, 35, 17]))",
+  "site-packages/sympy/ntheory/tests/test_modular.py:34",
+  "[(3, 12.1), (4, 35), (2, 17)]"
+ ],
+ [
+  "5.0 - 7.0 / 3",
+  "site-packages/scipy/spatial/tests/test_distance.py:1526",
+  "2.6666666666666665"
+ ],
+ [
+  "2 * (2.5 - 0.5 * 2)",
+  "site-packages/scipy/special/tests/test_basic.py:4662",
+  "3.0"
+ ],
+ [
+  "list({1, 11, 2})",
+  "site-packages/sympy/utilities/tests/test_iterables.py:76",
+  "[1, 2, 11]"
+ ],
+ [
+  "1 / 1.0 + 1 / 2.0 + 1 / 3.0 + 1 / 4.0",
+  "site-packages/scipy/stats/tests/test_mstats_basic.py:149",
+  "2.083333333333333"
+ ],
+ [
+  "2.0 / 3 + 0.0001",
+  "site-packages/scipy/optimize/tests/test_cobyla.py:16",
+  "0.6667666666666666"
+ ],
+ [
+  "dict(xatol=-1)",
+  "site-packages/scipy/optimize/tests/test_chandrupatla.py:867",
+  "{'xatol': -1}"
+ ],
+ [
+  "190.0 / 21 / 26",
+  "site-packages/scipy/stats/tests/test_stats.py:4821",
+  "0.34798534798534797"
+ ],
+ [
+  "12 * [3]",
+  "site-packages/scipy/ndimage/tests/test_measurements.py:572",
+  "[3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]"
+ ],
+ [
+  "list(zip((0.2, 0.5, 0.8), (0, 45, 90)))",
+  "site-packages/matplotlib/tests/test_quiver.py:176",
+  "[(0.2, 0), (0.5, 45), (0.8, 90)]"
+ ],
+ [
+  "list(enumerate([0, 90, 180, 270]))",
+  "site-packages/matplotlib/tests/test_usetex.py:180",
+  "[(0, 0), (1, 90), (2, 180), (3, 270)]"
+ ],
+ [
+  "dict(overwrite_b=True)",
+  "site-packages/scipy/linalg/tests/test_decomp.py:2835",
+  "{'overwrite_b': True}"
+ ],
+ [
+  "(1 + 0.2) / (1 - 0.2)",
+  "site-packages/scipy/special/tests/test_basic.py:3349",
+  "1.4999999999999998"
+ ],
+ [
+  "dict(foo=0)",
+  "site-packages/matplotlib/tests/test_animation.py:81",
+  "{'foo': 0}"
+ ],
+ [
+  "2 * (1 + 4.0) / (4.0 - 3)",
+  "site-packages/scipy/stats/tests/test_distributions.py:2603",
+  "10.0"
+ ],
+ [
+  "2 + 1e-07",
+  "site-packages/scipy/stats/tests/test_multivariate.py:3166",
+  "2.0000001"
+ ],
+ [
+  "[1] * 3 + [-1]",
+  "site-packages/sympy/polys/tests/test_rootoftools.py:584",
+  "[1, 1, 1, -1]"
+ ],
+ [
+  "dict(showfliers=False)",
+  "site-packages/matplotlib/tests/test_axes.py:3502",
+  "{'showfliers': False}"
+ ],
+ [
+  "5 * 0.4 * 0.6",
+  "site-packages/scipy/stats/tests/test_multivariate.py:2631",
+  "1.2"
+ ],
+ [
+  "list(zip((1, 1, 2), (3, 2, 4)))",
+  "site-packages/sympy/ntheory/tests/test_modular.py:32",
+  "[(1, 3), (1, 2), (2, 4)]"
+ ],
+ [
+  "[(0,)] * 4",
+  "site-packages/scipy/special/tests/test_support_alternative_backends.py:108",
+  "[(0,), (0,), (0,), (0,)]"
+ ],
+ [
+  "-1e-50",
+  "site-packages/mpmath/tests/test_functions.py:279",
+  "-1e-50"
+ ],
+ [
+  "0.2 * 250 / 3 * 0.5",
+  "site-packages/scipy/stats/tests/test_sampling.py:812",
+  "8.333333333333334"
+ ],
+ [
+  "dict(t=[[1], [1]], c=[1.0], k=0)",
+  "site-packages/scipy/interpolate/tests/test_bsplines.py:60",
+  "{'t': [[1], [1]], 'c': [1.0], 'k': 0}"
+ ],
+ [
+  "list(zip('SUO', ['bytes8', 'str32', 'object']))",
+  "site-packages/scipy/linalg/tests/test_basic.py:1617",
+  "[('S', 'bytes8'), ('U', 'str32'), ('O', 'object')]"
+ ],
+ [
+  "ord('M')",
+  "site-packages/matplotlib/tests/test_ft2font.py:824",
+  "77"
+ ],
+ [
+  "dict(epsrel=1e-05, epsabs=1e-05)",
+  "site-packages/scipy/interpolate/tests/test_interpolate.py:2474",
+  "{'epsrel': 1e-05, 'epsabs': 1e-05}"
+ ],
+ [
+  "2 * 9",
+  "site-packages/scipy/sparse/linalg/_eigen/arpack/tests/test_arpack.py:604",
+  "18"
+ ],
+ [
+  "6.0 / (4.01 - 4.0)",
+  "site-packages/scipy/stats/tests/test_distributions.py:3910",
+  "600.0000000000128"
+ ],
+ [
+  "1 + 3 - 2",
+  "site-packages/scipy/special/tests/test_basic.py:3358",
+  "2"
+ ],
+ [
+  "list(zip([4, 3.5, 4.5], ['both', 'low', 'high']))",
+  "site-packages/matplotlib/tests/test_axes.py:3983",
+  "[(4, 'both'), (3.5, 'low'), (4.5, 'high')]"
+ ],
+ [
+  "float(0)",
+  "site-packages/sympy/functions/elementary/tests/test_integers.py:672",
+  "0.0"
+ ],
+ [
+  "1.2 - 2",
+  "site-packages/sympy/core/tests/test_arit.py:2223",
+  "-0.8"
+ ],
+ [
+  "12.0 * 10.0",
+  "site-packages/scipy/stats/tests/test_multivariate.py:3980",
+  "120.0"
+ ],
+ [
+  "dict(xdata=100, ydata=125)",
+  "site-packages/matplotlib/tests/test_widgets.py:1431",
+  "{'xdata': 100, 'ydata': 125}"
+ ],
+ [
+  "float('-inf')",
+  "site-packages/sympy/codegen/tests/test_ast.py:501",
+  "-inf"
+ ],
+ [
+  "1.0 - 2.0 + 3.0",
+  "site-packages/sympy/external/tests/test_autowrap.py:160",
+  "2.0"
+ ],
+ [
+  "-1.0 / 15",
+  "site-packages/scipy/stats/tests/test_multivariate.py:2178",
+  "-0.06666666666666667"
+ ],
+ [
+  "[1, 2, 3] * 2",
+  "site-packages/matplotlib/tests/test_collections.py:670",
+  "[1, 2, 3, 1, 2, 3]"
+ ],
+ [
+  "1.0 / 1 + 1.0 / 2 + 1.0 / 3",
+  "site-packages/scipy/stats/tests/test_mstats_basic.py:124",
+  "1.8333333333333333"
+ ],
+ [
+  "list(zip([-10, 2, 2, -15], [13, 7, 14, 17]))",
+  "site-packages/sympy/ntheory/tests/test_modular.py:31",
+  "[(-10, 13), (2, 7), (2, 14), (-15, 17)]"
+ ],
+ [
+  "2 * 8 / 3.0",
+  "site-packages/scipy/integrate/tests/test_quadpack.py:413",
+  "5.333333333333333"
+ ],
+ [
+  "2 > 1",
+  "site-packages/scipy/stats/tests/test_distributions.py:6435",
+  "True"
+ ],
+ [
+  "dict(lmb=1.5)",
+  "site-packages/scipy/stats/tests/test_axis_nan_policy.py:195",
+  "{'lmb': 1.5}"
+ ],
+ [
+  "dict(arrowstyle='->')",
+  "site-packages/matplotlib/tests/test_axes.py:7901",
+  "{'arrowstyle': '->'}"
+ ],
+ [
+  "list(enumerate(('scaled', 'tight', 'image')))",
+  "site-packages/matplotlib/tests/test_axes.py:8012",
+  "[(0, 'scaled'), (1, 'tight'), (2, 'image')]"
+ ],
+ [
+  "dict(distribution='normal')",
+  "site-packages/scipy/stats/tests/test_axis_nan_policy.py:124",
+  "{'distribution': 'normal'}"
+ ],
+ [
+  "[0.0, -1.0] * 2 + [0.0]",
+  "site-packages/scipy/linalg/tests/test_lapack.py:1810",
+  "[0.0, -1.0, 0.0, -1.0, 0.0]"
+ ],
+ [
+  "1 + 1.1 / 80",
+  "site-packages/mpmath/tests/test_basic_ops.py:110",
+  "1.01375"
+ ],
+ [
+  "1.0 / 1 + 1.0 / 2 + 1.0 / 3 + 1.0 / 4",
+  "site-packages/scipy/stats/tests/test_stats.py:6646",
+  "2.083333333333333"
+ ],
+ [
+  "(chr(0),) * 4",
+  "site-packages/sympy/core/tests/test_symbol.py:317",
+  "('\\x00', '\\x00', '\\x00', '\\x00')"
+ ],
+ [
+  "4.0 / 3 - 2 * 4",
+  "site-packages/scipy/special/tests/test_basic.py:3365",
+  "-6.666666666666667"
+ ],
+ [
+  "dict(order=2, maxiter=1, step_direction=1)",
+  "site-packages/scipy/differentiate/tests/test_differentiate.py:197",
+  "{'order': 2, 'maxiter': 1, 'step_direction': 1}"
+ ],
+ [
+  "1 - 1 / 500",
+  "site-packages/scipy/stats/tests/test_distributions.py:1709",
+  "0.998"
+ ],
+ [
+  "list(enumerate([0, 2]))",
+  "site-packages/matplotlib/tests/test_axes.py:8185",
+  "[(0, 0), (1, 2)]"
+ ],
+ [
+  "1e-99 + 1",
+  "site-packages/sympy/codegen/tests/test_cfunctions.py:49",
+  "1.0"
+ ],
+ [
+  "list(zip([-10, -5, 2, -15], [13, 7, 7, 17]))",
+  "site-packages/sympy/ntheory/tests/test_modular.py:27",
+  "[(-10, 13), (-5, 7), (2, 7), (-15, 17)]"
+ ],
+ [
+  "(100 - 5) * (100 - 8)",
+  "site-packages/scipy/special/tests/test_ellip_harm.py:181",
+  "8740"
+ ],
+ [
+  "int(0.9)",
+  "site-packages/sympy/core/tests/test_expr.py:2111",
+  "0"
+ ],
+ [
+  "[(78, 102), (33, 45)] + [(27, 45)] * 3",
+  "site-packages/scipy/optimize/tests/test__differential_evolution.py:1344",
+  "[(78, 102), (33, 45), (27, 45), (27, 45), (27, 45)]"
+ ],
+ [
+  "[[100, 200]] * 2",
+  "site-packages/scipy/linalg/tests/test_basic.py:1623",
+  "[[100, 200], [100, 200]]"
+ ],
+ [
+  "[0.0, -1.0] * 2",
+  "site-packages/scipy/linalg/tests/test_lapack.py:1810",
+  "[0.0, -1.0, 0.0, -1.0]"
+ ],
+ [
+  "2.5 - 0.5 * 2",
+  "site-packages/scipy/special/tests/test_basic.py:4662",
+  "1.5"
+ ],
+ [
+  "[6] + [7] * 2",
+  "site-packages/scipy/stats/tests/test_mstats_basic.py:871",
+  "[6, 7, 7]"
+ ],
+ [
+  "100 - 5",
+  "site-packages/scipy/special/tests/test_ellip_harm.py:181",
+  "95"
+ ],
+ [
+  "dict(capwidths=0.6)",
+  "site-packages/matplotlib/tests/test_axes.py:3566",
+  "{'capwidths': 0.6}"
+ ],
+ [
+  "3 * 0.9 + 1.0 * 0.1",
+  "site-packages/scipy/interpolate/tests/test_interpolate.py:1782",
+  "2.8000000000000003"
+ ],
+ [
+  "['reflect'] * 2",
+  "site-packages/scipy/ndimage/tests/test_filters.py:1823",
+  "['reflect', 'reflect']"
+ ],
+ [
+  "dict(aspect='equal')",
+  "site-packages/matplotlib/tests/test_quiver.py:250",
+  "{'aspect': 'equal'}"
+ ],
+ [
+  "tuple('BC')",
+  "site-packages/matplotlib/tests/test_figure.py:1180",
+  "('B', 'C')"
+ ],
+ [
+  "[(0, None)] * 3",
+  "site-packages/matplotlib/tests/test_collections.py:673",
+  "[(0, None), (0, None), (0, None)]"
+ ],
+ [
+  "dict(n_resamples=999)",
+  "site-packages/scipy/stats/tests/test_stats.py:5469",
+  "{'n_resamples': 999}"
+ ],
+ [
+  "-85 & 219",
+  "site-packages/sympy/core/tests/test_numbers.py:1348",
+  "139"
+ ],
+ [
+  "dict(a=1, b=2)",
+  "site-packages/scipy/stats/tests/test_distributions.py:9159",
+  "{'a': 1, 'b': 2}"
+ ],
+ [
+  "1.0 + 1e-13",
+  "site-packages/sympy/codegen/tests/test_rewriting.py:245",
+  "1.0000000000001"
+ ],
+ [
+  "-3 - 2 - 1",
+  "site-packages/sympy/core/tests/test_arit.py:1733",
+  "-6"
+ ],
+ [
+  "list(range(9))",
+  "site-packages/sympy/solvers/tests/test_solvers.py:2148",
+  "[0, 1, 2, 3, 4, 5, 6, 7, 8]"
+ ],
+ [
+  "'1.' + '9' * 20",
+  "site-packages/sympy/core/tests/test_numbers.py:322",
+  "1.99999999999999999999"
+ ],
+ [
+  "['a', 'b', 'c', 'd'] + 6 * ['']",
+  "site-packages/matplotlib/tests/test_axes.py:6370",
+  "['a', 'b', 'c', 'd', '', '', '', '', '', '']"
+ ],
+ [
+  "(4.0 - 2) / 4.0",
+  "site-packages/scipy/stats/tests/test_distributions.py:2603",
+  "0.5"
+ ],
+ [
+  "dict(widths=[0.1, 0.25, 0.65, 0.85])",
+  "site-packages/matplotlib/tests/test_axes.py:3534",
+  "{'widths': [0.1, 0.25, 0.65, 0.85]}"
+ ],
+ [
+  "-80 / 7",
+  "site-packages/scipy/optimize/tests/test_linprog.py:770",
+  "-11.428571428571429"
+ ],
+ [
+  "dict(enikibeniki=-101)",
+  "site-packages/scipy/stats/tests/test_distributions.py:6679",
+  "{'enikibeniki': -101}"
+ ],
+ [
+  "dict(dpi=200)",
+  "site-packages/matplotlib/tests/test_arrow_patches.py:87",
+  "{'dpi': 200}"
+ ],
+ [
+  "2 * 5.5 / 1.5",
+  "site-packages/scipy/stats/tests/test_distributions.py:2609",
+  "7.333333333333333"
+ ],
+ [
+  "dict(atol=1e-18, rtol=1e-15)",
+  "site-packages/scipy/integrate/tests/test_tanhsinh.py:497",
+  "{'atol': 1e-18, 'rtol': 1e-15}"
+ ],
+ [
+  "2 - 2.0 / 28",
+  "site-packages/scipy/signal/tests/test_czt.py:86",
+  "1.9285714285714286"
+ ],
+ [
+  "[10.4352] + 2 * [4.8599]",
+  "site-packages/scipy/stats/tests/test_mstats_basic.py:873",
+  "[10.4352, 4.8599, 4.8599]"
+ ],
+ [
+  "-1 * 1",
+  "site-packages/sympy/parsing/autolev/test-examples/ruletest7.py:10",
+  "-1"
+ ],
+ [
+  "1 / 1.0 + 1 / 2.0 + 1 / 3.0",
+  "site-packages/scipy/stats/tests/test_mstats_basic.py:149",
+  "1.8333333333333333"
+ ],
+ [
+  "dict(size=3, mode='constant', origin=0)",
+  "site-packages/scipy/ndimage/tests/test_filters.py:116",
+  "{'size': 3, 'mode': 'constant', 'origin': 0}"
+ ],
+ [
+  "+float('inf')",
+  "site-packages/sympy/utilities/tests/test_lambdify.py:2243",
+  "inf"
+ ],
+ [
+  "dict(edgecolors=['r', 'g'])",
+  "site-packages/matplotlib/tests/test_axes.py:3050",
+  "{'edgecolors': ['r', 'g']}"
+ ],
+ [
+  "int(2)",
+  "site-packages/sympy/functions/special/tests/test_tensor_functions.py:15",
+  "2"
+ ],
+ [
+  "1 - -0.5",
+  "site-packages/mpmath/tests/test_functions2.py:1346",
+  "1.5"
+ ],
+ [
+  "dict(t=[0, 1, 2, 3, 4], c=[1.0, 1.0], k=2)",
+  "site-packages/scipy/interpolate/tests/test_bsplines.py:65",
+  "{'t': [0, 1, 2, 3, 4], 'c': [1.0, 1.0], 'k': 2}"
+ ],
+ [
+  "dict(origin=0)",
+  "site-packages/scipy/ndimage/tests/test_filters.py:123",
+  "{'origin': 0}"
+ ],
+ [
+  "list(range(-5, 7, 2))",
+  "site-packages/mpmath/tests/test_interval.py:246",
+  "[-5, -3, -1, 1, 3, 5]"
+ ],
+ [
+  "dict(xunits=None, yunits=None)",
+  "site-packages/matplotlib/tests/test_category.py:296",
+  "{'xunits': None, 'yunits': None}"
+ ],
+ [
+  "[-4] * 5",
+  "site-packages/scipy/linalg/tests/test_lapack.py:1810",
+  "[-4, -4, -4, -4, -4]"
+ ],
+ [
+  "-float('Inf')",
+  "site-packages/sympy/integrals/tests/test_integrals.py:2078",
+  "-inf"
+ ],
+ [
+  "1.0 + 2.0 + 3.0",
+  "site-packages/sympy/printing/tests/test_aesaracode.py:315",
+  "6.0"
+ ],
+ [
+  "3 * 0.8 * 0.8 + 1 * 2 * 0.2 * 0.8",
+  "site-packages/scipy/interpolate/tests/test_interpolate.py:1790",
+  "2.24"
+ ],
+ [
+  "[0] + 5 * [9]",
+  "site-packages/matplotlib/tests/test_legend.py:100",
+  "[0, 9, 9, 9, 9, 9]"
+ ],
+ [
+  "dict(M=6, N=4)",
+  "site-packages/scipy/linalg/tests/test_batch.py:103",
+  "{'M': 6, 'N': 4}"
+ ],
+ [
+  "0 + 0 + (1 + 1) + (2 + 2)",
+  "site-packages/sympy/matrices/expressions/tests/test_trace.py:44",
+  "6"
+ ],
+ [
+  "4.7 % 2",
+  "site-packages/sympy/functions/elementary/tests/test_trigonometric.py:412",
+  "0.7000000000000002"
+ ],
+ [
+  "list(zip(['a', 'b', 'c'], [10, 20, 50]))",
+  "site-packages/matplotlib/tests/test_axes.py:8733",
+  "[('a', 10), ('b', 20), ('c', 50)]"
+ ],
+ [
+  "6 * [(0, 1)]",
+  "site-packages/scipy/optimize/tests/test__shgo.py:494",
+  "[(0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1)]"
+ ],
+ [
+  "dict(rank=3)",
+  "site-packages/scipy/ndimage/tests/test_filters.py:1158",
+  "{'rank': 3}"
+ ],
+ [
+  "[0] * 7 + [1]",
+  "site-packages/scipy/stats/tests/test_continuous_fit_censored.py:220",
+  "[0, 0, 0, 0, 0, 0, 0, 1]"
+ ],
+ [
+  "[None] + list(range(12))",
+  "site-packages/sympy/sets/tests/test_fancysets.py:322",
+  "[None, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+ ],
+ [
+  "1 / (12 * 533)",
+  "site-packages/scipy/stats/tests/test_hypotests.py:107",
+  "0.00015634771732332708"
+ ],
+ [
+  "dict(bp_in=(-1, 2), residual='all', squared=True)",
+  "site-packages/scipy/signal/tests/test_signaltools.py:3718",
+  "{'bp_in': (-1, 2), 'residual': 'all', 'squared': True}"
+ ],
+ [
+  "2 * (1 + 0.0001)",
+  "site-packages/scipy/optimize/tests/test_lsq_common.py:91",
+  "2.0002"
+ ],
+ [
+  "dict(maxiter=100)",
+  "site-packages/scipy/optimize/tests/test_optimize.py:1330",
+  "{'maxiter': 100}"
+ ],
+ [
+  "5 * 2 + 6 * 3 - 5 * 6 * 4",
+  "site-packages/sympy/utilities/tests/test_lambdify.py:1575",
+  "-92"
+ ],
+ [
+  "list(enumerate(['in', 'out', 'inout']))",
+  "site-packages/matplotlib/tests/test_axes.py:8179",
+  "[(0, 'in'), (1, 'out'), (2, 'inout')]"
+ ],
+ [
+  "int('677', 8) == int('1BF', 16) == 447",
+  "site-packages/sympy/utilities/tests/test_wester.py:172",
+  "True"
+ ],
+ [
+  "[0, 1, 2] + [5, 0, -5, -10]",
+  "site-packages/scipy/signal/tests/test_signaltools.py:4638",
+  "[0, 1, 2, 5, 0, -5, -10]"
+ ],
+ [
+  "dict(capwidths=[0.0, 0.1, 0.5, 1.0])",
+  "site-packages/matplotlib/tests/test_axes.py:3559",
+  "{'capwidths': [0.0, 0.1, 0.5, 1.0]}"
+ ],
+ [
+  "1.0 + 1.0 / 2 + 1.0 / 3",
+  "site-packages/mpmath/tests/test_gammazeta.py:439",
+  "1.8333333333333333"
+ ],
+ [
+  "list(zip([360.0, 377.0, 720 + 177.2], [0.0, 17.0, 177.2]))",
+  "site-packages/matplotlib/tests/test_text.py:420",
+  "[(360.0, 0.0), (377.0, 17.0), (897.2, 177.2)]"
+ ],
+ [
+  "0.7 / 2",
+  "site-packages/scipy/interpolate/tests/test_interpolate.py:1826",
+  "0.35"
+ ],
+ [
+  "10 * [[]]",
+  "site-packages/scipy/spatial/tests/test_kdtree.py:1190",
+  "[[], [], [], [], [], [], [], [], [], []]"
+ ],
+ [
+  "[(0, 2.0)] * 4",
+  "site-packages/scipy/optimize/tests/test__shgo.py:261",
+  "[(0, 2.0), (0, 2.0), (0, 2.0), (0, 2.0)]"
+ ],
+ [
+  "-85 | 219",
+  "site-packages/sympy/core/tests/test_numbers.py:1390",
+  "-5"
+ ],
+ [
+  "[[5.0] * 2] * 2",
+  "site-packages/scipy/linalg/tests/test_basic.py:2195",
+  "[[5.0, 5.0], [5.0, 5.0]]"
+ ],
+ [
+  "[range(-2, 3)] * 3",
+  "site-packages/sympy/utilities/tests/test_iterables.py:97",
+  "[range(-2, 3), range(-2, 3), range(-2, 3)]"
+ ],
+ [
+  "dict(boxstyle='square', facecolor='lightgrey')",
+  "site-packages/matplotlib/tests/test_axes.py:6162",
+  "{'boxstyle': 'square', 'facecolor': 'lightgrey'}"
+ ],
+ [
+  "1 / (12 * (27 + 1))",
+  "site-packages/scipy/stats/tests/test_hypotests.py:109",
+  "0.002976190476190476"
+ ],
+ [
+  "2.01 - 2.0",
+  "site-packages/scipy/stats/tests/test_distributions.py:3906",
+  "0.009999999999999787"
+ ],
+ [
+  "[[True, False, None]] * 2",
+  "site-packages/sympy/core/tests/test_arit.py:2307",
+  "[[True, False, None], [True, False, None]]"
+ ],
+ [
+  "dict(edgecolor='r', edgecolors='g')",
+  "site-packages/matplotlib/tests/test_axes.py:3054",
+  "{'edgecolor': 'r', 'edgecolors': 'g'}"
+ ],
+ [
+  "dict(maxprec=200, maxterms=200)",
+  "site-packages/scipy/special/tests/test_mpmath.py:678",
+  "{'maxprec': 200, 'maxterms': 200}"
+ ],
+ [
+  "int(-3 - 2 - 1)",
+  "site-packages/sympy/core/tests/test_arit.py:1733",
+  "-6"
+ ],
+ [
+  "+0.7922",
+  "site-packages/scipy/signal/tests/test_filter_design.py:493",
+  "0.7922"
+ ],
+ [
+  "dict(aspect=1)",
+  "site-packages/matplotlib/tests/test_arrow_patches.py:22",
+  "{'aspect': 1}"
+ ],
+ [
+  "1.5 - 2 * 4",
+  "site-packages/scipy/special/tests/test_basic.py:3363",
+  "-6.5"
+ ],
+ [
+  "\"Trend type must be 'linear' \" + \"or 'constant'\"",
+  "site-packages/scipy/signal/tests/test_short_time_fft.py:251",
+  "Trend type must be 'linear' or 'constant'"
+ ],
+ [
+  "[2] * 3 + [3] * 4 + [5] * 5 + [6] * 4",
+  "site-packages/scipy/stats/tests/test_stats.py:4814",
+  "[2, 2, 2, 3, 3, 3, 3, 5, 5, 5, 5, 5, 6, 6, 6, 6]"
+ ],
+ [
+  "6 * ['']",
+  "site-packages/matplotlib/tests/test_axes.py:6370",
+  "['', '', '', '', '', '']"
+ ],
+ [
+  "5 * 6.0 / 7",
+  "site-packages/scipy/optimize/tests/test_linprog.py:1594",
+  "4.285714285714286"
+ ],
+ [
+  "list(zip(list(range(3, 5)), list(range(2, 4))))",
+  "site-packages/scipy/cluster/tests/test_hierarchy.py:694",
+  "[(3, 2), (4, 3)]"
+ ],
+ [
+  "-85 ^ 219",
+  "site-packages/sympy/core/tests/test_numbers.py:1369",
+  "-144"
+ ],
+ [
+  "[-459, 37, 43, 45, 45, 48, 54, 55, 58] + [59] * 3",
+  "site-packages/scipy/stats/tests/test_distributions.py:2454",
+  "[-459, 37, 43, 45, 45, 48, 54, 55, 58, 59, 59, 59]"
+ ],
+ [
+  "2 / 21",
+  "site-packages/scipy/signal/tests/test_filter_design.py:2694",
+  "0.09523809523809523"
+ ],
+ [
+  "85 & -219",
+  "site-packages/sympy/core/tests/test_numbers.py:1352",
+  "5"
+ ],
+ [
+  "1 - -3",
+  "site-packages/mpmath/tests/test_functions2.py:1346",
+  "4"
+ ],
+ [
+  "list(range(1, 8, 2))",
+  "site-packages/scipy/signal/tests/test_savitzky_golay.py:108",
+  "[1, 3, 5, 7]"
+ ],
+ [
+  "tuple(range(5))",
+  "site-packages/sympy/physics/tests/test_secondquant.py:138",
+  "(0, 1, 2, 3, 4)"
+ ],
+ [
+  "2.0 / 3.0 * 0.01",
+  "site-packages/scipy/special/tests/test_basic.py:1023",
+  "0.006666666666666666"
+ ],
+ [
+  "dict(alternative='less')",
+  "site-packages/scipy/stats/tests/test_axis_nan_policy.py:131",
+  "{'alternative': 'less'}"
+ ],
+ [
+  "-12 >> 2",
+  "site-packages/sympy/core/tests/test_numbers.py:1330",
+  "-3"
+ ],
+ [
+  "dict(showcaps=False)",
+  "site-packages/matplotlib/tests/test_axes.py:3480",
+  "{'showcaps': False}"
+ ],
+ [
+  "dict(linestyle='--', color='g', lw=3)",
+  "site-packages/matplotlib/tests/test_axes.py:3446",
+  "{'linestyle': '--', 'color': 'g', 'lw': 3}"
+ ],
+ [
+  "dict(patch_artist=True)",
+  "site-packages/matplotlib/tests/test_axes.py:3389",
+  "{'patch_artist': True}"
+ ],
+ [
+  "list(range(3 + 1))",
+  "site-packages/scipy/interpolate/tests/test_fitpack.py:272",
+  "[0, 1, 2, 3]"
+ ],
+ [
+  "12.0 / 8.0 / 9.0",
+  "site-packages/scipy/stats/tests/test_stats.py:7936",
+  "0.16666666666666666"
+ ],
+ [
+  "'< <= > >= == <> !='.split()",
+  "site-packages/sympy/core/tests/test_count_ops.py:114",
+  "['<', '<=', '>', '>=', '==', '<>', '!=']"
+ ],
+ [
+  "dict(arrowstyle='->', connectionstyle='arc3')",
+  "site-packages/matplotlib/tests/test_axes.py:6160",
+  "{'arrowstyle': '->', 'connectionstyle': 'arc3'}"
+ ],
+ [
+  "dict(t=[1, 1j], c=[1.0], k=0)",
+  "site-packages/scipy/interpolate/tests/test_bsplines.py:55",
+  "{'t': [1, 1j], 'c': [1.0], 'k': 0}"
+ ],
+ [
+  "list(range(1, 5)) + [10, 20]",
+  "site-packages/scipy/special/tests/test_basic.py:2802",
+  "[1, 2, 3, 4, 10, 20]"
+ ],
+ [
+  "dict(atol=0.001)",
+  "site-packages/scipy/linalg/tests/test_batch.py:87",
+  "{'atol': 0.001}"
+ ],
+ [
+  "dict(facecolor='red')",
+  "site-packages/matplotlib/tests/test_datetime.py:29",
+  "{'facecolor': 'red'}"
+ ],
+ [
+  "3.0 / (1.0 / 1 + 1.0 / 2 + 1.0 / 3)",
+  "site-packages/scipy/stats/tests/test_mstats_basic.py:124",
+  "1.6363636363636365"
+ ],
+ [
+  "int(1.2 + 2)",
+  "site-packages/sympy/core/tests/test_arit.py:2224",
+  "3"
+ ],
+ [
+  "[[1, 0, 0, 0.5]] * 3",
+  "site-packages/matplotlib/tests/test_axes.py:2923",
+  "[[1, 0, 0, 0.5], [1, 0, 0, 0.5], [1, 0, 0, 0.5]]"
+ ],
+ [
+  "dict(positions=[2, 3])",
+  "site-packages/matplotlib/tests/test_axes.py:3552",
+  "{'positions': [2, 3]}"
+ ],
+ [
+  "[6] + [7] * 2 + [8] * 4 + [9] * 9",
+  "site-packages/scipy/stats/tests/test_mstats_basic.py:871",
+  "[6, 7, 7, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9, 9, 9, 9]"
+ ],
+ [
+  "dict(klass=dict)",
+  "site-packages/matplotlib/tests/test_animation.py:98",
+  "{'klass': <class 'dict'>}"
+ ],
+ [
+  "int(-9)",
+  "site-packages/sympy/polys/tests/test_densetools.py:222",
+  "-9"
+ ],
+ [
+  "[0.45] * 3",
+  "site-packages/scipy/optimize/tests/test_optimize.py:2370",
+  "[0.45, 0.45, 0.45]"
+ ],
+ [
+  "['r'] * 5 + ['g'] * 5",
+  "site-packages/matplotlib/tests/test_legend.py:33",
+  "['r', 'r', 'r', 'r', 'r', 'g', 'g', 'g', 'g', 'g']"
+ ],
+ [
+  "list(enumerate(['edgecolor', 'edgecolors'], start=6))",
+  "site-packages/matplotlib/tests/test_axes.py:7536",
+  "[(6, 'edgecolor'), (7, 'edgecolors')]"
+ ],
+ [
+  "1.0 - 2.0 + 3.0 - 4.0",
+  "site-packages/sympy/external/tests/test_autowrap.py:160",
+  "-2.0"
+ ],
+ [
+  "dict(edgecolors='none')",
+  "site-packages/matplotlib/tests/test_axes.py:3053",
+  "{'edgecolors': 'none'}"
+ ],
+ [
+  "sorted(['0.5', 'std::sqrt(x)'])",
+  "site-packages/sympy/printing/tests/test_cxx.py:62",
+  "['0.5', 'std::sqrt(x)']"
+ ],
+ [
+  "dict(showmeans=True, meanline=False)",
+  "site-packages/matplotlib/tests/test_axes.py:3510",
+  "{'showmeans': True, 'meanline': False}"
+ ],
+ [
+  "bool(0.0)",
+  "site-packages/scipy/ndimage/tests/test_morphology.py:3049",
+  "False"
+ ],
+ [
+  "64 + 8",
+  "site-packages/sympy/codegen/tests/test_ast.py:526",
+  "72"
+ ],
+ [
+  "180 // 3",
+  "site-packages/sympy/ntheory/tests/test_factor_.py:396",
+  "60"
+ ],
+ [
+  "dict(stepsize=0.05)",
+  "site-packages/scipy/optimize/tests/test_optimize.py:1246",
+  "{'stepsize': 0.05}"
+ ],
+ [
+  "dict(linestyle='none', marker='d', mfc='green')",
+  "site-packages/matplotlib/tests/test_axes.py:3418",
+  "{'linestyle': 'none', 'marker': 'd', 'mfc': 'green'}"
+ ],
+ [
+  "list(enumerate((None, 'auto', 0.1)))",
+  "site-packages/matplotlib/tests/test_colorbar.py:91",
+  "[(0, None), (1, 'auto'), (2, 0.1)]"
+ ],
+ [
+  "dict(rtol=1e-06)",
+  "site-packages/scipy/sparse/linalg/_isolve/tests/test_iterative.py:498",
+  "{'rtol': 1e-06}"
+ ],
+ [
+  "list(range(170, 20, -29))",
+  "site-packages/scipy/special/tests/test_basic.py:2790",
+  "[170, 141, 112, 83, 54, 25]"
+ ],
+ [
+  "dict(whis=[0, 100])",
+  "site-packages/matplotlib/tests/test_axes.py:3339",
+  "{'whis': [0, 100]}"
+ ],
+ [
+  "dict(origin=(-1, 0, 1))",
+  "site-packages/scipy/ndimage/tests/test_filters.py:1024",
+  "{'origin': (-1, 0, 1)}"
+ ],
+ [
+  "'Add Mul Pow sin cos exp And Derivative Integral Sum'.upper()",
+  "site-packages/sympy/core/tests/test_count_ops.py:44",
+  "ADD MUL POW SIN COS EXP AND DERIVATIVE INTEGRAL SUM"
+ ],
+ [
+  "dict(eliminate=True)",
+  "site-packages/scipy/special/tests/test_mpmath.py:139",
+  "{'eliminate': True}"
+ ],
+ [
+  "-4 * 0.3 * 0.7",
+  "site-packages/scipy/stats/tests/test_multivariate.py:2630",
+  "-0.84"
+ ],
+ [
+  "sorted([4, 8, 9, 12])",
+  "site-packages/scipy/spatial/tests/test_kdtree.py:817",
+  "[4, 8, 9, 12]"
+ ],
+ [
+  "4.0 / (1 / 1.0 + 1 / 2.0 + 1 / 3.0 + 1 / 4.0)",
+  "site-packages/scipy/stats/tests/test_mstats_basic.py:149",
+  "1.9200000000000004"
+ ],
+ [
+  "[-0.3] * 3 + [-1]",
+  "site-packages/scipy/optimize/tests/test_optimize.py:2369",
+  "[-0.3, -0.3, -0.3, -1]"
+ ],
+ [
+  "0.4 * 1",
+  "site-packages/scipy/stats/tests/test_continuous.py:2078",
+  "0.4"
+ ],
+ [
+  "dict(name='dummy', shapes='m(fti)')",
+  "site-packages/scipy/stats/tests/test_distributions.py:9123",
+  "{'name': 'dummy', 'shapes': 'm(fti)'}"
+ ],
+ [
+  "dict(boxstyle='sawtooth')",
+  "site-packages/matplotlib/tests/test_artist.py:228",
+  "{'boxstyle': 'sawtooth'}"
+ ],
+ [
+  "dict(percentile=30)",
+  "site-packages/scipy/ndimage/tests/test_filters.py:1159",
+  "{'percentile': 30}"
+ ],
+ [
+  "dict(projection='polar')",
+  "site-packages/matplotlib/tests/test_backend_ps.py:304",
+  "{'projection': 'polar'}"
+ ],
+ [
+  "dict(facecolor='b', alpha=0.2)",
+  "site-packages/matplotlib/tests/test_widgets.py:159",
+  "{'facecolor': 'b', 'alpha': 0.2}"
+ ],
+ [
+  "dict(button=1)",
+  "site-packages/matplotlib/tests/test_widgets.py:621",
+  "{'button': 1}"
+ ],
+ [
+  "dict(widths=[1])",
+  "site-packages/matplotlib/tests/test_axes.py:3547",
+  "{'widths': [1]}"
+ ],
+ [
+  "2 / 3 * 0.5",
+  "site-packages/scipy/stats/tests/test_sampling.py:811",
+  "0.3333333333333333"
+ ],
+ [
+  "0.5 + 0.5 * 3",
+  "site-packages/scipy/special/tests/test_basic.py:3359",
+  "2.0"
+ ],
+ [
+  "4 * [(-2, 3)]",
+  "site-packages/scipy/optimize/tests/test_direct.py:16",
+  "[(-2, 3), (-2, 3), (-2, 3), (-2, 3)]"
+ ],
+ [
+  "list(zip([0, -0.5, 0.5], ['both', 'low', 'high']))",
+  "site-packages/matplotlib/tests/test_axes.py:3979",
+  "[(0, 'both'), (-0.5, 'low'), (0.5, 'high')]"
+ ],
+ [
+  "2.285 + 7.95 - 0.001",
+  "site-packages/scipy/signal/tests/test_fir_filter_design.py:44",
+  "10.234"
+ ],
+ [
+  "dict(color='r', edgecolor='g')",
+  "site-packages/matplotlib/tests/test_axes.py:3057",
+  "{'color': 'r', 'edgecolor': 'g'}"
+ ],
+ [
+  "0 + 2 * 3",
+  "site-packages/sympy/functions/elementary/tests/test_piecewise.py:363",
+  "6"
+ ],
+ [
+  "dict(maxfun=20)",
+  "site-packages/scipy/optimize/tests/test_optimize.py:1377",
+  "{'maxfun': 20}"
+ ],
+ [
+  "3 - 2 + 1",
+  "site-packages/scipy/special/tests/test_basic.py:3357",
+  "2"
+ ],
+ [
+  "dict(emptybarb=0.25, spacing=0.2, height=0.3)",
+  "site-packages/matplotlib/tests/test_quiver.py:187",
+  "{'emptybarb': 0.25, 'spacing': 0.2, 'height': 0.3}"
+ ],
+ [
+  "list(enumerate(['bottom', 'top', 'left', 'right']))",
+  "site-packages/matplotlib/tests/test_axes.py:8046",
+  "[(0, 'bottom'), (1, 'top'), (2, 'left'), (3, 'right')]"
+ ],
+ [
+  "1000 * 9.5",
+  "site-packages/scipy/interpolate/tests/test_polyint.py:485",
+  "9500.0"
+ ],
+ [
+  "[(0.0, 5.0, 10.0)] * 2",
+  "site-packages/scipy/interpolate/tests/test_rgi.py:43",
+  "[(0.0, 5.0, 10.0), (0.0, 5.0, 10.0)]"
+ ],
+ [
+  "[[1]] * 10",
+  "site-packages/matplotlib/tests/test_image.py:1205",
+  "[[1], [1], [1], [1], [1], [1], [1], [1], [1], [1]]"
+ ],
+ [
+  "1 / 2.0 + 1 / 3.0",
+  "site-packages/scipy/stats/tests/test_mstats_basic.py:149",
+  "0.8333333333333333"
+ ],
+ [
+  "dict(shownotches=True)",
+  "site-packages/matplotlib/tests/test_axes.py:3472",
+  "{'shownotches': True}"
+ ],
+ [
+  "-90 / 6859.0",
+  "site-packages/mpmath/tests/test_gammazeta.py:584",
+  "-0.013121446274967197"
+ ],
+ [
+  "dict(pad=0, edgecolor='k', facecolor='none')",
+  "site-packages/matplotlib/tests/test_usetex.py:26",
+  "{'pad': 0, 'edgecolor': 'k', 'facecolor': 'none'}"
+ ],
+ [
+  "list(enumerate(('neither', 'min', 'max', 'both')))",
+  "site-packages/matplotlib/tests/test_colorbar.py:54",
+  "[(0, 'neither'), (1, 'min'), (2, 'max'), (3, 'both')]"
+ ],
+ [
+  "1 == True",
+  "site-packages/sympy/core/tests/test_numbers.py:1876",
+  "True"
+ ],
+ [
+  "4.0 / (1.0 / 1 + 1.0 / 2 + 1.0 / 3 + 1.0 / 4)",
+  "site-packages/scipy/stats/tests/test_stats.py:6646",
+  "1.9200000000000004"
+ ],
+ [
+  "[(-0.55, 0.55)] * 2",
+  "site-packages/scipy/optimize/tests/test__differential_evolution.py:1395",
+  "[(-0.55, 0.55), (-0.55, 0.55)]"
+ ],
+ [
+  "list(range(-2, 3)) * 3",
+  "site-packages/sympy/logic/tests/test_boolalg.py:1181",
+  "[-2, -1, 0, 1, 2, -2, -1, 0, 1, 2, -2, -1, 0, 1, 2]"
+ ],
+ [
+  "float(-1)",
+  "site-packages/sympy/core/tests/test_numbers.py:811",
+  "-1.0"
+ ],
+ [
+  "2 * [4.8599]",
+  "site-packages/scipy/stats/tests/test_mstats_basic.py:873",
+  "[4.8599, 4.8599]"
+ ],
+ [
+  "-4 * 0.3",
+  "site-packages/scipy/stats/tests/test_multivariate.py:2630",
+  "-1.2"
+ ],
+ [
+  "dict(useblit=False, props=dict(color='red'))",
+  "site-packages/matplotlib/tests/test_widgets.py:984",
+  "{'useblit': False, 'props': {'color': 'red'}}"
+ ],
+ [
+  "[0.45] * 3 + [0.9]",
+  "site-packages/scipy/optimize/tests/test_optimize.py:2370",
+  "[0.45, 0.45, 0.45, 0.9]"
+ ],
+ [
+  "2.0 / (1 / 1.0 + 1 / 4.0)",
+  "site-packages/scipy/stats/tests/test_mstats_basic.py:149",
+  "1.6"
+ ],
+ [
+  "dict(showbox=False)",
+  "site-packages/matplotlib/tests/test_axes.py:3488",
+  "{'showbox': False}"
+ ],
+ [
+  "0 + 2 * 3 + 1",
+  "site-packages/sympy/functions/elementary/tests/test_piecewise.py:363",
+  "7"
+ ],
+ [
+  "dict(t=[0, 1, 2], c=[1], k=0)",
+  "site-packages/scipy/interpolate/tests/test_bsplines.py:63",
+  "{'t': [0, 1, 2], 'c': [1], 'k': 0}"
+ ],
+ [
+  "81 / 64 * (9 / 7)",
+  "site-packages/scipy/stats/tests/test_distributions.py:2808",
+  "1.627232142857143"
+ ],
+ [
+  "tuple()",
+  "site-packages/matplotlib/tests/test_axes.py:6016",
+  "()"
+ ],
+ [
+  "list(zip([1, 2, 3, 4], [1, 2, 3, 4]))",
+  "site-packages/scipy/sparse/tests/test_coo.py:249",
+  "[(1, 1), (2, 2), (3, 3), (4, 4)]"
+ ],
+ [
+  "85 | -219",
+  "site-packages/sympy/core/tests/test_numbers.py:1394",
+  "-139"
+ ],
+ [
+  "dict(overwrite_a=True, overwrite_b=True)",
+  "site-packages/scipy/linalg/tests/test_decomp.py:2836",
+  "{'overwrite_a': True, 'overwrite_b': True}"
+ ],
+ [
+  "1 + 1 == 2",
+  "site-packages/matplotlib/tests/test_basic.py:10",
+  "True"
+ ],
+ [
+  "dict(xatol=0, xrtol=0, fatol=0, frtol=0)",
+  "site-packages/scipy/optimize/tests/test_chandrupatla.py:684",
+  "{'xatol': 0, 'xrtol': 0, 'fatol': 0, 'frtol': 0}"
+ ],
+ [
+  "4 * 8 * 7 + 1.0",
+  "site-packages/scipy/stats/tests/test_stats.py:7808",
+  "225.0"
+ ],
+ [
+  "list(zip('rgbk', [0, 0, 2, 7]))",
+  "site-packages/matplotlib/tests/test_axes.py:4401",
+  "[('r', 0), ('g', 0), ('b', 2), ('k', 7)]"
+ ],
+ [
+  "list(zip([-6, -5], [6, 5]))",
+  "site-packages/scipy/optimize/tests/test__dual_annealing.py:194",
+  "[(-6, 6), (-5, 5)]"
+ ],
+ [
+  "dict(interactive=True)",
+  "site-packages/matplotlib/tests/test_widgets.py:623",
+  "{'interactive': True}"
+ ],
+ [
+  "list(enumerate([-30, 60]))",
+  "site-packages/matplotlib/tests/test_arrow_patches.py:143",
+  "[(0, -30), (1, 60)]"
+ ],
+ [
+  "int('234', 7)",
+  "site-packages/sympy/utilities/tests/test_wester.py:168",
+  "123"
+ ],
+ [
+  "round(1.9)",
+  "site-packages/sympy/parsing/autolev/test-examples/ruletest7.py:10",
+  "2"
+ ],
+ [
+  "1 + 0.5 * 5",
+  "site-packages/scipy/special/tests/test_basic.py:3362",
+  "3.5"
+ ],
+ [
+  "[['a', 'b']] * 2",
+  "site-packages/scipy/linalg/tests/test_basic.py:1619",
+  "[['a', 'b'], ['a', 'b']]"
+ ],
+ [
+  "1 - 0.005",
+  "site-packages/matplotlib/tests/test_ticker.py:439",
+  "0.995"
+ ],
+ [
+  "1 / 2 != 0",
+  "site-packages/sympy/core/tests/test_truediv.py:8",
+  "True"
+ ],
+ [
+  "list(range(11))",
+  "site-packages/matplotlib/tests/test_backend_bases.py:299",
+  "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]"
+ ],
+ [
+  "dict(overwrite_a=True)",
+  "site-packages/scipy/linalg/tests/test_decomp.py:2831",
+  "{'overwrite_a': True}"
+ ],
+ [
+  "list(range(3, 5))",
+  "site-packages/scipy/cluster/tests/test_hierarchy.py:693",
+  "[3, 4]"
+ ],
+ [
+  "[(0, 0, 0, 0)] * 2",
+  "site-packages/matplotlib/tests/test_multivariate_colormaps.py:188",
+  "[(0, 0, 0, 0), (0, 0, 0, 0)]"
+ ],
+ [
+  "dict(c='b', edgecolor='r', edgecolors='g')",
+  "site-packages/matplotlib/tests/test_axes.py:3055",
+  "{'c': 'b', 'edgecolor': 'r', 'edgecolors': 'g'}"
+ ],
+ [
+  "dict(name='dummy', shapes=42)",
+  "site-packages/scipy/stats/tests/test_distributions.py:9110",
+  "{'name': 'dummy', 'shapes': 42}"
+ ],
+ [
+  "1.0 / 1 + 1.0 / 2",
+  "site-packages/scipy/stats/tests/test_mstats_basic.py:124",
+  "1.5"
+ ],
+ [
+  "[5] * 5 + [6] * 11",
+  "site-packages/scipy/stats/tests/test_mstats_basic.py:870",
+  "[5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]"
+ ],
+ [
+  "15 * 5 + 60 * 3 * 2",
+  "site-packages/sympy/functions/combinatorial/tests/test_comb_numbers.py:186",
+  "435"
+ ],
+ [
+  "dict(fatol='ekki')",
+  "site-packages/scipy/optimize/tests/test_chandrupatla.py:871",
+  "{'fatol': 'ekki'}"
+ ],
+ [
+  "[1 / 4.0] * 3",
+  "site-packages/scipy/stats/tests/test_multivariate.py:2560",
+  "[0.25, 0.25, 0.25]"
+ ],
+ [
+  "[-2.0] * 4",
+  "site-packages/scipy/optimize/tests/test_optimize.py:2346",
+  "[-2.0, -2.0, -2.0, -2.0]"
+ ],
+ [
+  "0.2 * 250 / 3",
+  "site-packages/scipy/stats/tests/test_sampling.py:812",
+  "16.666666666666668"
+ ],
+ [
+  "dict(props=dict(fill=True))",
+  "site-packages/matplotlib/tests/test_widgets.py:68",
+  "{'props': {'fill': True}}"
+ ],
+ [
+  "1.0 + 1.0 / 2",
+  "site-packages/mpmath/tests/test_gammazeta.py:439",
+  "1.5"
+ ],
+ [
+  "[1.1] * 4 + [4, 4]",
+  "site-packages/scipy/interpolate/tests/test_bsplines.py:3226",
+  "[1.1, 1.1, 1.1, 1.1, 4, 4]"
+ ],
+ [
+  "+0.49",
+  "site-packages/scipy/signal/tests/test_filter_design.py:299",
+  "0.49"
+ ],
+ [
+  "list('abcde')",
+  "site-packages/sympy/tensor/array/tests/test_arrayop.py:307",
+  "['a', 'b', 'c', 'd', 'e']"
+ ],
+ [
+  "-0.5 + 0.0001",
+  "site-packages/scipy/optimize/tests/test_lsq_common.py:91",
+  "-0.4999"
+ ],
+ [
+  "list(range(1, 6 + 1))",
+  "site-packages/sympy/solvers/ode/tests/test_systems.py:400",
+  "[1, 2, 3, 4, 5, 6]"
+ ],
+ [
+  "4 * [(-10, 10)]",
+  "site-packages/scipy/optimize/tests/test_direct.py:102",
+  "[(-10, 10), (-10, 10), (-10, 10), (-10, 10)]"
+ ],
+ [
+  "dict(key='escape')",
+  "site-packages/matplotlib/tests/test_widgets.py:1496",
+  "{'key': 'escape'}"
+ ],
+ [
+  "dict(dpi=100)",
+  "site-packages/matplotlib/tests/test_arrow_patches.py:72",
+  "{'dpi': 100}"
+ ],
+ [
+  "'00 11 10'.split()",
+  "site-packages/sympy/combinatorics/tests/test_graycode.py:13",
+  "['00', '11', '10']"
+ ],
+ [
+  "[(0.0, 0.5, 1.0)] * 2",
+  "site-packages/scipy/interpolate/tests/test_rgi.py:43",
+  "[(0.0, 0.5, 1.0), (0.0, 0.5, 1.0)]"
+ ],
+ [
+  "1 - -2.5",
+  "site-packages/mpmath/tests/test_functions2.py:1346",
+  "3.5"
+ ],
+ [
+  "[(-5.12, 5.12)] * 2",
+  "site-packages/scipy/optimize/tests/test__dual_annealing.py:31",
+  "[(-5.12, 5.12), (-5.12, 5.12)]"
+ ],
+ [
+  "16 * 3 + 1",
+  "site-packages/scipy/ndimage/tests/test_filters.py:2902",
+  "49"
+ ],
+ [
+  "-5 * 0.4 * 0.6",
+  "site-packages/scipy/stats/tests/test_multivariate.py:2631",
+  "-1.2"
+ ],
+ [
+  "4 * 4 * 7 + 1.0",
+  "site-packages/scipy/stats/tests/test_stats.py:7809",
+  "113.0"
+ ],
+ [
+  "0.45 - 0.4",
+  "site-packages/scipy/stats/tests/test_morestats.py:356",
+  "0.04999999999999999"
+ ],
+ [
+  "list(zip(list(range(2, 7)), list(range(16, 21))))",
+  "site-packages/scipy/cluster/tests/test_hierarchy.py:707",
+  "[(2, 16), (3, 17), (4, 18), (5, 19), (6, 20)]"
+ ],
+ [
+  "[1 / 4.0] * 5",
+  "site-packages/scipy/stats/tests/test_multivariate.py:2565",
+  "[0.25, 0.25, 0.25, 0.25, 0.25]"
+ ],
+ [
+  "dict(projection='aitoff')",
+  "site-packages/matplotlib/tests/test_axes.py:946",
+  "{'projection': 'aitoff'}"
+ ],
+ [
+  "dict(alternative='greater')",
+  "site-packages/scipy/stats/tests/test_axis_nan_policy.py:129",
+  "{'alternative': 'greater'}"
+ ],
+ [
+  "dict(maxfun=100)",
+  "site-packages/scipy/optimize/tests/test_optimize.py:1328",
+  "{'maxfun': 100}"
+ ],
+ [
+  "[3] * 10 + [4] * 2",
+  "site-packages/scipy/stats/tests/test_stats.py:4817",
+  "[3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4]"
+ ],
+ [
+  "3.14 * 4.2",
+  "site-packages/sympy/external/tests/test_autowrap.py:296",
+  "13.188"
+ ],
+ [
+  "2 * 3 * 4 * 5 * 6",
+  "site-packages/sympy/tensor/array/expressions/tests/test_convert_array_to_indexed.py:51",
+  "720"
+ ],
+ [
+  "-1.0 / 3",
+  "site-packages/scipy/interpolate/tests/test_pade.py:28",
+  "-0.3333333333333333"
+ ],
+ [
+  "1 + 0.5 * 3 - 2",
+  "site-packages/scipy/special/tests/test_basic.py:3359",
+  "0.5"
+ ],
+ [
+  "(17 - 1) * (19 - 1)",
+  "site-packages/sympy/functions/combinatorial/tests/test_comb_numbers.py:903",
+  "288"
+ ],
+ [
+  "list(range(1, 9))",
+  "site-packages/sympy/utilities/tests/test_iterables.py:689",
+  "[1, 2, 3, 4, 5, 6, 7, 8]"
+ ],
+ [
+  "'=' * 20",
+  "site-packages/sympy/polys/numberfields/tests/test_primes.py:198",
+  "===================="
+ ],
+ [
+  "1.5 + 12",
+  "site-packages/scipy/interpolate/tests/test_bsplines.py:428",
+  "13.5"
+ ],
+ [
+  "25.0 - 4.0 / 9.0",
+  "site-packages/scipy/optimize/tests/test_cobyqa.py:72",
+  "24.555555555555557"
+ ],
+ [
+  "1 + 5 - 2",
+  "site-packages/scipy/special/tests/test_basic.py:3361",
+  "4"
+ ],
+ [
+  "list(zip([3, 4, 2], [12, 6, 17]))",
+  "site-packages/sympy/ntheory/tests/test_modular.py:22",
+  "[(3, 12), (4, 6), (2, 17)]"
+ ],
+ [
+  "list(range(-9, 9, 3))",
+  "site-packages/mpmath/tests/test_functions.py:420",
+  "[-9, -6, -3, 0, 3, 6]"
+ ],
+ [
+  "[[1, 2, 3]] * 3",
+  "site-packages/sympy/matrices/expressions/tests/test_trace.py:62",
+  "[[1, 2, 3], [1, 2, 3], [1, 2, 3]]"
+ ],
+ [
+  "10.0 * 8.0 / 15.0",
+  "site-packages/scipy/stats/tests/test_multivariate.py:3985",
+  "5.333333333333333"
+ ],
+ [
+  "dict(linestyle='none', marker='d', mfc='g')",
+  "site-packages/matplotlib/tests/test_axes.py:3408",
+  "{'linestyle': 'none', 'marker': 'd', 'mfc': 'g'}"
+ ],
+ [
+  "list(range(4, 15, 3))",
+  "site-packages/scipy/cluster/tests/test_hierarchy.py:465",
+  "[4, 7, 10, 13]"
+ ],
+ [
+  "2 * (1 + 4.0)",
+  "site-packages/scipy/stats/tests/test_distributions.py:2603",
+  "10.0"
+ ],
+ [
+  "list(range(0, -7, -1))",
+  "site-packages/mpmath/tests/test_gammazeta.py:561",
+  "[0, -1, -2, -3, -4, -5, -6]"
+ ],
+ [
+  "9 * 0.8 + 1",
+  "site-packages/scipy/interpolate/tests/test_rgi.py:1121",
+  "8.2"
+ ],
+ [
+  "1 - 1.0 / 16",
+  "site-packages/scipy/special/tests/test_kolmogorov.py:132",
+  "0.9375"
+ ],
+ [
+  "5 * 4 * 3 * 2",
+  "site-packages/scipy/stats/tests/test_multivariate.py:4991",
+  "120"
+ ],
+ [
+  "dict(whis=[5, 95])",
+  "site-packages/matplotlib/tests/test_axes.py:3346",
+  "{'whis': [5, 95]}"
+ ],
+ [
+  "5 * (0.7 - 0.5)",
+  "site-packages/scipy/interpolate/tests/test_interpolate.py:1265",
+  "0.9999999999999998"
+ ],
+ [
+  "[0] * 11 + [1]",
+  "site-packages/sympy/matrices/tests/test_eigen.py:698",
+  "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]"
+ ],
+ [
+  "-295.0",
+  "site-packages/scipy/linalg/tests/test_basic.py:712",
+  "-295.0"
+ ],
+ [
+  "'9.' + '9' * 20",
+  "site-packages/sympy/core/tests/test_evalf.py:594",
+  "9.99999999999999999999"
+ ],
+ [
+  "12 / 8",
+  "site-packages/scipy/optimize/tests/test_isotonic_regression.py:74",
+  "1.5"
+ ],
+ [
+  "2.5 - 1",
+  "site-packages/mpmath/tests/test_functions.py:917",
+  "1.5"
+ ],
+ [
+  "dict(name='Lorentz Peak')",
+  "site-packages/scipy/odr/tests/test_odr.py:317",
+  "{'name': 'Lorentz Peak'}"
+ ],
+ [
+  "123 + 11 + 321",
+  "site-packages/scipy/io/matlab/tests/test_streams.py:160",
+  "455"
+ ],
+ [
+  "list(range(6))",
+  "site-packages/sympy/combinatorics/tests/test_tensor_can.py:271",
+  "[0, 1, 2, 3, 4, 5]"
+ ],
+ [
+  "[(0, 1.0)] * 4",
+  "site-packages/scipy/optimize/tests/test__shgo.py:1198",
+  "[(0, 1.0), (0, 1.0), (0, 1.0), (0, 1.0)]"
+ ],
+ [
+  "list(range(3, 7))",
+  "site-packages/matplotlib/tests/test_backend_bases.py:24",
+  "[3, 4, 5, 6]"
+ ],
+ [
+  "dict(showmeans=True, meanline=True)",
+  "site-packages/matplotlib/tests/test_axes.py:3518",
+  "{'showmeans': True, 'meanline': True}"
+ ],
+ [
+  "list(zip([-10, -3, 1, -15], [13, 7, 7, 17]))",
+  "site-packages/sympy/ntheory/tests/test_modular.py:25",
+  "[(-10, 13), (-3, 7), (1, 7), (-15, 17)]"
+ ],
+ [
+  "dict(linestyle='--', color='b', lw=3)",
+  "site-packages/matplotlib/tests/test_axes.py:3428",
+  "{'linestyle': '--', 'color': 'b', 'lw': 3}"
+ ],
+ [
+  "dict(method='cs')",
+  "site-packages/scipy/optimize/tests/test__numdiff.py:484",
+  "{'method': 'cs'}"
+ ],
+ [
+  "20 * 21 / 4",
+  "site-packages/scipy/stats/tests/test_morestats.py:1659",
+  "105.0"
+ ],
+ [
+  "dict(atol=0.1)",
+  "site-packages/scipy/integrate/tests/test_tanhsinh.py:1001",
+  "{'atol': 0.1}"
+ ],
+ [
+  "[-1] * 4",
+  "site-packages/scipy/signal/tests/test_ltisys.py:1233",
+  "[-1, -1, -1, -1]"
+ ],
+ [
+  "3.5 / (2.5 * 2.5 * 1.5)",
+  "site-packages/scipy/stats/tests/test_distributions.py:2596",
+  "0.37333333333333335"
+ ],
+ [
+  "88 - 1e-09",
+  "site-packages/scipy/special/tests/test_mpmath.py:1003",
+  "87.999999999"
+ ],
+ [
+  "dict(color='red')",
+  "site-packages/matplotlib/tests/test_widgets.py:984",
+  "{'color': 'red'}"
+ ],
+ [
+  "2 - 1",
+  "site-packages/scipy/special/tests/test_basic.py:893",
+  "1"
+ ],
+ [
+  "0.5 + 0.5 * 5",
+  "site-packages/scipy/special/tests/test_basic.py:3362",
+  "3.0"
+ ],
+ [
+  "4 * 0.3 * 0.7",
+  "site-packages/scipy/stats/tests/test_multivariate.py:2630",
+  "0.84"
+ ],
+ [
+  "1.0 + 6.0",
+  "site-packages/matplotlib/tests/test_triangulation.py:976",
+  "7.0"
+ ],
+ [
+  "-6 * (1 - 0.4)",
+  "site-packages/scipy/interpolate/tests/test_interpolate.py:1922",
+  "-3.5999999999999996"
+ ],
+ [
+  "['a'] * 5 + ['b'] * 5",
+  "site-packages/matplotlib/tests/test_legend.py:32",
+  "['a', 'a', 'a', 'a', 'a', 'b', 'b', 'b', 'b', 'b']"
+ ],
+ [
+  "[-0.3] * 3",
+  "site-packages/scipy/optimize/tests/test_optimize.py:2369",
+  "[-0.3, -0.3, -0.3]"
+ ],
+ [
+  "[(-2, 5)] * 3",
+  "site-packages/scipy/optimize/tests/test_optimize.py:861",
+  "[(-2, 5), (-2, 5), (-2, 5)]"
+ ],
+ [
+  "list(enumerate([']-[', ']-', '-[', '|-|']))",
+  "site-packages/matplotlib/tests/test_arrow_patches.py:136",
+  "[(0, ']-['), (1, ']-'), (2, '-['), (3, '|-|')]"
+ ],
+ [
+  "2 * 4 * 0.7",
+  "site-packages/scipy/interpolate/tests/test_interpolate.py:1812",
+  "5.6"
+ ],
+ [
+  "5 * 0.2",
+  "site-packages/scipy/stats/tests/test_multivariate.py:2663",
+  "1.0"
+ ],
+ [
+  "[0.0] * 5",
+  "site-packages/scipy/cluster/tests/test_hierarchy.py:86",
+  "[0.0, 0.0, 0.0, 0.0, 0.0]"
+ ],
+ [
+  "[None] * 4",
+  "site-packages/scipy/special/tests/test_basic.py:1021",
+  "[None, None, None, None]"
+ ],
+ [
+  "list(range(-1, 8))",
+  "site-packages/scipy/sparse/linalg/_eigen/tests/test_svds.py:829",
+  "[-1, 0, 1, 2, 3, 4, 5, 6, 7]"
+ ],
+ [
+  "1 + 0.5 * 3",
+  "site-packages/scipy/special/tests/test_basic.py:3359",
+  "2.5"
+ ],
+ [
+  "1.0 / 9 / 8",
+  "site-packages/scipy/stats/tests/test_distributions.py:8727",
+  "0.013888888888888888"
+ ],
+ [
+  "-5 * 0.4",
+  "site-packages/scipy/stats/tests/test_multivariate.py:2631",
+  "-2.0"
+ ],
+ [
+  "[(10,)] * 4",
+  "site-packages/scipy/special/tests/test_support_alternative_backends.py:108",
+  "[(10,), (10,), (10,), (10,)]"
+ ],
+ [
+  "'NOLA condition failed, ' + 'STFT may not be invertible'",
+  "site-packages/scipy/signal/tests/test_spectral.py:1653",
+  "NOLA condition failed, STFT may not be invertible"
+ ],
+ [
+  "-200.0 / 3.0",
+  "site-packages/scipy/sparse/linalg/tests/test_matfuncs.py:511",
+  "-66.66666666666667"
+ ],
+ [
+  "dict(xdata=125, ydata=125)",
+  "site-packages/matplotlib/tests/test_widgets.py:1463",
+  "{'xdata': 125, 'ydata': 125}"
+ ],
+ [
+  "[[]] * 4",
+  "site-packages/sympy/polys/matrices/tests/test_ddm.py:200",
+  "[[], [], [], []]"
+ ],
+ [
+  "2 + 1e-10",
+  "site-packages/scipy/optimize/tests/test_lsq_common.py:84",
+  "2.0000000001"
+ ],
+ [
+  "1 + 2 * 0.5",
+  "site-packages/scipy/stats/tests/test_fast_gen_inversion.py:223",
+  "2.0"
+ ],
+ [
+  "len('sympy')",
+  "site-packages/sympy/testing/runtests.py:929",
+  "5"
+ ],
+ [
+  "[(0.0, 1.0)] * 4",
+  "site-packages/scipy/interpolate/tests/test_rgi.py:65",
+  "[(0.0, 1.0), (0.0, 1.0), (0.0, 1.0), (0.0, 1.0)]"
+ ],
+ [
+  "6 * 5 + 15 * 3 * 2",
+  "site-packages/sympy/functions/combinatorial/tests/test_comb_numbers.py:183",
+  "120"
+ ],
+ [
+  "dict(order=4, maxiter=1, step_direction=0)",
+  "site-packages/scipy/differentiate/tests/test_differentiate.py:191",
+  "{'order': 4, 'maxiter': 1, 'step_direction': 0}"
+ ],
+ [
+  "-float('inf')",
+  "site-packages/scipy/stats/tests/test_morestats.py:2797",
+  "-inf"
+ ],
+ [
+  "2 * [1]",
+  "site-packages/scipy/optimize/tests/test_minimize_constrained.py:712",
+  "[1, 1]"
+ ],
+ [
+  "dict(percentile=60)",
+  "site-packages/scipy/ndimage/tests/test_filters.py:1697",
+  "{'percentile': 60}"
+ ]
+]

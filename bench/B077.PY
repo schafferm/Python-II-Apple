@@ -1,0 +1,1 @@
+print(dict(key='control'))

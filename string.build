@@ -1,0 +1,2 @@
+module(8,'STRING.LIB',4,[(k,a,'ST'+k) for k,a in [('UPPER',1),('LOWER',1),('FIND',2),('REPLACE',3),('SLICE',3),('TEXTIN',0),('STRIP',1)]],'STRING.S')
+fileadd(9,'WORDS.PY','IMPORT STRING\nNAME="APPLE II"\nPRINT(REPLACE(NAME,"II","//E"))\nPRINT(SLICE(NAME,0,5))\nPRINT(FIND(NAME,"II"))\n')

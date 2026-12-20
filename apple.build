@@ -1,0 +1,3 @@
+module(12,'APPLE.LIB',2,[(n,a,'AP'+n) for n,a in [('PEEK',1),('POKE',2),('KEY',0),('PADDLE',1),('BUTTON',1),('TONE',2),('SLOTIN',2),('SLOTOUT',3),('IEEE',1),('SERINIT',1),('RX',1),('TX',2),('GR',0),('TEXT',0),('COLOR',1),('PLOT',2),('PIXEL',2),('LINE',4),('CIRCLE',3)]],'APPLE.S',240)
+fileadd(13,'ART.PY','import apple\napple.gr()\nfor i in range(1,16):\n  apple.color(i)\n  apple.line(0,i*2,39,38-i*2)\n  apple.circle(20,20,i)\napple.color(15)\napple.circle(20,20,18)\n')
+fileadd(14,'HELLO.PY','import math\nname = "Michael"\nprint(name.upper())\nfor i in range(1, 6):\n    print(math.sqrt(i))\n')

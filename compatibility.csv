@@ -1,0 +1,187 @@
+Disk,File,Feature,Result,Desktop Python,Python II
+1,P001.PY,arithmetic,PASS,31,31
+1,P002.PY,precedence,PASS,23 35,23 35
+1,P003.PY,negative floor,PASS,-3 -3,-3 -3
+1,P004.PY,remainder,PASS,2 -2,2 -2
+1,P005.PY,large literal,PASS,1000000,1000000
+1,P006.PY,promotion,PASS,32768 -32771,32768 -32771
+2,P007.PY,wide product,PASS,900000000,900000000
+2,P008.PY,wide difference,PASS,162889,162889
+2,P009.PY,wide text,PASS,-75000,-75000
+2,P010.PY,wide comparison,PASS,True,True
+2,P011.PY,boolean literals,PASS,True False None,True False None
+2,P012.PY,not,PASS,True False,True False
+3,P013.PY,and or,PASS,True,True
+3,P014.PY,short circuit,PASS,False True,False True
+3,P015.PY,fallback,PASS,Guest,Guest
+3,P016.PY,comparisons,PASS,True False True True,True False True True
+3,P017.PY,inclusive tests,PASS,True False,True False
+3,P018.PY,conditional,PASS,odd,odd
+4,P019.PY,none guard,PASS,missing,missing
+4,P020.PY,string comparison,PASS,True False,True False
+4,P021.PY,comma split,PASS,"['Hello', ' World!']","['Hello', ' World!']"
+4,P022.PY,space split,PASS,"['alpha', 'beta']","['alpha', 'beta']"
+4,P023.PY,empty fields,PASS,"['a', 'b', '', '']","['a', 'b', '', '']"
+4,P024.PY,join,PASS,6502-IIe,6502-IIe
+5,P025.PY,capitalization,PASS,Python,Python
+5,P026.PY,swapcase,PASS,aPPLE ii,aPPLE ii
+5,P027.PY,uppercase,PASS,MICHAEL,MICHAEL
+5,P028.PY,lowercase,PASS,hello,hello
+5,P029.PY,strip chain,PASS,APPLE,APPLE
+5,P030.PY,substring,PASS,2,2
+6,P031.PY,replace,PASS,blue blue,blue blue
+6,P032.PY,prefix,PASS,True,True
+6,P033.PY,suffix,PASS,True,True
+6,P034.PY,overlap count,PASS,2,2
+6,P035.PY,digit check,PASS,True False,True False
+6,P036.PY,alphabet check,PASS,True False,True False
+7,P037.PY,alphanumeric,PASS,True False,True False
+7,P038.PY,whitespace check,PASS,True False,True False
+7,P039.PY,negative index,PASS,e,e
+7,P040.PY,substring slice,PASS,ytho,ytho
+7,P041.PY,append,PASS,"[5, 'OK']","[5, 'OK']"
+7,P042.PY,extend,PASS,"[2, 4, 6, 8]","[2, 4, 6, 8]"
+8,P043.PY,reverse,PASS,"['blue', 1, 'red']","['blue', 1, 'red']"
+8,P044.PY,integer sort,PASS,"[-1, 0, 2, 2, 7]","[-1, 0, 2, 2, 7]"
+8,P045.PY,pop,PASS,"6
+[2, 4]","6
+[2, 4]"
+8,P046.PY,clear,PASS,0,0
+8,P047.PY,copy,PASS,"[4, 5] [8, 5]","[4, 5] [8, 5]"
+8,P048.PY,index,PASS,2,2
+9,P049.PY,sum,PASS,15,15
+9,P050.PY,list slice,PASS,"[2, 3]","[2, 3]"
+9,P051.PY,matrix read,PASS,3,3
+9,P052.PY,matrix update,PASS,"[[1, 7], [3, 4]]","[[1, 7], [3, 4]]"
+9,P053.PY,nested strings,PASS,D,D
+9,P054.PY,tuple,PASS,"(3, 4) 4","(3, 4) 4"
+10,P055.PY,singleton,PASS,"(42,)","(42,)"
+10,P056.PY,deduplication,PASS,3,3
+10,P057.PY,dictionary update,PASS,"{'a': 5, 'b': 2}","{'a': 5, 'b': 2}"
+10,P058.PY,dictionary get,PASS,3 7,3 7
+10,P059.PY,keys,PASS,2,2
+10,P060.PY,values,PASS,12,12
+11,P061.PY,range,PASS,"0
+1
+2","0
+1
+2"
+11,P062.PY,running total,PASS,55,55
+11,P063.PY,countdown,PASS,"3
+2
+1","3
+2
+1"
+11,P064.PY,break,PASS,"0
+1
+2","0
+1
+2"
+11,P065.PY,continue,PASS,"1
+3","1
+3"
+11,P066.PY,nested loops,PASS,18,18
+12,P067.PY,iteration,PASS,"6
+10
+14","6
+10
+14"
+12,P068.PY,text iteration,PASS,"6
+5
+0
+2","6
+5
+0
+2"
+12,P069.PY,enumerate,PASS,"0 A
+1 B","0 A
+1 B"
+12,P070.PY,zip shortest,PASS,"5
+7","5
+7"
+12,P071.PY,comprehension,PASS,"[0, 1, 4, 9, 16, 25]","[0, 1, 4, 9, 16, 25]"
+12,P072.PY,binding restoration,PASS,"99 [1, 2, 3]","99 [1, 2, 3]"
+13,P073.PY,map list,PASS,"[1, 2, 3]","[1, 2, 3]"
+13,P074.PY,simultaneous swap,PASS,5 3,5 3
+13,P075.PY,fibonacci,PASS,6765,6765
+13,P076.PY,simple def,PASS,5,5
+13,P077.PY,optional argument,PASS,12 18,12 18
+13,P078.PY,recursive factorial,PASS,720,720
+14,P079.PY,nested calls,PASS,9,9
+14,P080.PY,scope,PASS,5,5
+14,P081.PY,instance,PASS,9,9
+14,P082.PY,instance method,PASS,8,8
+14,P083.PY,separate instances,PASS,11 7,11 7
+14,P084.PY,exception,PASS,caught,caught
+15,P085.PY,normal path,PASS,4,4
+15,P086.PY,name error,PASS,unknown,unknown
+15,P087.PY,module guard,PASS,main,main
+15,P088.PY,file write read,PASS,Python,Python
+15,P089.PY,context manager,PASS,Apple,Apple
+15,P090.PY,partial read,PASS,AB CDE,AB CDE
+16,P091.PY,integer root,PASS,9,9
+16,P092.PY,greatest divisor,PASS,6,6
+16,P093.PY,from import,PASS,9,9
+16,P094.PY,float division,PASS,3.5,3.5
+16,P095.PY,power,PASS,256,256
+16,P096.PY,mean,PASS,3,3
+17,P097.PY,median,PASS,5,5
+17,P098.PY,mode,PASS,3,3
+17,P099.PY,word sizes,PASS,"[5, 4, 5]","[5, 4, 5]"
+17,P100.PY,retain objects,PASS,"['apple', 'pear']","['apple', 'pear']"
+17,P101.PY,nested multiline map,PASS,library,library
+17,P102.PY,list continuation,PASS,12,12
+18,P103.PY,parenthesized expression,PASS,31,31
+18,P104.PY,continued call,PASS,6,6
+18,P105.PY,inline comment continuation,PASS,"[10, 20]","[10, 20]"
+18,P106.PY,mixed map and arithmetic,PASS,18,18
+18,P107.PY,interpolation,PASS,Welcome to Manor!,Welcome to Manor!
+18,P108.PY,two fields,PASS,9 squared is 81,9 squared is 81
+19,P109.PY,escaped braces,PASS,{x} = 5,{x} = 5
+19,P110.PY,indexed field,PASS,Take silver key,Take silver key
+19,P111.PY,string slice field,PASS,Middle bcd,Middle bcd
+19,P112.PY,negative slice,PASS,door,door
+19,P113.PY,split and tail,PASS,silver key,silver key
+19,P114.PY,membership list,PASS,True False,True False
+20,P115.PY,membership dict,PASS,True False,True False
+20,P116.PY,elif middle,PASS,medium,medium
+20,P117.PY,elif fallthrough,PASS,4,4
+20,P118.PY,elif skip,PASS,"1
+end","1
+end"
+20,P119.PY,loop with branches,PASS,"0
+2","0
+2"
+20,P120.PY,filter squares,PASS,"[1, 9, 25]","[1, 9, 25]"
+21,P121.PY,filter list,PASS,"[9, 16]","[9, 16]"
+21,P122.PY,filter binding,PASS,"22 [1, 2]","22 [1, 2]"
+21,P123.PY,many live lists,PASS,19 20,19 20
+21,P124.PY,retained strings,PASS,key door,key door
+21,P125.PY,nested none,PASS,True,True
+21,P126.PY,global update,PASS,43,43
+22,P127.PY,two globals,PASS,3 4,3 4
+22,P128.PY,shadow caller,PASS,8 11,8 11
+22,P129.PY,recursive sum,PASS,55,55
+22,P130.PY,recursive default,PASS,64,64
+22,P131.PY,function try,PASS,13 3,13 3
+22,P132.PY,catch in caller,PASS,caught,caught
+23,P133.PY,raise and catch,PASS,bad value,bad value
+23,P134.PY,key exception,PASS,missing,missing
+23,P135.PY,index exception,PASS,bounds,bounds
+23,P136.PY,explicit type error,PASS,type,type
+23,P137.PY,inherited init,PASS,12,12
+23,P138.PY,inherited method,PASS,9,9
+24,P139.PY,subclass init,PASS,5,5
+24,P140.PY,random choice,PASS,only,only
+24,P141.PY,random bounds,PASS,True,True
+24,P142.PY,sleep zero,PASS,awake,awake
+24,P143.PY,iterator slice,PASS,"3
+4","3
+4"
+24,P144.PY,json encode,PASS,"""Apple ][""","""Apple ]["""
+25,P145.PY,json decode,PASS,True None,True None
+25,P146.PY,json roundtrip,PASS,123,123
+25,P147.PY,integer counts,PASS,3 1,3 1
+25,P148.PY,directory,PASS,[],[]
+25,P149.PY,subdirectory text,PASS,HELLO,HELLO
+25,P150.PY,combined VM,PASS,Root 9,Root 9

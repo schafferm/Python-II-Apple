@@ -1,0 +1,13 @@
+docs={}
+for line in Path('help.txt').read_text().splitlines():
+ sig,brief,example=line.split('|')
+ docs[sig.split('(')[0]]=sig,brief,example
+book=bytearray()
+for mod,key,n in exports:
+ sig,brief,example=docs.pop(key)
+ assert n==(0 if '()' in sig else 1+sig.count(','))
+ body=f'{mod}.{sig}\r{brief}\r>>> {mod}.{example}\r'
+ assert max(map(len,body.splitlines()))<40 and len(body)<108,body
+ book+=b'\0'+mod.encode().ljust(11,b'\0')+key.encode().ljust(8,b'\0')+body.encode().ljust(108,b'\0')
+assert not docs and len(book)<=12288
+fileadd(17,'HELP.BIN',bytes(book).ljust(12288,b'\0'))

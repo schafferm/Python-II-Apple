@@ -1,0 +1,21 @@
+from compatibility import *
+go('LOAD FIB.PY\r')
+for n in [-1,*range(31)]:
+ ref=subprocess.check_output([sys.executable,'fib.py'],input=str(n)+'\n',text=True).split('? ')[1].strip()
+ go('RUN\r'+str(n)+'\r')
+ result=screen().split('How many Fibonacci numbers? '+str(n)+'\n')[-1].split('\n>>>')[0].replace('\n','')
+ assert result.replace(' ','')==ref.replace(' ',''),(n,screen(),ref)
+print('PASS original Fibonacci source vs desktop Python for -1 and 0 through 30')
+def test(code,want):
+ go('NEW\rEDIT\r'+code.replace('|','\r')+'\rEND\rRUN\r')
+ assert screen().endswith('>>> RUN\n'+want+'\n>>>\n'),screen()
+test('import fib|print(fibonacci(6))','[0, 1, 1, 2, 3, 5]')
+test('abcdefgh12345678,abcdefgh12345679=1,2|print(abcdefgh12345678,abcdefgh12345679)','1 2')
+test('a,b,c=1,2,3|a,b,c=b,c,a|print(a,b,c)|a,a=3,5|print(a)','2 3 1\n5')
+test('"""one|two"""|a=[]|b=a|b.append(-4)|print(a)','[-4]')
+test('if __name__ != "__main__":|  print(1)|else:|  print(__name__)','__main__')
+test('l=[]|for i in range(126):|    l.append(i)|print(len(l),l[-1])','126 125')
+test('a=[]|for i in range(127):|  a.append(i)','Type/Index\n?9 LINE 3')
+go('NEW\rEDIT\rx=input("Name? ")\rprint(x.upper())\rEND\rRUN\rMichael\r')
+assert 'MICHAEL\n>>>\n' in screen(),screen()
+print('PASS source import guard, 16-char names, simultaneous assignment, documentation, list capacity and text input')

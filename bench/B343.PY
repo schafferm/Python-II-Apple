@@ -1,0 +1,1 @@
+print(list(zip([0, -0.5, 0.5], ['both', 'low', 'high'])))

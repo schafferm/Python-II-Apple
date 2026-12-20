@@ -1,0 +1,1 @@
+print(dict(MPLBACKEND='TkAgg', MPL_TEST_ESCAPE_HATCH='1'))

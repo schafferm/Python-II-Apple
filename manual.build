@@ -1,0 +1,126 @@
+manual=bytearray()
+def page(keys,body):
+ prefix=b''.join(k.encode()+b'\0' for k in keys.split('|'))+b'\xff'
+ content=(body.strip()+'\n').replace('\n','\r').encode()
+ assert len(prefix)<=64 and len(content)<448 and max(map(len,body.splitlines()))<=79,(keys,len(content))
+ manual.extend(prefix.ljust(64,b'\xff')+content.ljust(448,b'\0'))
+page('|ALL|HELP','''
+PYTHON ][ 4.8  HELP SAVE   HELP ?text searches
+1 EDIT       EDIT END LIST SCREEN CHANGE INSERT DELETE UNDO NEW
+2 FILES      LOAD SAVE CATALOG XRUN OPEN D1 D2
+3 RUN        RUN BREAK MEM  CTRL-C
+4 PYTHON     PRINT INPUT IF FOR WHILE DEF TRY CLASS WITH
+5 TYPES      STR INT LEN SUM DICT LIST RANGE
+6 LIBRARIES  IMPORT FROM LIBRARIES MODULES UNLOAD DIR HELP
+7 HARDWARE   HGR SOUND APPLE SERIAL IEEE SLOTS
+8 ERRORS     Error codes''')
+page('1|EDIT|END|LIST|CHANGE|INSERT|DELETE|UNDO|NEW','''
+EDIT   Start appending program lines. Type END on its own line to finish.
+LIST   Show numbered source. SCREEN opens the full-screen editor.
+CHANGE 2   Edit line 2. Arrows move, typing overwrites. Ctrl-X cuts to end.
+Return commits. Escape cancels.
+INSERT 2   Enter a line before 2. DELETE 2 removes line 2 immediately.
+UNDO   Drop the last program line only. It cannot recover a deletion.
+NEW    Clear source and variables. SAVE first.''')
+page('SCREEN|EDITOR|FIND|REPLACE|COPY|PASTE','''
+SCREEN    Full-screen editor. J/K down/up, N/P next/previous page.
+H/E top/end, L go to line, < > scroll. Return edits, I insert, D delete.
+F finds text from the current row. G repeats from the next row.
+T replaces the first match on the selected line. Case and spaces matter.
+C copies a line. V inserts the copy before the current row.
+B sets a breakpoint, R runs, Escape returns. Save changes with SAVE.''')
+page('2|FILES|DISK|LOAD|SAVE|D1|D2|XRUN','''
+LOAD TOUR.PY     Replace the stored program with a ProDOS text file.
+SAVE D2:WORK.PY  Save to a new name on drive 2. SAVE WORK.PY,D2 also works.
+CATALOG D2       List files. HELP CATALOG shows filters and details.
+XRUN D2:WORK.PY  Stream and run. Clears globals, keeps editor source.
+XRUN S4:BIG.PY   Read a mounted slot 4 ProDOS volume.
+Default drive is D1. Keep boot disk mounted. Use unique volume names.''')
+page('CATALOG','''
+CATALOG           Five names across, followed by file and free block counts.
+CATALOG D2        Second drive on the boot controller.
+CATALOG *.PY      Only names ending in .PY. Use * plus a suffix.
+CATALOG D2 -L     Size in bytes, or blocks for files over 65535 bytes.
+CATALOG D2 *.PY -L   Combine options. One ProDOS block is 512 bytes.''')
+page('3|RUN|BREAK|MEM|DEBUG','''
+RUN       Execute the stored program. Globals can persist across runs.
+MEM       Show source, bytecode and other memory counters.
+BREAK 5   Stop at line 5. Then S steps, C continues and Escape stops.
+BREAK 0   Disable the breakpoint. Ctrl-C interrupts running bytecode.
+Try LOAD TOUR.PY followed by RUN. Use LIST to inspect the program.''')
+page('4|PYTHON|PRINT|INPUT|IF|ELSE|ELIF|FOR|WHILE|DEF|RETURN|IN','''
+PRINT("Hi",3)   Display values. INPUT("Name? ") reads text.
+Use EDIT for indented blocks. Finish with END then RUN.
+def twice(x):
+    return x*2
+for i in range(4):
+    if i == 0:
+        print("start")
+    else:
+        print(twice(i))
+while False:
+    pass
+Use break to exit a loop or continue to skip to the next iteration.
+HELP TRY and HELP CLASS show more examples.''')
+page('5|TYPES|LEN|STR|INT|SUM|DICT|RANGE|STRING|DATA|FLOAT','''
+print(len("abc"))       Number of characters
+print(int("23")+1)      Decimal conversion
+print(str(42))          Integer to text
+print(sum([1,2,3]))     Total integers
+print(list(range(1,7,2)))    Start, exclusive stop, step
+d=dict(score=2)         Dictionary with a string key
+print(d["score"])       Look up the value
+DIR(STR) and DIR(LIST) show methods. Use HELP LIST for the LIST command.''')
+page('6|LIBRARIES|IMPORT|FROM|MODULES|UNLOAD|DIR','''
+LIBRARIES        List available binary modules. MODULES lists loaded modules.
+DIR(MATH)        Show functions. HELP(MATH.SQRT) shows syntax and example.
+IMPORT MATH      Load the library. Try PRINT(MATH.SQRT(81)).
+UNLOAD MATH      Release its memory. Close files before unloading FILE.
+FROM MATH IMPORT SQRT   Use SQRT directly.
+Disk imports use the boot directory. Some modules share memory slots.''')
+page('7|HARDWARE|APPLE|SERIAL|IEEE|SLOTS|SOUND|HGR','''
+Use DIR(HGR), DIR(SOUND), DIR(APPLE), DIR(SERIAL), DIR(IEEE) or DIR(SLOTS).
+IMPORT HGR       Queue graphics with HGR.DRAW(0,0,279,191).
+HGR.SHOW()       Display until a key is pressed. Use HGR.CLEAR() to reset.
+IMPORT SOUND     Try SOUND.NOTE(69,10) after UNLOAD HGR.
+These libraries share a slot. Unload one before loading another.
+Only access known card registers. HELP(SOUND.MBPLAY) shows the card call.''')
+page('8|ERRORS|ERROR','''
+?S   Syntax, indentation, input length or compiler limit. Check previous line.
+?5   Unknown name. Check spelling, definitions and imports.
+?6   Overflow.    ?7   Division by zero.    ?8   Interrupted.
+?9   Type, index or resource error. Check values, memory and module slots.
+?D   ProDOS hex code. 28 no drive, 2B write protected,
+     46 file missing, 47 name already exists. SAVE needs a new filename.
+Use LIST then CHANGE 3 to edit line 3.''')
+page('OPEN|WITH|FILE|CLOSE|READ|WRITE','''
+Use EDIT, enter the following lines, then END and RUN.
+with open("D2:NOTE.TXT","w") as f:
+    f.write("Hello")
+with open("D2:NOTE.TXT") as f:
+    print(f.read())
+WITH closes the file at block exit. For an explicit handle use f.close().
+Use a fresh file for testing. Writing may replace data. See DIR(FILE).''')
+page('TRY|EXCEPT|RAISE|CLASS|PASS|CONTINUE|GLOBAL|AS','''
+Enter blocks in EDIT. Use one active exception handler.
+try:
+    raise ValueError
+except ValueError:
+    print("bad value")
+class Box:
+    def __init__(self,x):
+        self.x=x
+b=Box(7)
+print(b.x)
+A class can have one base. Multiple inheritance is unsupported.''')
+page('OPERATORS|ZIP|ENUMERATE|AND|OR|NOT|IS|NONE|TRUE|FALSE','''
+Use + - * / // % ** with numbers. Examples: print(7//3) and print(1/2).
+Use + or * for sequences: print([1,2]*3) or print("Hi"+"!").
+Comparisons include == != < > <= >=. Use and, or, not in conditions.
+True, False and None are supported. Test for None with is None.
+for i,x in enumerate([4,5]):
+    print(i,x)
+for a,b in zip([1,2],[3,4]):
+    print(a+b)
+Try HELP TYPES, HELP PYTHON or HELP ?loop.''')
+fileadd(39,'MANUAL.TXT',bytes(manual))

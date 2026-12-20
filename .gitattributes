@@ -1,0 +1,4 @@
+*.dsk binary
+*.zip binary
+*.SYSTEM binary
+*.csv -text

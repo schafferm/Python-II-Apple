@@ -1,0 +1,5 @@
+SYSEXIT JSR CLEANFILE
+        JSR UNDOALL
+        LDX TOP
+        TXS
+        JMP PROMPT

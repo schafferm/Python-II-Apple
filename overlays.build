@@ -1,0 +1,16 @@
+# Expand explicit long conditional jumps without changing branch flags.
+def overlay(src,idx,name):
+ code=['        ORG $1000']
+ for i,line in enumerate(Path(src).read_text().splitlines()):
+  words=line.split()
+  if len(words)>=2 and words[-2] in ('JEQ','JNE','JCC','JCS','JMI','JPL','JVS'):
+   inv=dict(JEQ='BNE',JNE='BEQ',JCC='BCS',JCS='BCC',JMI='BPL',JPL='BMI',JVS='BVC')[words[-2]]
+   label='FAROV'+str(idx)+'X'+str(i)
+   code.extend([line[:line.index(words[-2])]+inv+' '+label,'        JMP '+words[-1],label+' NOP'])
+  else:code.append(line)
+ assemble('\n'.join(code))
+ obj=bytes(segments[0x1000])
+ print(name,len(obj))
+ assert len(obj)<=2816
+ fileadd(idx,name,obj.ljust(2816,b'\0'))
+overlay('TYPES.S',19,'TYPES.BIN')

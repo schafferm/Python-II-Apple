@@ -1,0 +1,1 @@
+print("pYtHON".capitalize())

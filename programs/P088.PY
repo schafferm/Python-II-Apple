@@ -1,0 +1,6 @@
+f=open("SAMPLE.TXT","w")
+f.write("Python")
+f.close()
+f=open("SAMPLE.TXT")
+print(f.read())
+f.close()

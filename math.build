@@ -1,0 +1,2 @@
+module(6,'MATH.LIB',3,[(x,1,'FP'+x) for x in ['FLOAT','SQRT','SQUARE','CUBE','ABS','SIN','COS','ROUND','ISQRT']]+[('GCD',2,'FPGCD'),('MIN',2,'FPMIN'),('MAX',2,'FPMAX')],'MATH.S',192)
+fileadd(7,'NUMBERS.PY','IMPORT MATH\nPRINT(7/2)\nPRINT(1.25+2.5)\nPRINT(SQRT(81))\nPRINT(2**8)\n')
